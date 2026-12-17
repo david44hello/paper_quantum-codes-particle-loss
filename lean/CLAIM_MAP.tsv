@@ -1,0 +1,1070 @@
+tex_lines	lean_declaration	status	scope
+236–245,380	ParticleLoss.Affine.realization	PROVED	Construct a linked nested design from full classes
+380	ParticleLoss.Affine.kirkman_codes	PROVED GIVEN KirkmanInput	Square-free maxima from Kirkman resolutions
+380	ParticleLoss.Affine.quadruple_codes	PROVED GIVEN QuadrupleInput	Square-free maxima from ordinary quadruple resolutions
+162,180	ParticleLoss.Affine.binary_planes	PROVED	Seven explicit binary masks and the two displayed complementary pairs
+50,162,380	ParticleLoss.Affine.eight_modes	PROVED	Four particles and eight modes with optimal dimensions 7,7,15
+297–318	ParticleLoss.Affine.ternary_lines	PROVED	The four explicit parallel classes of ternary lines
+318,347	ParticleLoss.Affine.nine_modes	PROVED	Three particles and nine modes with optimal dimensions 4,4,5
+280,318	ParticleLoss.Affine.affine_counts	PROVED	Line and class sizes and the rounded expression at nine modes
+297,301,313,318	ParticleLoss.Affine.opposite_signs	PROVED	Both signs and cancellation on arbitrary complex inputs
+380	ParticleLoss.Affine.three_modes	PROVED	The optimum at three particles and three modes
+380	ParticleLoss.Affine.matching_words	PROVED	A matching decomposition giving q correcting words at even q
+189–194	ParticleLoss.Boson.sector_card	PROVED	Unrestricted sector dimension
+201–205	ParticleLoss.Boson.column_count	PROVED	Weighted choices of a lost submultiset
+219	ParticleLoss.Boson.row_count	PROVED	Weighted extensions of a retained multiset
+194–205	ParticleLoss.Boson.cut_tp	PROVED	Trace preservation for the boson split
+219	ParticleLoss.Boson.cut_uniform	PROVED	Uniform-sector calculation
+201–205	ParticleLoss.Boson.split_coeff	PROVED	Occupation split coefficient including repeated labels
+194–205	ParticleLoss.Boson.normalized_split	PROVED	Norm preservation
+219–227	ParticleLoss.Boson.swap_groups	PROVED	Exchange the two groups of equal size
+219–227	ParticleLoss.Boson.further_split	PROVED	Recovery of the complementary marginal by further tracing
+213–215	ParticleLoss.Boson.boson_bound	PROVED	Theorem 3 for unrestricted bosons
+165–168	ParticleLoss.Boson.one_loss_bound	PROVED	Unrestricted one-loss dimension bound
+207–211	ParticleLoss.Bound.recovery_common	PROVED	Necessity of the common matrix-unit condition
+214–232	ParticleLoss.Bound.trace_ratio	PROVED	Trace fixes the dimension ratio
+214–232	ParticleLoss.Bound.residual	PROVED	Squared-residual identity on a different proof route
+214–232	ParticleLoss.Bound.common_bound	PROVED	Common-matrix upper bound allowing singular matrices
+214–232	ParticleLoss.Bound.code_bound	PROVED	General upper bound with the further-trace identities supplied
+400–421	ParticleLoss.Bound.intertwine	PROVED	Intertwining at equality on the finite-dimensional proof route
+162	ParticleLoss.Comparison.outside	PROVED	Eight modes outside the progression
+280	ParticleLoss.Comparison.half_distance	PROVED	Half the binary occupation distance
+280	ParticleLoss.Comparison.ceiling	PROVED	Exact rounding identity for the numerical guarantee
+280	ParticleLoss.Comparison.nine	PROVED	Two versus four at nine modes
+280	ParticleLoss.Comparison.leading_comparison	PROVED	Leading term and explicit error of the rounded expression
+207–211	ParticleLoss.RecoveryCriterion.common_corrects	PROVED	Common matrix-unit condition implies recovery for positive logical dimension
+207–211	ParticleLoss.RecoveryCriterion.correction_iff	PROVED	Unit-vector criterion under expansion and normalization
+207–211	ParticleLoss.RecoveryCriterion.square_criterion	PROVED	Unit-vector criterion for both square-free sectors
+207–211	ParticleLoss.RecoveryCriterion.boson_criterion	PROVED	Unit-vector criterion for unrestricted bosons
+339–342	ParticleLoss.Equality.annihilate_entry	PROVED	Single-mode annihilation weight
+400–421	ParticleLoss.Equality.balance	PROVED	Lemma 7 uniformity of both states at equality
+400–405	ParticleLoss.Equality.annihilation_gram	PROVED	Annihilation Gram identities with conjugation on the bra
+424–433	ParticleLoss.Equality.nonnegative_obstruction	PROVED	Theorem 8 obstruction in a common nonnegative basis
+359	ParticleLoss.Families.triple_degree	PROVED	Point degree of the triple system
+359	ParticleLoss.Families.missed_once	PROVED	Unique missing class at each point
+359	ParticleLoss.Families.empty_class	PROVED	Adding the empty class
+359–366	ParticleLoss.Families.cubic_code	PROVED	Three-particle construction given a triple packing of the specified size
+369	ParticleLoss.Families.matching_resolution	PROVED	Perfect matchings by a round-robin construction
+369	ParticleLoss.Families.add_matchings	PROVED	Merge the quadruple resolution and the matchings
+371	ParticleLoss.Families.augmented_degrees	PROVED	Point and class counts for the augmented system
+371–377	ParticleLoss.Families.quartic_code	PROVED	Four-particle attainment with the extra word
+369	ParticleLoss.Families.two_modes	PROVED	Two-mode augmented witness and attainment
+347	ParticleLoss.Families.three_particles	PROVED GIVEN KirkmanInput and HananiInput	Theorem 6(i) optimum with a nonnegative witness
+348	ParticleLoss.Families.four_particles	PROVED GIVEN QuadrupleInput and AugmentedInput	Theorem 6(ii) optimum with a nonnegative witness
+348,369	ParticleLoss.Families.two_mode_optimal	PROVED	Unconditional two-mode four-particle optimum
+236–245	ParticleLoss.Nested.full_block	PROVED	Full-block witness when q=N
+248–254	ParticleLoss.Nested.class_count	PROVED	Class incidence count
+248–254	ParticleLoss.Nested.total_count	PROVED	Total incidence count
+260–268	ParticleLoss.Nested.inverse_lookup	PROVED	Both inverse laws for the survivor lookup
+248–254	ParticleLoss.Nested.dimension	PROVED	Positive exact dimension ratio
+280	ParticleLoss.Nested.separation	PROVED	Separation of distinct blocks
+240–249	ParticleLoss.Nested.orthogonal	PROVED	Orthonormality for all unit block phases
+255–264	ParticleLoss.Nested.split_word	PROVED	Splitting the class words
+265–271	ParticleLoss.Nested.unitary	PROVED	Unitary identities on the entire survivor space
+269–274	ParticleLoss.Nested.factor	PROVED	Coherent logical factorization
+270–275	ParticleLoss.Nested.recover	PROVED	Recovery on all logical matrix units
+240–245	ParticleLoss.Nested.nested_code	PROVED	Theorem 4 correction and exact ratio for a supplied design
+330–335	ParticleLoss.Nested.flat_marginal	PROVED	Flat lost state and vanishing cross terms for a supplied design
+330–335	ParticleLoss.Nested.superposition_marginal	PROVED	Every unit superposition has uniform marginal
+277,323	ParticleLoss.Padding.transport	PROVED	Extension of a positive-dimensional recovery by a fixed logical state
+323	ParticleLoss.Padding.vacant_compatible	PROVED	Ordered inclusion preserves all amplitudes
+277,323	ParticleLoss.Padding.uncapped_compatible	PROVED	Hard-core embedding into the unrestricted occupation space
+323	ParticleLoss.Padding.leave_vacant	PROVED	Codes remain correcting with more vacant modes
+277,323	ParticleLoss.Padding.hard_core_boson	PROVED	Unrestricted recovery for the embedded hard-core code
+207–211	ParticleLoss.Polarization.same_iff_common	PROVED	All unit vectors characterize matrix-unit conditions
+207–211	ParticleLoss.Polarization.square_free_iff	PROVED	Both square-free splits satisfy polarization
+207–211	ParticleLoss.Polarization.boson_iff	PROVED	Unrestricted split satisfies polarization
+330–335	ParticleLoss.Polarization.marginal_bound	PROVED	Corollary 5 upper bound including dimension zero
+55,323	ParticleLoss.Progression.nearby	PROVED	Positive period and nearby admissible count
+320–322	ParticleLoss.Progression.full_resolution	PROVED	Complete resolution for the full-block case
+320–322	ParticleLoss.Progression.extract_design	PROVED	Extract the two needed strengths from a resolution
+55–60,330–335	ParticleLoss.Progression.exact_of_resolution	PROVED	Maxima and common uniform marginal given a resolution
+55–60,320–322,330–335	ParticleLoss.Progression.progression	PROVED GIVEN CompleteResolutionInput	Theorem 1 exact part and Corollary 5 attainment
+323–327	ParticleLoss.Rates.bounds_at	PROVED	Witnessed maxima and both sector ratios at nearby sizes
+323–328	ParticleLoss.Rates.power_bounds	PROVED	Falling and rising factorial estimates
+323–328	ParticleLoss.Rates.error_at	PROVED	Uniform relative error given a nearby resolution
+60–65,323–328	ParticleLoss.Rates.all_integers	PROVED GIVEN CompleteResolutionInput	Theorem 1 all-integer relative rate with explicit constant
+194–205	ParticleLoss.SquareFree.normalized_split	PROVED	Norm preservation in either square-free sector
+194–205	ParticleLoss.SquareFree.cut_tp	PROVED	Trace preservation for both cuts
+219	ParticleLoss.SquareFree.cut_uniform	PROVED	Action on the identity
+219–227	ParticleLoss.SquareFree.swap_groups	PROVED	One sign under exchanging the two equal-sized groups
+219–227	ParticleLoss.SquareFree.further_split	PROVED	Simulation of the environment including coherences
+213–215	ParticleLoss.SquareFree.square_free_bound	PROVED	Theorem 3 for both square-free sectors
+240–245	ParticleLoss.SquareFree.optimal_design	PROVED	Optimality of the supplied nested code
+207	ParticleLoss.Successive.trace_law	PROVED	Regrouping gives equality on all matrix units
+207	ParticleLoss.Successive.recovery	PROVED	Prepend an additional partial trace to the recovery
+207	ParticleLoss.Successive.boson_regroup	PROVED	Occupation coefficients agree under regrouping
+207	ParticleLoss.Successive.square_regroup	PROVED	Square-free signs agree under regrouping
+207	ParticleLoss.Successive.boson_fewer	PROVED	Unrestricted code corrects all smaller counts
+207	ParticleLoss.Successive.square_fewer	PROVED	Both square-free codes correct all smaller counts
+339–342,440–447	ParticleLoss.TwoMode.fock_split	PROVED	From binary string coordinates to normalized Fock coefficients
+207–211	ParticleLoss.TwoMode.recovery_flat	PROVED	Correction implies a common loss matrix in two modes
+165–175	ParticleLoss.TwoMode.flat_bound	PROVED	Upper bound under the common matrix conditions
+165–175	ParticleLoss.TwoMode.one_loss_bound	PROVED	Every correcting code satisfies 2K ≤ N
+175,437	ParticleLoss.TwoMode.balance	PROVED	Uniformity at unrounded equality for N at least three
+450–469	ParticleLoss.TwoMode.centered_recurrence	PROVED	Centered recurrence on the signed reversal route
+450–495	ParticleLoss.TwoMode.perfect_flat_bound	PROVED	Exclusion via the one-creation count
+440–447	ParticleLoss.TwoMode.examples	PROVED	Explicit encoders and recoveries at two, four and six
+171–173	ParticleLoss.TwoMode.perfect_iff	PROVED	Theorem 2 exact equality classification with one_loss_bound
+437	ParticleLoss.Spin.zero_iff	PROVED	Three vanishing spin means characterize the uniform one-body matrix
+437	ParticleLoss.Spin.spin_iff_uniform	PROVED	The same criterion throughout the encoded subspace
+437	ParticleLoss.Spin.spin_iff_flat	PROVED	Equivalence with the polarized Gram conditions
+437	ParticleLoss.Spin.spin_gram	PROVED	The unnormalized one-loss images are orthogonal with squared norm N/2
+437	ParticleLoss.Spin.spin_bound	PROVED	The floor bound and exact-equality obstruction
+437	ParticleLoss.Spin.perfect_spin	PROVED	Zero spin means for perfect two-mode codes at N at least three
+437,497	ParticleLoss.Spin.half_recovery	PROVED	Decoder with a weighted orthogonal complement
+497	ParticleLoss.Spin.nine_flat	PROVED	The displayed four nine-particle words satisfy all loss Gram entries
+497	ParticleLoss.Spin.nine_floor	PROVED	The nine-particle optimum is four without unrounded equality
+178	ParticleLoss.Damping.sign_cancels	PROVED	A simultaneous reordering sign cancels in every cross term
+205	ParticleLoss.Damping.independent	PROVED	One count block from signed occupation splits and independent position trials
+205	ParticleLoss.Damping.count_law	PROVED	Nonnegative normalized binomial probabilities
+205	ParticleLoss.Damping.square_trace	PROVED	Trace of each particle count block in both square-free sectors
+205	ParticleLoss.Damping.boson_trace	PROVED	Trace of each particle count block for unrestricted bosons
+180	ParticleLoss.Damping.support	PROVED	Arbitrary qubit masks can only contribute at the correct output weight
+180	ParticleLoss.Damping.amplitude	PROVED	Exact fixed-count factor from the product of single-qubit Kraus entries
+180	ParticleLoss.Damping.decay	PROVED	Unnormalized qubit block on all cross terms
+180	ParticleLoss.Damping.decay_trace	PROVED	The trace of the qubit count block for a unit input
+180	ParticleLoss.Damping.conditional	PROVED	Conditioning at positive probability gives the hard-core channel
+138	ParticleLoss.Links.half_loss	PROVED	Every allowed square-free mode count has maximum one at half loss
+138	ParticleLoss.Links.boson_half_loss	PROVED	The half-loss maximum is one for unrestricted bosons at every positive q
+138,157,172	ParticleLoss.Links.strict_bound	PROVED	Strict inequality before rounding from seven particles onward
+280	ParticleLoss.Links.rounded_code	PROVED	The rounded guarantee is realized on any supplied nested design
+366	ParticleLoss.Links.triple_size	PROVED	Three times the class size plus the missed population
+377	ParticleLoss.Links.mixed_size	PROVED	Weighted class count for a partition into quadruples and pairs
+502	ParticleLoss.Links.extra_residue	PROVED GIVEN QuadrupleInput	Four-particle square-free attainment on the additional residue 8 modulo 12
+207–211	ParticleLoss.Links.density	PROVED	The common marginal is positive semidefinite with trace one
+228	ParticleLoss.Links.reference_product	PROVED	The reference and environment state of the uniform purification is a product
+207	ParticleLoss.Links.all_matrices	PROVED	Linear extension to all logical matrices
+428	ParticleLoss.Links.disjoint_images	PROVED	Distinct nonnegative saturated annihilation images have disjoint supports
+447,508	ParticleLoss.Symmetric.six_images	PROVED	Exact six unnormalized loss images with the two endpoint signs
+447	ParticleLoss.Symmetric.six_norms	PROVED	Conjugate-first Gram matrix of the six images
+457–462	ParticleLoss.Symmetric.trace_onto	PROVED	Surjectivity on the raw one-particle trace coordinates
+457–464	ParticleLoss.Symmetric.kernel_iff	PROVED	Kernel equivalence with a signed column reversal of a symmetric vector
+464–468	ParticleLoss.Symmetric.centered_square	PROVED	Weighted centered projector square
+464–468	ParticleLoss.Symmetric.trace_square	PROVED	Trace of the centered square
+469	ParticleLoss.Symmetric.lower_marginals	PROVED	Uniformity at every order below a uniform marginal
+175,464–469	ParticleLoss.Symmetric.symmetric_vector	PROVED	Normalized symmetric vector of 2N particles and its specified marginals
+359,380,382	ParticleLoss.Directions.ternary	PROVED	One nonzero ternary vector determines a unique three-point subgroup
+369,380,382	ParticleLoss.Directions.binary	PROVED	Two distinct nonzero binary vectors determine a unique four-point subgroup
+236,359,369	ParticleLoss.Directions.translate	PROVED	Translates of the directions give full classes and unique parents
+347,359–366,380,382	ParticleLoss.Directions.ternary_codes	PROVED	Three-particle optima for all three sectors at 3^g modes with g at least one
+348,369–380,382	ParticleLoss.Directions.binary_codes	PROVED	Four-particle optima for all three sectors at 2^g modes with g at least two
+486–490	ParticleLoss.Printed.annihilation_moment	PROVED	Factorial-normalized relation to the r-particle marginal in two modes
+473–482	ParticleLoss.Printed.coherent_entry	PROVED	Coherent matrix element with the common nonzero prefactor
+483	ParticleLoss.Printed.maps_independent	PROVED	Independence of the printed maps by triangular evaluation
+486–490	ParticleLoss.Printed.normal_order	PROVED	Expansion into marginal entries of orders up to 2j−1
+486–493	ParticleLoss.Printed.moment_average	PROVED	Agreement with the normalized trace on the span of these entries
+490–493	ParticleLoss.Printed.gram_identity	PROVED	Equality of the image Gram and the normalized operator Gram
+494	ParticleLoss.Printed.gram_positive	PROVED	Strict positivity of the Gram quadratic form
+494	ParticleLoss.Printed.images_independent	PROVED	Independence of all j(j+1) images on the specified symmetric vector
+494	ParticleLoss.Printed.count	PROVED	The dimension 4j forces j ≤ 3
+472–494	ParticleLoss.Printed.printed_obstruction	PROVED	Apply the printed count to a saturated two-mode encoder
+494	ParticleLoss.Printed.first_excluded	PROVED	Twenty images in dimension sixteen exclude a uniform seven-particle marginal
+201–205	ParticleLoss.Ordered.bose_product	PROVED	Any list of lost mode labels gives the same product coefficient for a fixed multiset
+201–205,253–258	ParticleLoss.Ordered.square_product	PROVED	Increasing lists give the exact right-contraction sign and exclude repeated occupation
+201–205	ParticleLoss.Ordered.bose_entry	PROVED	Split entry equals the ordered bosonic product with binomial and factorial normalization
+201–205,253–258	ParticleLoss.Ordered.square_entry	PROVED	Split entry equals the ordered fermion or hard-core product with binomial normalization
+201–205	ParticleLoss.Ordered.bose_channel	PROVED	Bosonic channel on arbitrary cross terms with all loss factorials
+201–205	ParticleLoss.Ordered.square_channel	PROVED	Fermionic and hard-core channels on arbitrary cross terms
+217	ParticleLoss.Holes.anticommutator	PROVED	Fermionic creation and removal anticommutation on all subsets
+217	ParticleLoss.Holes.hole_action	PROVED	The signed complement turns removal into creation
+217	ParticleLoss.Holes.fermion_entry	PROVED	One-particle split as normalized right contraction
+217	ParticleLoss.Holes.dual_orth	PROVED	Orthonormality of the signed complementary occupations
+217	ParticleLoss.Holes.dual_common	PROVED	The common loss matrix of the complement uses the transpose
+217	ParticleLoss.Holes.dual_corrects	PROVED	The positive-dimensional complementary code corrects one loss
+217	ParticleLoss.Holes.dual_bound	PROVED	Fermionic dual bound with at least two holes including zero logical dimension
+217	ParticleLoss.Holes.strict_iff	PROVED	Strict comparison of the two binomial numerators exactly above half filling
+207–211,217	ParticleLoss.Compression.product_entry	PROVED	One-body products equal normalized loss entries times N with bra order restored
+217	ParticleLoss.Compression.scalar_products	PROVED	Scalar identity plus traceless generators tests all matrix units
+217	ParticleLoss.Compression.products_iff	PROVED	Scalar products are equivalent to common loss-matrix conditions
+217	ParticleLoss.Compression.exterior_product	PROVED	Fermion product as pairing of actual ordered annihilations
+217	ParticleLoss.Compression.symmetric_product	PROVED	Boson product as pairing of actual occupation annihilations
+217	ParticleLoss.Compression.exterior_generators	PROVED	Complex traceless generator test for the exterior power
+217	ParticleLoss.Compression.symmetric_generators	PROVED	Complex traceless generator test for the symmetric power
+194,253–258	ParticleLoss.Tensor.orientations	PROVED	Concatenation of distinct strings contributes precisely the survivor-lost crossings
+178,189–194	ParticleLoss.Tensor.symmetric_perm	PROVED	The unrestricted boson amplitude is unchanged under permutation
+178,189–194	ParticleLoss.Tensor.square_swap	PROVED	Adjacent transpositions change the alternating sign and preserve the hard-core amplitude
+178	ParticleLoss.Tensor.symmetric_cross	PROVED	Simultaneous permutation of the two tensor strings preserves bosonic cross terms
+178	ParticleLoss.Tensor.square_cross	PROVED	Simultaneous permutation preserves both square-free cross terms
+194–205	ParticleLoss.Tensor.symmetric_group	PROVED	The occupation split reproduces every ordered tensor amplitude with repetition
+194–205,253–258	ParticleLoss.Tensor.square_group	PROVED	The two square-free occupation splits reproduce every ordered tensor amplitude
+390–394	ParticleLoss.Okada.decreasing	PROVED	Strict decrease of the displayed degree-one formula
+390–394	ParticleLoss.Okada.minimum	PROVED	Minimum value at the last index
+394–398	ParticleLoss.Okada.branches	PROVED	Evaluate both expressions and simplify the primary branch
+398	ParticleLoss.Okada.active	PROVED	Strict comparison and the maximum for N at least three
+398	ParticleLoss.Okada.residual_zero	PROVED	Algebraic implication for a supplied nonnegative sequence and residual identity
+398	ParticleLoss.Okada.traceless_zero	PROVED	Zero compressed traces force zero scalar compressions given orthonormality and Common
+398	ParticleLoss.Okada.uniform_of_traceless	PROVED	Uniformity from orthonormality, Common and zero compressed traces
+417–421	ParticleLoss.Okada.strict_product	PROVED	Missing-mode binomial ratio and strict inequality
+417–421	ParticleLoss.Okada.span_count	PROVED	The dimension difference exceeds mK under the stated size equality
+382–386	ParticleLoss.Center.geometries	PROVED	Ternary cubic and binary quartic additive groups in every dimension
+382–386	ParticleLoss.Center.stabilizer	PROVED	Differences of occupied labels preserve the entire zero-sum multiset
+382–386	ParticleLoss.Center.common_count	PROVED	Positive multiplicities of a zero-sum occupation agree
+382–386	ParticleLoss.Center.same_row	PROVED	The centered survivor does not depend on the removed occurrence
+382–386	ParticleLoss.Center.shift_laws	PROVED	Translation preserves parent charge and subtracts the shift from survivor charge
+382–386	ParticleLoss.Center.survivor_coordinates	PROVED	Unique missing mode and bijection with centered rows and modes
+382–386	ParticleLoss.Center.multiplicity	PROVED	Centered row count times q equals the survivor dimension
+408–409	ParticleLoss.Spectral.gram	PROVED	Purification Gram matrices with the transpose in the column product
+408–409	ParticleLoss.Spectral.states	PROVED	Positivity and trace one of both reduced states
+408–409	ParticleLoss.Spectral.swap_mult	PROVED	Equality of nonzero Gram eigenvalue multiplicities
+408–409	ParticleLoss.Spectral.nonzero_spectrum	PROVED	Every nonzero eigenvalue is divided by K and repeated K times
+408–409	ParticleLoss.Spectral.highest_exists	PROVED	Largest positive eigenvalue with positive multiplicity
+408–409	ParticleLoss.Spectral.upper	PROVED	Positive-semidefinite upper bound on the survivor
+408–409	ParticleLoss.Spectral.highest_survivor	PROVED	Largest survivor eigenvalue and exact top eigenspace dimension
+410–415	ParticleLoss.Number.positive	PROVED	Positivity of the number observable
+410–415	ParticleLoss.Number.pairing	PROVED	The one-particle pullback identity on an arbitrary matrix
+415–417	ParticleLoss.Number.range_number	PROVED	Range is the span of the lifted mode columns
+415	ParticleLoss.Number.zero_trace	PROVED	Positive matrices with vanishing trace product have orthogonal ranges
+411–414	ParticleLoss.Number.traces	PROVED	Both number-operator traces for a unit eigenmode
+415	ParticleLoss.Number.saturation	PROVED	Saturation and range inclusion in the top eigenspace
+415–417	ParticleLoss.Number.top_lift	PROVED	Every individual lift belongs to the top survivor eigenspace
+410–415	ParticleLoss.Occupation.coordinate	PROVED	The coordinate number operator counts occupancy
+417–421	ParticleLoss.Occupation.commute	PROVED	Commutativity of the normalized creations
+417–421	ParticleLoss.Occupation.word_cons	PROVED	Products from the vacuum are independent of the creation order
+417–421	ParticleLoss.Occupation.sector_basis	PROVED	Any mode basis gives a basis of occupation products
+417–421	ParticleLoss.Occupation.joint_span	PROVED	Joint span of occupations meeting the selected modes
+417–421	ParticleLoss.Occupation.count_meeting	PROVED	Number of occupations meeting the selected modes
+417–421	ParticleLoss.Occupation.joint_dimension	PROVED	Exact joint span dimension for arbitrary mode bases
+382–386	ParticleLoss.Invariant.fixed_iff	PROVED	Phase and translation tests characterize fixed forms in normalized coordinates
+382–386	ParticleLoss.Invariant.dual_scalar	PROVED	Matrices commuting with all dual shifts and phases are scalar
+382–386	ParticleLoss.Invariant.dual_copies	PROVED	Centered survivor rows transform by the dual generators
+382–386	ParticleLoss.Invariant.tables	PROVED	The free entries of an intertwiner are indexed by centered survivors
+382–386	ParticleLoss.Invariant.derivative	PROVED	The derivative intertwines exactly for invariant forms
+382–386	ParticleLoss.Invariant.inverse_derivative	PROVED	Every intertwiner has a unique invariant preimage
+382–386	ParticleLoss.Invariant.derivative_trace	PROVED	The trace identity for arbitrary forms
+382–386	ParticleLoss.Invariant.scalar_gram	PROVED	The scalar Gram formula for two invariant forms
+382–386	ParticleLoss.Invariant.code	PROVED	Perfect recovery and optimality for an orthonormal basis of the entire fixed space
+417–421	ParticleLoss.Rigidity.modes	PROVED	An orthonormal eigenbasis with exact multiplicities
+410–415	ParticleLoss.Rigidity.physical	PROVED	Physical one-body number traces and range inclusion
+417–421	ParticleLoss.Rigidity.compare	PROVED	The joint range is in the top eigenspace and satisfies the dimension comparison
+417–421	ParticleLoss.Rigidity.full	PROVED	Two or more survivors force full eigenvalue multiplicities
+421	ParticleLoss.Rigidity.uniform	PROVED	A trace-one matrix with a full eigenspace is uniform
+400–421	ParticleLoss.Rigidity.balance	PROVED	Both uniform states by the spectral route
+402–405,421	ParticleLoss.Rigidity.gram	PROVED	The physical annihilation Gram matrix from spectral balance
+228–229	ParticleLoss.Entropy.count	PROVED	Geometric multiplicity counts each real eigenvalue of a Hermitian matrix
+228–229	ParticleLoss.Entropy.probabilities	PROVED	Positive trace-one matrices have probability spectra
+228–229	ParticleLoss.Entropy.repeat_entropy	PROVED	Repeating and rescaling the nonzero spectrum adds log K
+228–229	ParticleLoss.Entropy.reference_entropy	PROVED	Normalization and entropy of the joint product state
+228–229	ParticleLoss.Entropy.purified	PROVED	The survivor and joint reference-environment entropies agree
+228–229	ParticleLoss.Entropy.environment	PROVED	The further trace sends the normalized code output to the common marginal
+228–229	ParticleLoss.Entropy.code_value	PROVED	Coherent information on the code equals log K for K positive
+219	ParticleLoss.Transport.density	PROVED	Kraus maps satisfying the trace condition preserve density matrices
+219	ParticleLoss.Transport.transition	PROVED	Squared entries in spectral bases transport eigenvalues with fixed row and column sums
+219	ParticleLoss.Transport.classical_bound	PROVED	Entropy difference from scalar concavity for transition weights
+219	ParticleLoss.Transport.uniform_image	PROVED	The uniform state maps to the uniform state under the further trace
+219	ParticleLoss.Transport.inequality	PROVED	Entropy difference at most log of survivor dimension divided by lost dimension
+219	ParticleLoss.Transport.contraction	PROVED	Relative entropy contraction against the two uniform states
+213–215,219	ParticleLoss.Transport.converse	PROVED	Dimension bound by entropy without an independence hypothesis
+189–194	ParticleLoss.Raw.boson_isometry	PROVED	Unrestricted bosons preserve pairings in ordered tensor coordinates
+178,194–199	ParticleLoss.Raw.boson_survivors	PROVED	Unrestricted bosons give the survivor channel under any placement
+178,194–199	ParticleLoss.Raw.boson_lost	PROVED	Unrestricted bosons give the complementary channel under any placement
+205	ParticleLoss.Raw.boson_count	PROVED	Unrestricted bosons give the independent loss block by summing over erased positions
+189–194	ParticleLoss.Raw.square_isometry	PROVED	Fermions and hard-core bosons preserve pairings in ordered tensor coordinates
+178,194–199	ParticleLoss.Raw.square_survivors	PROVED	Fermions and hard-core bosons give the survivor channel under any placement
+178,194–199	ParticleLoss.Raw.square_lost	PROVED	Fermions and hard-core bosons give the complementary channel under any placement
+205	ParticleLoss.Raw.square_count	PROVED	Fermions and hard-core bosons give the independent loss block by summing over erased positions
+222–226	ParticleLoss.Resolvent.continuous	PROVED	Continuous scalar kernel for nonnegative eigenvalues including zero
+222–226	ParticleLoss.Resolvent.integral	PROVED	Weighted scalar integral with the zero-output support condition
+222–226	ParticleLoss.Resolvent.square	PROVED	Exact remainder and maximizing complex entry at an interior parameter
+222–226	ParticleLoss.Resolvent.support	PROVED	A zero output eigenvalue receives no weight from a positive input eigenvalue
+222–226	ParticleLoss.Resolvent.integrable	PROVED	Integrability of the finite weighted kernel sum
+222–226	ParticleLoss.Resolvent.entropy_integral	PROVED	Integrated total equals d minus one minus the entropy difference
+65,207–211	ParticleLoss.Copies.independent_iff	PROVED	For positive K the restricted errors are independent exactly when the column Gram is positive definite
+65	ParticleLoss.Copies.diagonalize	PROVED	A unitary diagonalization with strictly positive eigenvalues
+65	ParticleLoss.Copies.rotated	PROVED	Diagonal Gram for each rotated block with orthogonality between distinct logical labels
+65	ParticleLoss.Copies.orthogonal	PROVED	Identity Gram for the joint logical and loss index after normalization
+65	ParticleLoss.Copies.independent_copies	PROVED	A correcting code with independent errors gives one orthogonal copy per loss label
+65	ParticleLoss.Copies.counting_bound	PROVED	Bound by counting independent error copies without assuming a further trace
+222–226	ParticleLoss.Variational.linear	PROVED	The trial expression is real linear in the input when tests are fixed
+222–226	ParticleLoss.Variational.diagonal_score	PROVED	Spectral basis change converts each trial score to scalar gains
+222–226	ParticleLoss.Variational.maximum	PROVED	The integrand is the attained maximum over all test families at interior parameters
+222–226	ParticleLoss.Variational.recover	PROVED	Integral expression for coherent information on survivor densities
+222–226	ParticleLoss.Variational.convex	PROVED	The integrand is convex in the state at each interior parameter
+222–226	ParticleLoss.Variational.concave	PROVED	Concavity for survivor density matrices with a fixed further trace
+222–226	ParticleLoss.Variational.mixtures	PROVED	The finite mixture inequality for coherent information
+382	ParticleLoss.Forms.read_back	PROVED	Recovery of occupation coefficients from the polynomial
+382	ParticleLoss.Forms.homogeneous	PROVED	The polynomial realization has exactly the full homogeneous range
+382	ParticleLoss.Forms.monomial	PROVED	A unit occupation has the reciprocal factorial square root normalization
+382	ParticleLoss.Forms.isometry	PROVED	The factorial pairing preserves complex inner products at fixed degree
+382	ParticleLoss.Forms.orthonormal	PROVED	Normalized monomials are orthonormal
+382–385	ParticleLoss.Forms.differentiation	PROVED	Ordinary partial differentiation acts by normalized annihilation
+382–385	ParticleLoss.Forms.directional	PROVED	The directional derivative contracts the annihilation table with the dual input
+386	ParticleLoss.Forms.irreducible	PROVED	Translations and inverse character phases act irreducibly on the dual
+222–226	ParticleLoss.Dilation.isometry	PROVED	The stacked Kraus matrix is isometric
+222–226	ParticleLoss.Dilation.marginal	PROVED	Summing over the appended Kraus label gives the original channel
+222–226	ParticleLoss.Dilation.preserves	PROVED	Isometric dilation preserves nonzero multiplicities, trace-one positivity and entropy
+222–226	ParticleLoss.Dilation.identity	PROVED	Coherent information equals conditional entropy on the dilated output
+222–226	ParticleLoss.Dilation.slice_sum	PROVED	Summing coordinate slices gives the partial trace of every bipartite matrix
+222–226	ParticleLoss.Dilation.partial_further	PROVED	Coordinate trace meets the simulation identities for the label-copying split
+222–226	ParticleLoss.Dilation.conditional_concave	PROVED	Concavity of conditional entropy on all finite bipartite density matrices
+194–199,222–226	ParticleLoss.Input.pure_outputs	PROVED	Kraus representation of both outputs on rank-one input states
+222–226	ParticleLoss.Input.mixed	PROVED	Density and simulation of the complementary channel on arbitrary input states
+222–226	ParticleLoss.Input.conditional	PROVED	Input coherent information is conditional entropy after dilation
+222–226	ParticleLoss.Input.concave	PROVED	Concavity on the original input density matrices
+228–229	ParticleLoss.Input.code	PROVED	Both output states and coherent information of the normalized code projector
+222–226	ParticleLoss.Input.boson	PROVED	Coherent information concavity for unrestricted bosons through half loss
+222–226	ParticleLoss.Input.square_free	PROVED	Coherent information concavity for both square-free models through half loss
+327	ParticleLoss.Endpoints.binomial	PROVED	A polynomial for every fixed-degree binomial with leading coefficient the reciprocal factorial
+323	ParticleLoss.Endpoints.largest	PROVED	The greatest admissible mode count at or below q and its explicit gap
+323–327	ParticleLoss.Endpoints.ratio_error	PROVED	Uniform relative estimate at every nearby count for each of the three ratios
+323–327	ParticleLoss.Endpoints.endpoints	PROVED	Both displayed ratios have the claimed leading term at the original mode count
+229	ParticleLoss.Covariance.invariant	PROVED	Unitary conjugation preserves the density condition and entropy
+229	ParticleLoss.Covariance.channels	PROVED	Both channels are covariant on mixed inputs under a compatible triple of unitary actions
+229	ParticleLoss.Covariance.information	PROVED	The two marginal entropies and coherent information are unchanged
+228–229	ParticleLoss.Covariance.code_value	PROVED	Coherent information stays log K after a compatible change of modes on the code state
+231	ParticleLoss.Covariance.uniform_entropy	PROVED	The entropy of a uniform state is the logarithm of its positive sector dimension
+231	ParticleLoss.Covariance.average_bound	PROVED	Concavity yields the bound given one finite mixture making both marginals uniform
+229–231	ParticleLoss.HardCore.unitary	PROVED	Unit-modulus phases and mode permutations act unitarily on each hard-core sector
+229–231	ParticleLoss.HardCore.respects	PROVED	A common mode change intertwines the hard-core split at every loss count
+231	ParticleLoss.HardCore.dephase	PROVED	Independent mode signs preserve the diagonal and cancel all off-diagonal terms
+231	ParticleLoss.HardCore.transitive	PROVED	A permutation of the modes carries any occupation to any other of the same size
+231	ParticleLoss.HardCore.diagonal_mean	PROVED	The permutation mean of each diagonal entry is the trace divided by sector size
+231	ParticleLoss.HardCore.uniform_average	PROVED	The finite sign and permutation distribution sends every density to the uniform state
+229–231	ParticleLoss.HardCore.bound	PROVED	The hard-core logarithmic bound by a single simultaneous average and input concavity
+229–231	ParticleLoss.Power.tensor_mul	PROVED	Identical mode actions on every ordered position preserve matrix multiplication
+229–231	ParticleLoss.Power.tensor_unitary	PROVED	The ordered tensor power of a unitary matrix is unitary
+189–194,229	ParticleLoss.Power.isometric	PROVED	The ordered coordinate embedding has orthonormal columns given pairing preservation
+229	ParticleLoss.Power.restriction	PROVED	Compression agrees with restriction to an invariant isometric image
+229–231	ParticleLoss.Power.sector_laws	PROVED	The restricted unitary action preserves the inner product and obeys the product formula
+194–199,229	ParticleLoss.Power.grouped_action	PROVED	Grouping ordered positions gives the ordinary transpose on the lost tensor index
+229	ParticleLoss.Power.respects	PROVED	Compatible grouping and stability of the three sector images imply split covariance
+229–231	ParticleLoss.SectorAction.symmetric_stable	PROVED	Applying the same mode matrix in each position preserves the symmetric occupation image
+229–231	ParticleLoss.SectorAction.repeated	PROVED	Transformed alternating amplitudes vanish on repeated output labels
+229–231	ParticleLoss.SectorAction.exterior_stable	PROVED	Applying the same mode matrix in each position preserves the alternating occupation image
+229–231	ParticleLoss.SectorAction.symmetric_laws	PROVED	The symmetric mode action is unitary for a unitary input and respects left multiplication
+229–231	ParticleLoss.SectorAction.exterior_laws	PROVED	The exterior mode action is unitary for a unitary input and respects left multiplication
+229	ParticleLoss.SectorAction.boson	PROVED	All unitary mode changes intertwine the unrestricted bosonic split at every loss count
+229	ParticleLoss.SectorAction.fermion	PROVED	All unitary mode changes intertwine the fermionic split at every loss count
+231	ParticleLoss.Schur.simple	PROVED	Diagonal separation and directed linkage imply irreducibility on nonempty coordinates
+231	ParticleLoss.Schur.scalar	PROVED	A commuting matrix is scalar under the same separation and linkage hypotheses
+231	ParticleLoss.Schur.uniform_of_commutes	PROVED	A commuting trace-one matrix is the normalized identity
+231	ParticleLoss.Schur.sym_turn	PROVED	A one-mode multiplier acts by its power at the occupation multiplicity
+231	ParticleLoss.Schur.ext_turn	PROVED	On an exterior occupation the exponent of a one-mode multiplier is its membership count
+231	ParticleLoss.Schur.symmetric_separates	PROVED	Unitary single-mode phases distinguish symmetric occupations
+231	ParticleLoss.Schur.exterior_separates	PROVED	Unitary single-mode phases distinguish exterior occupations
+231	ParticleLoss.Linkage.mixing	PROVED	A unitary changing only the phase of the constant vector has no zero entries
+231	ParticleLoss.Linkage.dense_column	PROVED	A full input power of a single mode with a nonvanishing column reaches every symmetric occupation
+231	ParticleLoss.Linkage.perm_entry	PROVED	The exterior permutation coefficient at the relabeled subset is nonzero
+231	ParticleLoss.Linkage.sym_link	PROVED	A fully repeated occupation links all symmetric occupations using the unitary and its adjoint
+231	ParticleLoss.Linkage.ext_link	PROVED	Permutations give directed links between exterior occupations
+231	ParticleLoss.Linkage.symmetric_irreducible	PROVED	Irreducibility and uniqueness of a commuting trace-one matrix on each symmetric sector with at least one mode
+231	ParticleLoss.Linkage.exterior_irreducible	PROVED	Irreducibility and uniqueness of a commuting trace-one matrix on each nonempty exterior sector
+280	ParticleLoss.Balance.minimum	PROVED	Existence of a global minimum over colorings and probability weights
+280	ParticleLoss.Balance.boundary	PROVED	Linear dependence frees an index at a hypothetical positive minimum
+280	ParticleLoss.Balance.colorful	PROVED	Zero-sum choices yield zero in a convex combination taking one choice per index
+280	ParticleLoss.Balance.distributions	PROVED	Disjoint probability distributions with the same mean under the strict dimension condition
+231	ParticleLoss.Haar.compact	PROVED	Compactness of the full unitary group of the mode space
+231	ParticleLoss.Haar.exists_probability	PROVED	Existence of a normalized Haar measure on the full unitary group
+231	ParticleLoss.Haar.actions	PROVED	Both occupation representations are continuous unitary actions
+231	ParticleLoss.Haar.central	PROVED	The orbit is integrable and its normalized mean commutes with the action and preserves trace
+231	ParticleLoss.Haar.boson	PROVED	The unrestricted boson Haar average is uniform for any density with at least one mode
+231	ParticleLoss.Haar.fermion	PROVED	The fermionic Haar average is uniform for any density on a nonempty sector
+222–231	ParticleLoss.HaarBound.entropy_cont	PROVED	Continuity of entropy on the full set of densities, including singular states
+222–231	ParticleLoss.HaarBound.info_cont	PROVED	Continuity of coherent information on input densities under the further-trace hypotheses
+229–231	ParticleLoss.HaarBound.images	PROVED	The two channels carry a single averaged input to their two unitary orbit means
+229–231	ParticleLoss.HaarBound.jensen	PROVED	The Haar-averaged input has at least the original coherent information
+231	ParticleLoss.HaarBound.bound	PROVED	Two uniform Haar marginals give the logarithmic entropy bound
+231	ParticleLoss.HaarBound.boson	PROVED	Full symmetric-power averaging bound using a normalized left-invariant probability measure
+231	ParticleLoss.HaarBound.fermion	PROVED	Full exterior-power averaging bound using a normalized left-invariant probability measure
+280	ParticleLoss.Separated.distance	PROVED	Intersection separation is equivalent to the stated half binary distance condition
+280	ParticleLoss.Separated.probabilities	PROVED	For each occupation the uniform law on contained loss sets is a probability vector
+280	ParticleLoss.Separated.loss_matrix	PROVED	Separation forces a diagonal loss matrix for any pair of vectors supported on the family
+280	ParticleLoss.Separated.orthogonal	PROVED	Disjoint probability weights give orthonormal square-root words
+280	ParticleLoss.Separated.common	PROVED	The common means supply the common loss matrix and cross-word zeros
+280	ParticleLoss.Separated.guarantee	PROVED	One encoder on an arbitrary nonempty separated family reaches the cap-one ceiling for both square-free statistics
+437,440–446	ParticleLoss.Binary.count_bijective	PROVED	The particle count in the first printed mode indexes the two-mode occupation basis
+437	ParticleLoss.Binary.bit_bijective	PROVED	The Boolean loss label parametrizes the one-particle sector
+437,440–446	ParticleLoss.Binary.represent	PROVED	Every physical vector has a representative supported on the finite count range
+437,440–446	ParticleLoss.Binary.pairing	PROVED	The weighted inner product equals the physical inner product
+189–194,457–464	ParticleLoss.Binary.ordered	PROVED	A binary string has the raw amplitude at its first-mode count
+194–199,464–469	ParticleLoss.Binary.split_entry	PROVED	The two-group physical split gives the weighted Hankel array for arbitrary group sizes
+339–342,437,457–462	ParticleLoss.Binary.one_loss	PROVED	Losing a single particle selects the matching weighted slice
+437,440–446	ParticleLoss.Binary.orthogonal	PROVED	The two orthogonality tests agree for raw encoders with finite support in the prescribed range
+189–194,437	ParticleLoss.DecoderChange.word	PROVED	A canonical supported word represents each physical two-mode vector
+207–211,437	ParticleLoss.DecoderChange.columns	PROVED	The decoder conversions restore every physical column after reindexing the finite outcomes
+207–211,437	ParticleLoss.DecoderChange.tp	PROVED	Trace preservation is equivalent to the weighted completeness equations
+207–211,437	ParticleLoss.DecoderChange.amplitude	PROVED	Decoded amplitudes agree separately for each loss bit and each outcome
+207–211,437	ParticleLoss.DecoderChange.recovers	PROVED	The full recovery conditions agree on all logical matrix units
+207–211,437	ParticleLoss.DecoderChange.transport	PROVED	Every finite physical recovery gives a weighted decoder with no loss record
+172,207–211,437	ParticleLoss.DecoderChange.corrects	PROVED	The physical and weighted correction tests are equivalent for supported raw encoders
+172,207–211,437	ParticleLoss.DecoderChange.physical_corrects	PROVED	Every physical two-mode encoder satisfies the one-loss correction test exactly when its canonical words do
+437,457	ParticleLoss.Rotation.remove_phase	PROVED	Every two-mode unitary factors as a scalar phase times a special unitary
+437,457	ParticleLoss.Rotation.scalar	PROVED	In the symmetric power of degree n the scalar factor acts by its nth power
+437,457	ParticleLoss.Rotation.irreducible	PROVED	The degree-n symmetric two-mode action is irreducible under SU(2)
+457	ParticleLoss.Rotation.inequivalent	PROVED	The dimensions distinguish the symmetric powers of different degrees
+464	ParticleLoss.Rotation.symplectic	PROVED	The determinant-one two-mode action preserves the alternating form
+464	ParticleLoss.Rotation.reversal	PROVED	The symmetric power of the alternating form is a real unitary matrix
+464	ParticleLoss.Rotation.signed	PROVED	The linear reversal signs the output count and reverses the input index
+464	ParticleLoss.Rotation.dual	PROVED	The unitary reversal intertwines the dual and original spin actions, also in transpose form
+457–462	ParticleLoss.SpinTrace.operator_onto	PROVED	Every physical operator has an array of weighted binary coordinates
+457–462	ParticleLoss.SpinTrace.reduction	PROVED	Physical one-particle trace equals the two-term reduction in weighted coordinates
+457	ParticleLoss.SpinTrace.equivariant	PROVED	The trace commutes with SU(2) conjugation on every complex operator
+457–462	ParticleLoss.SpinTrace.adjoint	PROVED	The explicit sum of adjoint Kraus products is the Hilbert–Schmidt adjoint
+457–462	ParticleLoss.SpinTrace.coherent_test	PROVED	A coherent test of the adjoint scales by the squared norm of the mode pair
+457–462	ParticleLoss.SpinTrace.unit_test	PROVED	Unit coherent inputs give the same test at consecutive degrees
+462	ParticleLoss.SpinTrace.determined	PROVED	Unit coherent expectations determine arbitrary complex operators
+462	ParticleLoss.SpinTrace.injective	PROVED	The adjoint of one-particle trace is injective
+457–462	ParticleLoss.SpinTrace.onto	PROVED	The physical one-particle trace is surjective by the weighted coordinate reduction
+464	ParticleLoss.SpinKernel.first	PROVED	Applying the real unitary to the second tensor factor preserves the first marginal
+464	ParticleLoss.SpinKernel.undo	PROVED	Turning the top-spin embedding gives the equal physical split
+462–464	ParticleLoss.SpinKernel.signed_iff	PROVED	Signed reversal in raw words is equivalent to the physical top-spin embedding
+457–464	ParticleLoss.SpinKernel.kernel	PROVED	The entire physical one-particle trace kernel is the image of the top-spin embedding
+464	ParticleLoss.SpinKernel.intertwine	PROVED	Embedding intertwines symmetric rotations with conjugation on operators
+462–464	ParticleLoss.SpinKernel.pull_adjoint	PROVED	The explicit sum of cut adjoints is the Hilbert–Schmidt adjoint of the embedding
+462–464	ParticleLoss.SpinKernel.left_inverse	PROVED	The displayed adjoint is a linear left inverse of the embedding
+464	ParticleLoss.SpinKernel.isometric	PROVED	The embedding preserves the complex inner product
+462–464	ParticleLoss.SpinKernel.pull_action	PROVED	The adjoint takes conjugation to the symmetric action on the highest spin
+457–462	ParticleLoss.SpinSeries.step_bijective	PROVED	Trace together with the top-spin adjoint gives a linear bijection at each step
+457–464	ParticleLoss.SpinSeries.step_action	PROVED	The two coordinates transform under conjugation and the top symmetric power
+457–464	ParticleLoss.SpinSeries.decomposition	PROVED	Simultaneous equivariant coordinates where tracing deletes exactly the final block
+457–464	ParticleLoss.SpinSeries.multiplicity_one	PROVED	One copy of each integer spin from zero to n, irreducible and pairwise inequivalent
+359	ParticleLoss.Hanani.holes	PROVED	An almost parallel class corresponds to its unique omitted point in the residual class
+359–365	ParticleLoss.Hanani.sizes	PROVED	The residual and almost parallel class sizes follow from their coverage
+359	ParticleLoss.Hanani.forget_sizes	PROVED GIVEN Hanani.ExistenceInput	The published almost parallel existence implies the weaker Families.HananiInput
+359–366	ParticleLoss.Hanani.realize	PROVED GIVEN Hanani.ExistenceInput	The same triples have both exact class sizes and give the decoder
+504	ParticleLoss.Hanani.seven	PROVED	No Hanani triple system exists in order seven
+449–464	ParticleLoss.SpinProjector.operators	PROVED	Projector and centered operator in orthonormal occupation coordinates
+464–469	ParticleLoss.SpinProjector.marginals	PROVED	All symmetric reductions in physical occupation coordinates
+450–454	ParticleLoss.SpinProjector.identity	PROVED	Partial trace of the identity on the two-mode sector
+450–464	ParticleLoss.SpinProjector.traces	PROVED	At equality the physical projector has scalar trace output and its centered part is top spin
+464–468	ParticleLoss.SpinProjector.square	PROVED	Physical centered square and its trace for any orthonormal encoder
+464–469	ParticleLoss.SpinProjector.normalized	PROVED	Physical unit vector, positive normalization, exact first marginal and all lower marginals
+437	ParticleLoss.SpinLink.one_body	PROVED	One-body entries on physical occupation vectors agree with the two raw slices
+437	ParticleLoss.SpinLink.mean_iff	PROVED	Zero mean spin is equivalent to the half-identity marginal on all unit vectors in the image
+437	ParticleLoss.SpinLink.images	PROVED	Polarization yields the physical loss-image Gram matrix including the factor one half
+437	ParticleLoss.SpinLink.bound	PROVED	Physical zero-spin bound and unrounded obstruction for all orthonormal encoders
+437	ParticleLoss.SpinLink.perfect_mean	PROVED	Perfect one-loss codes with at least three particles have zero mean spin
+172,439–494	ParticleLoss.SpinLink.attainment	PROVED	The original physical recovery formulation attains exact equality precisely at two, four and six particles
+478–483	ParticleLoss.SpinLink.coherent_independent	PROVED	Cancel the common nonzero coherent factor on the natural grid and extract both monomial coefficients
+504	ParticleLoss.Thirteen.normal	PROVED	Two grid shapes suffice for partitions with four triples, distinct holes and no repeated pair
+504	ParticleLoss.Thirteen.paired	PROVED	Each pair of near classes in an order-thirteen resolution has this form
+504	ParticleLoss.Thirteen.thirteen	PROVED	A kernel-checked exhaustion forbids a Hanani system of order thirteen
+178–186,390	ParticleLoss.Ladder.physical	PROVED	The coordinate annihilation matrix agrees with the unnormalized physical map
+390–398	ParticleLoss.Ladder.ccr	PROVED	Annihilation times creation equals the ordered generator plus the diagonal term
+390–398	ParticleLoss.Ladder.commute	PROVED	Two successive annihilations commute
+390–398	ParticleLoss.Ladder.total	PROVED	The sum of number operators on each sector is the particle count times the identity
+390–398	ParticleLoss.Ladder.duality	PROVED	Double contraction and the lift are adjoint for the Hilbert–Schmidt inner product
+390–398	ParticleLoss.Ladder.sandwich	PROVED	Lifting a contraction is the sum of conjugations by the one-body matrix units
+390–398	ParticleLoss.Ladder.commutator	PROVED	The doubled commutator is scalar on all sectors including the vacuum
+390–398	ParticleLoss.Ladder.lift_unit	PROVED	Lifting each generator to the following sector multiplies by the old particle count
+390–398	ParticleLoss.Layers.complete	PROVED	The finite sum of the recursively defined components recovers every matrix
+390–398	ParticleLoss.Layers.eigen	PROVED	Each component has the specified contraction and lift eigenvalue
+390–398	ParticleLoss.Layers.strict	PROVED	The contraction and lift eigenvalues are strictly decreasing
+390–398	ParticleLoss.Layers.pairing	PROVED	Orthogonal projection preserves pairing against the corresponding eigenspace
+390–398	ParticleLoss.Layers.fixes	PROVED	The projection acts identically on the full eigenspace
+390–398	ParticleLoss.Layers.mutually	PROVED	Distinct projections annihilate each other and each is idempotent
+390–398	ParticleLoss.Layers.scalar	PROVED	The degree-zero projection is the normalized trace times identity
+390–398	ParticleLoss.Degree.move	PROVED	Commuting a generator past the iterated lift gives one insertion per step
+390–398	ParticleLoss.Degree.range_eq	PROVED	The span of products through degree j equals the lift range from j
+390–398	ParticleLoss.Degree.membership	PROVED	Degree at most j is equivalent to vanishing of every higher component
+390–398	ParticleLoss.Degree.difference	PROVED	The jth layer is the orthogonal difference between consecutive degree spaces
+390–398	ParticleLoss.Degree.nonzero	PROVED	All layers through the particle count are nonzero at two or more modes
+390–393	ParticleLoss.OneFrame.positive	PROVED	The degree-one frame multiplier is positive at positive particle counts and at least two modes
+390–393	ParticleLoss.OneFrame.member	PROVED	Each centered generator lies in the first layer
+390–393	ParticleLoss.OneFrame.parseval	PROVED	The generator frame divided by its multiplier gives the degree-one projection
+390–393	ParticleLoss.OneFrame.shifted	PROVED	The normalized sandwich map is a scalar shift of the contraction composite divided by the multiplier
+390–393	ParticleLoss.OneFrame.coefficient	PROVED	The map on every layer has exactly the displayed coefficient
+390–393	ParticleLoss.OneFrame.transform	PROVED	The degree-one transform with the printed coefficients acts on all operators
+390–398	ParticleLoss.Distribution.projector	PROVED	Orthonormal columns give the Hermitian idempotent with trace K
+390–398	ParticleLoss.Distribution.length_sq	PROVED	Each distribution entry is a squared projection length scaled by D/K
+390–398	ParticleLoss.Distribution.nonnegative	PROVED	All in-range entries of the distance distribution are nonnegative
+390–398	ParticleLoss.Distribution.mass	PROVED	Scalar layer and total masses on a positive dimensional orthonormal code
+390–398	ParticleLoss.Distribution.transform_code	PROVED	The degree-one transform identity for the physical code matrix
+390–398	ParticleLoss.Distribution.norm_formula	PROVED	The first entry as a sum of squared traces against centered one-body generators
+390–398	ParticleLoss.Distribution.vanishing	PROVED	Vanishing of the first entry is equivalent to orthogonality to the centered frame
+50,184	ParticleLoss.Majorana.full_space	PROVED	The explicit five stabilizers select the eight complementary pairs including the vacuum and filled state
+50,184	ParticleLoss.Majorana.intersection	PROVED	The four-particle intersection is exactly the span of the seven remaining complementary pairs
+50,184	ParticleLoss.Majorana.plane_words	PROVED	The seven orthonormal sums are the affine plane words and correct the physical fermionic one-loss channel
+184	ParticleLoss.Majorana.error_gram	PROVED	The identity and sixteen single Majorana errors give orthogonal isometric copies of the full code
+184	ParticleLoss.Majorana.correction	PROVED	One recovery handles every globally normalized Kraus family in the single-error span including the identity
+184	ParticleLoss.Majorana.annihilation	PROVED	Annihilation is a complex linear combination of two Majorana operators
+184	ParticleLoss.Majorana.one_loss	PROVED	Reordering the three survivors before the lost mode contributes a minus sign
+390–398	ParticleLoss.Detection.products	PROVED	Ordered generators agree with the physical one-body products using the first index as bra
+390–398	ParticleLoss.Detection.centered_test	PROVED	Centered compression is the traceless one-particle matrix test
+390–398	ParticleLoss.Detection.orthogonal_iff	PROVED	Zero degree-one weight is equivalent to orthogonality to all traceless generators at positive K
+398	ParticleLoss.Detection.detects	PROVED	Correcting one loss makes every centered compression scalar
+390–398	ParticleLoss.Detection.equality	PROVED	Detection gives equality between degree-one weight and K times its transform on every code
+390–398	ParticleLoss.EqualityClause.identity	PROVED	The identity for the separated residual before imposing equality
+390–398	ParticleLoss.EqualityClause.bound	PROVED	The two-branch upper bound for all correcting encoders
+398	ParticleLoss.EqualityClause.vanishes	PROVED	At the larger first branch for three or more particles the degree-one weight vanishes
+398	ParticleLoss.EqualityClause.balance	PROVED	At exact equality the degree-one argument gives traceless orthogonality and the uniform one-body marginal
+207	ParticleLoss.Physical.supported_iff	PROVED	A matrix is supported on the code exactly when it is an encoded logical matrix
+207	ParticleLoss.Physical.reencode	PROVED	Re-encoding a valid decoder restores every operator supported on the code
+207–211	ParticleLoss.Physical.equivalent	PROVED	For positive K restoring all supported density matrices is equivalent to logical matrix-unit recovery
+207–211	ParticleLoss.Physical.boson	PROVED	The physical restoration criterion for unrestricted bosons at positive code dimension
+207–211	ParticleLoss.Physical.square	PROVED	The physical restoration criterion for fermions and hard-core bosons at positive code dimension
+368–378	ParticleLoss.Ten.certify	PROVED	Incidence counts for a table of partitions imply the full augmented design
+368–378,386	ParticleLoss.Ten.resolution	PROVED	Direct augmented system on the nine ternary affine points together with infinity
+348,368–386	ParticleLoss.Ten.ten_modes	PROVED	The specified 21 classes and extra word attain the unconditional optimum of 22 at ten modes
+368–380,502	ParticleLoss.Pairing.shifts	PROVED	Nonzero cyclic translations pair precisely the distinct edges of each matching in both orientations
+368–380,502	ParticleLoss.Pairing.exists_cross	PROVED	A family of classes for all mixed triples with distinct base points exists at every even order at least two
+359,380	ParticleLoss.Kirkman.certify	PROVED	Three equal labels per cell and unique agreement per pair give a resolvable Steiner triple system
+359,386	ParticleLoss.Kirkman.resolution	PROVED	An explicit Kirkman resolution by seven translates on fifteen modes
+359–366,380	ParticleLoss.Kirkman.all_codes	PROVED	A single resolvable triple system supplies optima for all three statistics
+359,380,386	ParticleLoss.Kirkman.fifteen_modes	PROVED	On fifteen modes both square-free optima are seven and the unrestricted three-boson optimum is eight
+368–380,502	ParticleLoss.DoubleDesign.partition	PROVED	Every doubled label partitions both copies of the point set
+368–380,502	ParticleLoss.DoubleDesign.triples	PROVED	All triples occur in a unique labelled quadruple in the doubled system
+368–380,502	ParticleLoss.DoubleDesign.doubling	PROVED	Any even augmented design on at least two points gives an ordinary resolution at twice its order
+359,380	ParticleLoss.KirkmanProduct.positions	PROVED	Number the three points in each outer cell independently of the shift
+359,380	ParticleLoss.KirkmanProduct.multiply	PROVED	Two resolutions give a product table when the inner order is odd
+359,380	ParticleLoss.KirkmanProduct.closure	PROVED	Product closure of Kirkman orders for any positive inner order
+359,380,386	ParticleLoss.KirkmanProduct.codes	PROVED	Unconditional optima in all three sectors at every positive power of fifteen times any power of three
+348,368–386,502	ParticleLoss.FourDesigns.iterate	PROVED	Iterate from any supplied augmented resolution, obtaining ordinary systems at all positive doublings
+348,368–386,502	ParticleLoss.FourDesigns.tens	PROVED	Direct optima at ten times powers of two, with both square-free sectors from twenty onwards
+368–380,502	ParticleLoss.FourDesigns.ordinary_of_augmented	PROVED GIVEN AugmentedInput	Ordinary quadruple existence over its full range follows from augmented existence
+348,368–378	ParticleLoss.FourDesigns.optimal	PROVED GIVEN AugmentedInput	The unrestricted four-particle optimum throughout the stated range from augmented existence alone
+348,368–380	ParticleLoss.FourDesigns.all_codes	PROVED GIVEN AugmentedInput	All three optima in the ordinary residues from augmented existence alone
+348,368–386	ParticleLoss.Fourteen.seed	PROVED	Thirty-nine explicit classes give the unrestricted four-boson optimum of forty at fourteen modes
+348,368–386,502	ParticleLoss.Fourteen.family	PROVED	All doublings of the fourteen-mode seed, with ordinary resolutions and square-free codes starting at twenty-eight
+359	ParticleLoss.Nineteen.certify	PROVED	A positive color table with exact pair and omission counts yields a Hanani triple system
+359,365	ParticleLoss.Nineteen.nineteen	PROVED	An explicit nineteen-mode resolution has nine classes of six triples and one class of three
+347,359–366	ParticleLoss.Nineteen.code	PROVED	The specified nineteen-mode cubic code attains the unconditional optimum of ten
+368–380	ParticleLoss.SortedDesign.sorted	PROVED	The strictly increasing pair and triple tests imply the full augmented certificate
+348,368–386,502	ParticleLoss.SortedDesign.from_table	PROVED	Any verified table in the stated range gives an explicit optimal encoder and its doubled family
+359,380	ParticleLoss.Starter.translate	PROVED	Any two distinct points have precisely one shift into a common triple of a valid starter
+359,380	ParticleLoss.Starter.table	PROVED	Developing a starter gives a partition table with unique pair agreement
+359,380,386	ParticleLoss.Starter.codes	PROVED	The developed resolution realizes all three optimal codes given the finite starter
+348,368–380	ParticleLoss.TwentyTwo.verified	PROVED	The 91-row table on 22 points has every required sorted triple, pair and cell size
+348,368–386,502	ParticleLoss.TwentyTwo.codes	PROVED	Four unrestricted bosons at 22 modes attain 92 dimensions with square-free optima on positive doublings
+368–380,502	ParticleLoss.Starters.shapes	PROVED	The six shapes have four distinct points each with marked representatives up to sign
+368–380,502	ParticleLoss.Starters.translated	PROVED	Translations by the prime subfield partition the 72 points outside the subfield of order nine
+368–380,502	ParticleLoss.Starters.normalized	PROVED	The normalized ordered triples give exactly the 72 ratios outside the subfield of order nine
+368–380,502	ParticleLoss.PlaneRows.row_change	PROVED	All descriptions of a fixed three-point row differ by translation along it and optional direction reversal
+368–380,502	ParticleLoss.PlaneRows.outside_iff	PROVED	Normalizing by the row coordinates identifies the complement of its nine-point line
+368–380,502	ParticleLoss.PlaneRows.valid	PROVED	Mixed blocks have four distinct points and avoid the containing line
+368–380,502	ParticleLoss.PlaneRows.covers	PROVED	Each outside point belongs to a unique mixed block for that row
+368–380,502	ParticleLoss.PlaneCover.outside_sample	PROVED	A normalized ordered sample stays noncollinear over the nine-element subfield after a similarity
+368–380,502	ParticleLoss.PlaneCover.excludes	PROVED	No three different points of a mixed block lie on a nine-point line
+368–380,502	ParticleLoss.PlaneCover.incidence	PROVED	A noncollinear triple determines one mixed row and block pair in the plane of order nine
+368–380,502	ParticleLoss.LineIndex.through	PROVED	Two distinct points determine the line over the field of order nine
+368–380,502	ParticleLoss.LineIndex.parent	PROVED	Each short row has a unique containing nine-point line
+368–380,502	ParticleLoss.LineIndex.count	PROVED	The field of order nine contains twelve different affine three-point lines
+368–380,502	ParticleLoss.LineIndex.twelve	PROVED	On each nine-point line the three-point rows admit a bijection with twelve labels
+348,368–380,502	ParticleLoss.Relabel.rename	PROVED	Point and row equivalences preserve each incidence condition of an augmented resolution
+348,368–380,502	ParticleLoss.Relabel.finite	PROVED	On finite indices the intrinsic row condition equals packing and fullness for the same blocks
+348,368–386,502	ParticleLoss.Relabel.series	PROVED	Any finite augmented resolution of even order at least two gives all doubling results
+347,359–366	ParticleLoss.FieldStarter.orientation	PROVED	Opposite nonzero signs and rotation invariance by comparing the indices of opposite cubes
+347,359–366	ParticleLoss.FieldStarter.orbit	PROVED	Two cubes coincide exactly for parameters in a common orbit of a nontrivial cube root of unity
+347,359–366	ParticleLoss.FieldStarter.partition	PROVED	Every field cell has three points including the cell at infinity
+347,359–366	ParticleLoss.FieldStarter.differences	PROVED	Each allowable ordered difference determines a unique starting point including zero across copies
+347,359–366	ParticleLoss.FieldStarter.valid	PROVED	The oriented field partition satisfies the additive starter conditions
+347,359–366,380,386	ParticleLoss.FieldStarter.codes	PROVED	A field of order v congruent to one modulo six yields all three optima at 2v+1 modes without a cited design input
+348,368–380	ParticleLoss.LocalTen.restrict	PROVED	Point and row embeddings preserve all augmented incidence conditions on their images
+348,368–380	ParticleLoss.LocalTen.center_cell	PROVED	The first nine rows in the ten-point resolution pair each designated center with infinity
+348,368–380,502	ParticleLoss.LocalTen.sheet	PROVED	Every set of nine points with infinity admits a centered augmented resolution
+348,368–380,502	ParticleLoss.LocalTen.infinity_pair	PROVED	A pair containing infinity has the exact center label in the restricted resolution
+348,368–380,502	ParticleLoss.LineGlue.rows	PROVED	With a unique line and mixed completion each combined row partitions all points
+348,368–380,502	ParticleLoss.LineGlue.pairs	PROVED	The combined table has a unique occurrence of each pair as a pair
+348,368–380,502	ParticleLoss.LineGlue.triples	PROVED	Collinear and mixed triples each have a unique labelled quadruple
+348,368–380,502	ParticleLoss.LineGlue.resolution	PROVED	The union of centered line tables and mixed blocks gives an augmented resolution
+348,368–380,502	ParticleLoss.LineGlue.assemble	PROVED	With lines of size nine the mixed completion suffices for an augmented resolution
+348,368–380,502	ParticleLoss.NineGeometry.lines	PROVED	Two distinct points determine a unique line in any vector space over the field of order nine
+348,368–380,502	ParticleLoss.NineGeometry.nine	PROVED	Every nondegenerate affine line over this field has nine points
+348,368–380,502	ParticleLoss.NineGeometry.span_line	PROVED	Each flat containing two points contains their entire line
+348,368–380,502	ParticleLoss.NineGeometry.plane	PROVED	Each noncollinear triple determines exactly one plane
+348,368–380,502	ParticleLoss.NineGeometry.external	PROVED	Each line and outside point determine exactly one plane
+348,368–380,502	ParticleLoss.NineGeometry.chart	PROVED	Every plane admits a chart preserving affine lines including degenerate ones
+347,359,380	ParticleLoss.KirkmanGlue.embed	PROVED	Embedding a Kirkman resolution preserves full row coverage and labelled pair uniqueness on the images
+347,359,380	ParticleLoss.KirkmanGlue.finite_iff	PROVED	The intrinsic incidence conditions agree with a full uniform Steiner triple resolution on finite indices
+347,359,380	ParticleLoss.KirkmanGlue.center_rows	PROVED	The partners of a marked point label all rows by the elements of a prescribed half-size set
+347,359,380	ParticleLoss.KirkmanGlue.paste	PROVED	Center triples and local rows on pairwise balanced blocks combine with no repeated pair
+347,359,380	ParticleLoss.KirkmanGlue.closure	PROVED	Kirkman existence at twice each block size plus one implies it at twice the total size plus one
+348,368–380,502	ParticleLoss.MixedLift.local_unique	PROVED	Local row labels determine the full occurrence of each noncollinear triple
+348,368–380,502	ParticleLoss.MixedLift.preimage	PROVED	Each incident line has exactly one preimage in the chosen chart
+348,368–380,502	ParticleLoss.MixedLift.valid	PROVED	The lifted mixed blocks are four-sets disjoint from the row line
+348,368–380,502	ParticleLoss.MixedLift.partition	PROVED	Each mixed row partitions the complement of its line
+348,368–380,502	ParticleLoss.MixedLift.excludes	PROVED	No mixed block contains three collinear points
+348,368–380,502	ParticleLoss.MixedLift.incidence	PROVED	Each noncollinear triple determines the entire ambient labelled block
+348,368–380,502	ParticleLoss.MixedLift.fills	PROVED	After adjoining infinity the transported blocks supply the required mixed completion
+348,368–380,502	ParticleLoss.MixedLift.atlas	PROVED	The fixed charts and label choices exist on every vector space over the field of order nine
+348,368–380,502	ParticleLoss.NineSeries.resolve	PROVED	Every finite-dimensional affine space over the field of order nine together with infinity admits an augmented resolution
+348,368–386,502	ParticleLoss.NineSeries.family	PROVED	The orders one greater than a power of nine give unrestricted optima after any number of doublings and both square-free optima at positive doublings
+348,368–386,502	ParticleLoss.NineSeries.decoder_exists	PROVED	The quartic words of a witnessing augmented resolution attain the unrestricted bound and admit a recovery decoder throughout this family
+348,368–386,502	ParticleLoss.NineSeries.eighty_two	PROVED	An augmented resolution on 82 modes gives 1161 classes and an optimal unrestricted code of dimension 1162
+347,359,380	ParticleLoss.GroupDesign.balanced	PROVED	Capping every group with the same point gives one block through each pair
+347,359,380	ParticleLoss.GroupDesign.fill	PROVED	Four-point blocks and resolutions for the capped groups give a full Kirkman system
+347,359,380	ParticleLoss.GroupDesign.tile_congr	PROVED	Renaming the three-point groups preserves existence of the local design
+347,359,380	ParticleLoss.GroupDesign.inflate	PROVED	Tripling every point and replacing the expanded blocks with local designs preserves incidence
+347,359,380	ParticleLoss.GroupDesign.step	PROVED	A group-divisible design with four- and five-point blocks gives the general induction step given its local ingredients
+347,359,380	ParticleLoss.SmallGroups.four	PROVED	The four linear forms on two ternary coordinates cover every pair between different groups exactly once
+347,359,380	ParticleLoss.SmallGroups.five	PROVED	The five groups of three admit a four-point design using an omitted group and a cyclic shift
+347,359,380	ParticleLoss.SmallGroups.twenty_one	PROVED	Seven translated classes and three transversal classes form a full table on 21 points
+347,359,380	ParticleLoss.SmallGroups.base	PROVED	Existence at orders 3, 9, 15 and 21
+347,359,380	ParticleLoss.SmallGroups.thirty_three	PROVED	The capped fifteen-point design supplies a 33-point Kirkman system
+347,359,380	ParticleLoss.SmallGroups.recurse	PROVED	The four- and five-block recursion needs only the master incidence and the smaller systems
+347,359,380	ParticleLoss.SmallGroups.ninety_three	PROVED	Tripling the points of the fifteen-point design yields the 93-point case
+348,368–380,502	ParticleLoss.StemGlue.copy_centered	PROVED	Any augmented resolution can be copied with a specified pair in the first row
+348,368–380,502	ParticleLoss.StemGlue.partition	PROVED	Centered copies with a completing frame partition the points on every joined row
+348,368–380,502	ParticleLoss.StemGlue.pairs	PROVED	The common pair contributes one labelled occurrence after joining
+348,368–380,502	ParticleLoss.StemGlue.triples	PROVED	A triple within the pieces determines its unique piece and all other triples use the frame
+348,368–380,502	ParticleLoss.StemGlue.resolution	PROVED	Joining local resolutions on a common pair to the prescribed frame gives an augmented resolution
+348,368–380,502	ParticleLoss.StemGlue.assemble	PROVED	Any smaller augmented system of the specified size and a matching frame suffice for assembly
+347,359,380	ParticleLoss.Tetrahedra.translations	PROVED	Two translated tetrahedra cover pairs in different ternary fibers on 27 points exactly once
+347,359,380	ParticleLoss.Tetrahedra.extension	PROVED	Six extra points and the translated first tetrahedron give the 33-point group-divisible design
+347,359,380	ParticleLoss.Tetrahedra.group_sizes	PROVED	The original fibers have size three and the single added group has size six
+347,359,380	ParticleLoss.Tetrahedra.capped	PROVED	Capping the two designs gives Kirkman systems on 57 and 69 points
+347,359,380	ParticleLoss.Tetrahedra.tripled	PROVED	Tripling the 27-point design before capping gives a Kirkman system on 165 points
+348,368–380,502	ParticleLoss.Tripling.shared	PROVED	The three groups meet exactly in their shared two-point set
+348,368–380,502	ParticleLoss.Tripling.row_count	PROVED	The prescribed partial labels give the exact number of rows outside the shared row
+348,368–380,502	ParticleLoss.Tripling.resolve	PROVED	Given the specified frame and smaller augmented design the combined system resolves
+348,368–380,502	ParticleLoss.Tripling.tripling	PROVED	The frame and a design of order 12n+10 imply the entire doubling series beginning at 36n+26
+348,368–380,502	ParticleLoss.Tripling.reduce	PROVED	The general augmented input follows given every frame and the remaining three ranges of orders
+347,359,380	ParticleLoss.Transversal.incidence	PROVED	Two retained coordinates in distinct groups determine a unique block by the slope condition
+347,359,380	ParticleLoss.Transversal.size	PROVED	Each block keeps its four slope entries and possibly its fifth coordinate
+347,359,380	ParticleLoss.Transversal.counts	PROVED	The groups of the truncated design have the prescribed sizes and total size
+347,359,380	ParticleLoss.Transversal.interval	PROVED	Given four slopes of pairwise unit difference the recursion covers each index 4q+t for 0 through q with inputs at q and t
+348,368–380,502	ParticleLoss.SlotCount.count	PROVED	Triple and marked-pair targets have the required aggregate cardinality
+348,368–380,502	ParticleLoss.SlotCount.incidence	PROVED	Covering every eligible target with no excess slots forces exact labelled incidence and excludes other occurrences
+347,359,380	ParticleLoss.KirkmanOrders.modular	PROVED	Residue rings of order coprime to six provide the interval step
+347,359,380	ParticleLoss.KirkmanOrders.prime_power	PROVED	Finite fields of every prime power order at least four provide the interval step
+347,359,380	ParticleLoss.KirkmanOrders.window	PROVED	Each selected modulus has the interval property
+347,359,380	ParticleLoss.KirkmanOrders.field_case	PROVED	A prime power of the form 3n+1 for even n supplies the Kirkman system of order 6n+3
+347,359,380	ParticleLoss.KirkmanOrders.product	PROVED	Tripling a Kirkman order gives the case indexed by 3n+1
+347,359,380	ParticleLoss.KirkmanOrders.initial	PROVED	Base cases below 16 and the two additional indices 26 and 27 have explicit constructions
+347,359,380	ParticleLoss.KirkmanOrders.locate	PROVED	Every other index is in a usable interval with both inputs smaller
+347,359,380	ParticleLoss.KirkmanOrders.every	PROVED	Strong induction produces a Kirkman resolution at every order 6n+3
+347,359,380	ParticleLoss.KirkmanOrders.kirkman	PROVED	The full Kirkman existence statement is proved with no cited premise
+347,359,380,386	ParticleLoss.KirkmanOrders.codes	PROVED	For every q at least three congruent to three modulo six the resolution gives all three code optima
+348,368–380,502	ParticleLoss.FrameCount.confined	PROVED	The subset size determines its count of triple and marked-pair targets
+348,368–380,502	ParticleLoss.FrameCount.required	PROVED	The two repeated marked stem targets account for the correction of four
+348,368–380,502	ParticleLoss.FrameCount.budget	PROVED	The number of active positions equals the number of required exterior targets
+348,368–380,502	ParticleLoss.FrameCount.sufficient	PROVED	Coverage with the stated supports, sizes and partitions suffices for the three-group frame
+347,359–366	ParticleLoss.TripleCodes.unrestricted	PROVED	Theorem 6(i) on every order congruent to three modulo six without cited design hypotheses
+380	ParticleLoss.TripleCodes.square_free	PROVED	Every Kirkman order realizes both square-free optima with the same resolution and no cited premise
+347,359–366	ParticleLoss.TripleCodes.witness	PROVED	One local triple partition suffices when the residue is one and no design is required otherwise
+347,359–366	ParticleLoss.TripleCodes.three_particles	PROVED GIVEN HananiInput	Theorem 6(i) follows from the Hanani input and the proved Kirkman construction
+348,368–380,502	ParticleLoss.ShiftParity.translate	PROVED	A balanced translation carries one triple of equal total to the other
+348,368–380,502	ParticleLoss.ShiftParity.prescribe	PROVED	Any two shifts of distinct groups may be fixed
+348,368–380,502	ParticleLoss.ShiftParity.parity_add	PROVED	Parity is additive in the even-order position group
+348,368–380,502	ParticleLoss.ShiftParity.split_lists	PROVED	A fixed source group assigns different lists to its two neighbors
+348,368–380,502	ParticleLoss.ShiftParity.reach	PROVED	Prescribing a repeated-group shift and list still allows the opposite endpoint to hit any singleton
+348,368–380,502	ParticleLoss.FrameTests.arrange	PROVED	Complete point coverage and tight capacity force the exact cell sizes and partition
+348,368–380,502	ParticleLoss.FrameTests.two_groups	PROVED	Every set outside the three pieces meets two distinct finite groups
+348,368–380,502	ParticleLoss.FrameTests.pairs	PROVED	A cross-group pair is covered as a pair under the stated tests
+348,368–380,502	ParticleLoss.FrameTests.triples	PROVED	Three cases cover every triple outside the pieces by a quadruple
+348,368–380,502	ParticleLoss.FrameTests.complete	PROVED	The row and crossing tests suffice for a complete frame on three groups
+348,368–380,502	ParticleLoss.RowPattern.full_rows	PROVED	The complete translated rows partition the ground set under the coordinate tests
+348,368–380,502	ParticleLoss.RowPattern.partial_rows	PROVED	Each partial row partitions its two active groups given the prescribed residual factors
+348,368–380,502	ParticleLoss.RowPattern.pairs	PROVED	Two independent shifts realize every pair between distinct groups using the spare points
+348,368–380,502	ParticleLoss.RowPattern.stems	PROVED	Balanced shifts realize every triple involving one shared point and two distinct groups
+348,368–380,502	ParticleLoss.RowPattern.across	PROVED	Every triple meeting all three groups is covered using the total of its coordinates
+348,368–380,502	ParticleLoss.RowPattern.repeated	PROVED	A repeated-group edge is handled by a double edge, an opposite-parity edge or a residual factor
+348,368–380,502	ParticleLoss.RowPattern.build	PROVED	The full set of coordinate tests on a row template suffices to construct a frame
+348,368–380,502	ParticleLoss.RowPositions.beginning	PROVED	The initial segment is covered by the symmetric pairs and displaced center
+348,368–380,502	ParticleLoss.RowPositions.opposite	PROVED	All odd edges use endpoints of opposite parity
+348,368–380,502	ParticleLoss.RowPositions.full	PROVED	The prescribed positions cover every group of the full row
+348,368–380,502	ParticleLoss.RowPositions.sums	PROVED	The two special sums and all three contiguous intervals cover every residue
+348,368–380,502	ParticleLoss.RowPositions.sufficient	PROVED	A residual matching with the specified coverage gives the full frame after the position checks
+347,359–366	ParticleLoss.HananiFrame.support	PROVED	Deleting the center triples leaves only points outside the row group and omits infinity
+347,359–366	ParticleLoss.HananiFrame.partition	PROVED	Each partial row partitions the paired points outside its group
+347,359–366	ParticleLoss.HananiFrame.crossing	PROVED	Every pair from distinct groups belongs to exactly one labelled triple
+347,359–366	ParticleLoss.HananiFrame.assemble	PROVED	The remaining triples give a frame including separation within each group
+347,359–366	ParticleLoss.HananiFrame.make	PROVED	Any four-block group-divisible design supplies a frame via the nine-point Kirkman system
+348,368–380,502	ParticleLoss.RowDistances.step_bounds	PROVED	The residual steps are positive with the specified parity and strictly less than a half turn
+348,368–380,502	ParticleLoss.RowDistances.orient	PROVED	An unordered edge has a positive oriented distance at most the diameter
+348,368–380,502	ParticleLoss.RowDistances.used	PROVED	Every non-residual distance is realized by a translate of an explicit double or odd edge
+348,368–380,502	ParticleLoss.RowDistances.finish	PROVED	A residual matching with full point and distance coverage completes the frame
+348,368–380,502	ParticleLoss.CycleColors.half_turn	PROVED	The diameter translation is a fixed-point-free involution
+348,368–380,502	ParticleLoss.CycleColors.vertical	PROVED	Each odd translation pairs even and odd positions
+348,368–380,502	ParticleLoss.CycleColors.proper	PROVED	Consecutive forward steps below a half turn have different colors
+348,368–380,502	ParticleLoss.CycleColors.matching	PROVED	Each color for an even step and odd translation determines a perfect matching
+348,368–380,502	ParticleLoss.CycleColors.cover	PROVED	The three color choices cover both forward edges and vertical partners
+348,368–380,502	ParticleLoss.ResidualFactors.matching	PROVED	Every residual label defines a fixed-point-free involution
+348,368–380,502	ParticleLoss.ResidualFactors.covers	PROVED	The perfect matchings cover all oriented edges at the remaining distances
+348,368–380,502	ParticleLoss.ResidualFactors.enumerate	PROVED	Each involution admits a list of unordered pairs with exactly half as many indices as points
+348,368–380,502	ParticleLoss.ResidualFactors.frame	PROVED	The three-group frame exists unconditionally at every width 12n+8
+348,368–386,502	ParticleLoss.TriplingSeries.grow	PROVED	Any augmented order v congruent to ten modulo twelve gives the whole family starting at 3v−4
+348,368–386,502	ParticleLoss.TriplingSeries.reduction	PROVED	The general augmented input is equivalent to the three stated ranges left after tripling
+348,368–386,502	ParticleLoss.TriplingSeries.odd_powers	PROVED	All orders 3 times a power of nine minus one and their doublings have decoder witnesses and exact optima
+348,368–386,502	ParticleLoss.TriplingSeries.sixty_two	PROVED	The 22-mode seed gives an unconditional doubling family starting at 62 modes
+348,368–386,502	ParticleLoss.TriplingSeries.examples	PROVED	Unrestricted four-particle optima at 26, 62 and 242 modes are 126, 672 and 9882 respectively
+347,359–366	ParticleLoss.HananiLocal.finite_iff	PROVED	Unrestricted almost parallel rows and the row count characterize a Hanani resolution
+347,359–366	ParticleLoss.HananiLocal.reserve	PROVED	Some point is outside the residual class, even at order one
+347,359–366	ParticleLoss.HananiLocal.move	PROVED	Embeddings preserve packing, labelled pair uniqueness and exactly one omission in every ordinary row
+347,359–366	ParticleLoss.HananiLocal.align	PROVED	Relabel a local resolution on the paired group and infinity, keeping infinity out of the residual class
+347,359–366	ParticleLoss.HananiLocal.finish	PROVED	Convert full almost parallel rows on the two copies and infinity back to finite indices
+347,359–366	ParticleLoss.HananiLocal.singleton	PROVED	An empty group contributes a single empty residual row
+347,359–366	ParticleLoss.HananiGlue.packing	PROVED	Ordinary rows have complementary supports and local residual rows have disjoint supports
+347,359–366	ParticleLoss.HananiGlue.omission	PROVED	Each completed ordinary row has the unique omission of its local system
+347,359–366	ParticleLoss.HananiGlue.pairs	PROVED	Every pair has a unique labelled occurrence after adjoining all local rows
+347,359–366	ParticleLoss.HananiGlue.assemble	PROVED	A frame and aligned local systems yield almost parallel rows on the full point set
+347,359–366	ParticleLoss.HananiGlue.fill	PROVED	A four-block group design reduces existence to the local orders twice group size plus one
+347,359–366	ParticleLoss.HananiGlue.recurse	PROVED	A group design with block sizes four and five transfers Hanani existence from group indices to their sum
+347,359–366	ParticleLoss.HananiOrders.basic	PROVED	Unconditional Hanani systems at orders 1, 19, 73, 91 and 163
+347,359–366	ParticleLoss.HananiOrders.interval	PROVED	Usable widths transfer Hanani existence from q and t to 4q+t when t is at most q
+347,359–366	ParticleLoss.HananiOrders.sixty_six	PROVED	Double inflation on 22 points gives index 66 from index 6
+347,359–366	ParticleLoss.HananiOrders.locate	PROVED	Beyond the initial indices all but the explicit exceptions have smaller usable parameters avoiding indices one and two
+347,359–366	ParticleLoss.HananiOrders.induction	PROVED	The listed eighteen cases suffice for all positive Hanani indices from three onward
+347,359–366	ParticleLoss.HananiOrders.reduction	PROVED	The positive existence input is equivalent to the eighteen listed cases
+347,359–366	ParticleLoss.HananiTrim.incidence	PROVED	Deleting the all-zero block and four or five of its points preserves cross pair incidence
+347,359–366	ParticleLoss.HananiTrim.sizes	PROVED	Every other block loses at most one point
+347,359–366	ParticleLoss.HananiTrim.counts	PROVED	Each fiber has the exact size of its retained coordinate set
+347,359–366	ParticleLoss.HananiTrim.twenty_one	PROVED	Index 21 follows from indices 4 and 5 by removing four points
+347,359–366	ParticleLoss.HananiTrim.thirty	PROVED	Index 30 follows from index 6 by removing five points
+347,359–366	ParticleLoss.HananiTrim.reduction	PROVED	The full positive Hanani input is equivalent to the sixteen indices after these deletions
+347,359–366	ParticleLoss.HananiDevelopment.pairs	PROVED	Translating the ordinary label while fixing the residual one makes the anchored pair tests sufficient
+347,359–366	ParticleLoss.HananiDevelopment.sizes	PROVED	Each positive color remains a triple in every translated row
+347,359–366	ParticleLoss.HananiDevelopment.omission	PROVED	The unique zero of each starting row supplies one omission in each translate
+347,359–366	ParticleLoss.HananiDevelopment.resolution	PROVED	The checked translated classes realize a Hanani system with no design input
+347,359–366	ParticleLoss.HananiSeeds.five	PROVED	The thirty-one point starter satisfies all translated incidence tests
+347,359–366	ParticleLoss.HananiSeeds.nine	PROVED	The fifty-five point starter satisfies all translated incidence tests
+347,359–366	ParticleLoss.HananiSeeds.systems	PROVED	Unconditional Hanani systems at orders 31 and 55
+347,359–366	ParticleLoss.HananiSeeds.reduction	PROVED	The general positive existence input is equivalent to fourteen remaining Hanani indices
+348,368–386,502	ParticleLoss.OrbitCert.size	PROVED	Translation preserves the size of every color class
+348,368–386,502	ParticleLoss.OrbitCert.cover	PROVED	Checking triples anchored at zero in each copy suffices for triple coverage
+348,368–386,502	ParticleLoss.OrbitCert.resolves	PROVED	Exact coverage of the required pairs and triples follows from the certificate and row count
+348,368–386,502	ParticleLoss.OrbitCert.family	PROVED	A certified two-copy table yields an augmented order and its doubling series
+380	ParticleLoss.NamedWords.cubic_codewords	PROVED	The three-mode cubic has pure occupations in row zero with amplitude 1 over the square root of three and 111 in row one with amplitude one
+380	ParticleLoss.NamedWords.cubic_decoder	PROVED	The displayed three-mode cubic words attain the bound with a decoder
+380	ParticleLoss.NamedWords.round_pairs	PROVED	The round indexed by a midpoint joins infinity to it and pairs every other point with its reflection
+380	ParticleLoss.NamedWords.quartic_codewords	PROVED	The extra word and the round-robin matching words have exactly the indicated doubled and pure occupations and coefficients
+380	ParticleLoss.NamedWords.round_code	PROVED	For every even mode count at least two, the rounds biject with the labels and the resulting q-dimensional nonnegative code corrects a loss
+348,368–386,502	ParticleLoss.ThirtyEight.certified	PROVED	Explicit class colors on two copies of the residues modulo 19 satisfy all cyclic incidence tests
+348,368–386,502	ParticleLoss.ThirtyEight.codes	PROVED	At 38 modes the unrestricted four-particle optimum is 260 with a decoder, with the doubling series and square-free optima beginning at positive doublings
+347,359–366	ParticleLoss.FortyThree.seven	PROVED	One starter on two copies of the residues modulo 21 passes all incidence tests
+347,359–366	ParticleLoss.FortyThree.system	PROVED	A Hanani resolution exists on 43 points
+347,359–366	ParticleLoss.FortyThree.code	PROVED	At 43 modes the same near resolution supplies a decoder and the optimum with 22 logical labels
+347,359–366	ParticleLoss.FortyThree.reduction	PROVED	The general Hanani existence input is equivalent to existence at thirteen indices
+347,359–366	ParticleLoss.HananiCodes.realize	PROVED	Any supplied Hanani system gives the exact class sizes, cubic decoder and sharp dimension on the same triples
+347,359–366	ParticleLoss.HananiCodes.examples	PROVED	At orders 31 and 55 the near resolutions give optimal unrestricted dimensions 16 and 28 with decoders
+347,359–366	ParticleLoss.HananiCodes.powers	PROVED	The three-particle code, decoder and exact optimum hold at orders six times a positive power of five plus one
+347,359–366	ParticleLoss.HananiCodes.intervals	PROVED	One retained group extends each power-of-five width given the corresponding smaller Hanani resolution
+347,359–366	ParticleLoss.HananiCodes.both_branches	PROVED GIVEN thirteen Hanani cases	The complete three-particle theorem with a decoder follows given the thirteen explicit Hanani cases
+347,359–366	ParticleLoss.HananiTables.check4	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 4
+347,359–366	ParticleLoss.HananiTables.check6	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 6
+347,359–366	ParticleLoss.HananiTables.check10	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 10
+347,359–366	ParticleLoss.HananiTables.check11	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 11
+347,359–366	ParticleLoss.HananiTables.check13	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 13
+347,359–366	ParticleLoss.HananiTables.check17	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 17
+347,359–366	ParticleLoss.HananiTables.check29	PROVED	Kernel checks of every color and anchored pair for the starting classes at index 29
+347,359–366	ParticleLoss.HananiTables.systems	PROVED	Explicit near resolutions at orders 25, 37, 61, 67, 79, 103 and 175
+347,359–366	ParticleLoss.HananiTables.reduction	PROVED	The positive existence input is equivalent to the six remaining Hanani cases
+347,359–366	ParticleLoss.EightyFive.check14	PROVED	The two 21-shift starting rows pass every positive-label, omission and difference test
+347,359–366	ParticleLoss.EightyFive.systems	PROVED	The kernel certificates give an unconditional 85-point Hanani system
+347,359–366	ParticleLoss.EightyFive.reduction	PROVED	The remaining five indices suffice for the full Hanani existence theorem and are implied by it
+347,359–366	ParticleLoss.SixFrame.certify	PROVED	A restricted positive-color partition and the crossing tests suffice for a frame
+347,359–366	ParticleLoss.SixFrame.check	PROVED	The 18 partial rows on six groups of six pass all finite incidence tests
+347,359–366	ParticleLoss.SixFrame.frame	PROVED	A frame with six groups of six points is available without a design assumption
+348,368–386,502	ParticleLoss.Alignment.embed	PROVED	Injective embeddings preserving each block carry aligned sets and labels
+348,368–386,502	ParticleLoss.Alignment.seed_of	PROVED	A finite aligned resolution yields an aligned seed on the standard point set
+348,368–386,502	ParticleLoss.Alignment.split_four	PROVED	Any prescribed four elements can be separated by a relabelling
+348,368–386,502	ParticleLoss.Alignment.prepare	PROVED	Given an aligned seed and the counts, put the marked points and rows first
+348,368–386,502	ParticleLoss.AlignedSeeds.aligned_table	PROVED	The 39-row table is augmented and its first four rows close on the first four points
+348,368–386,502	ParticleLoss.AlignedSeeds.fourteen	PROVED	An aligned seed exists at order 14
+348,368–386,502	ParticleLoss.AlignedSeeds.centered	PROVED	Relabelling the selected pair as the common pair can preserve alignment
+348,368–386,502	ParticleLoss.AlignedSeeds.two_point	PROVED	At orders congruent to ten modulo twelve the two-point construction carries alignment to order 3v minus 4
+347,359–366	ParticleLoss.FramePieces.place	PROVED	Embedding a frame onto selected indices preserves all incidences on that subset
+347,359–366	ParticleLoss.FramePieces.assemble	PROVED	A frame on each block preimage gives a frame on the group design
+347,359–366	ParticleLoss.FramePieces.small	PROVED	Four, five and six groups of six points have frames
+347,359–366	ParticleLoss.FramePieces.make	PROVED	Frames for the block sizes suffice for a frame after tripling each index
+347,359–366	ParticleLoss.FramePieces.recurse	PROVED	The Hanani recursion permits block sizes four, five and six
+348,368–386,502	ParticleLoss.FourJoin.partition	PROVED	The three identical prepared copies give unique coverage on the shared and completed rows
+348,368–386,502	ParticleLoss.FourJoin.covers	PROVED	Local and external coverage imply coverage of all targets
+348,368–386,502	ParticleLoss.FourJoin.resolves	PROVED	The exact assembled slot count gives unique occurrences while preserving alignment
+348,368–386,502	ParticleLoss.FourJoin.extend_seed	PROVED	An aligned seed and the specified four-point frame imply an aligned resolution at 36n plus 34
+348,368–386,502	ParticleLoss.FourPattern.reach	PROVED	Prescribing the shift and list still permits either singleton through the opposite pair
+348,368–386,502	ParticleLoss.FourPattern.two_groups	PROVED	Any external target meets two groups
+348,368–386,502	ParticleLoss.FourPattern.cross_pairs	PROVED	Group-pair tests imply coverage of every external pair
+348,368–386,502	ParticleLoss.FourPattern.triples	PROVED	All three types of external triple follow from local tests
+348,368–386,502	ParticleLoss.FourPattern.full_rows	PROVED	The capacity count forces full rows to partition
+348,368–386,502	ParticleLoss.FourPattern.partial_rows	PROVED	The residual factors partition each active complement
+348,368–386,502	ParticleLoss.FourPattern.pairs	PROVED	Spare shifts realize all crossing pairs
+348,368–386,502	ParticleLoss.FourPattern.stems	PROVED	Stem shifts realize all triples through a common point and two groups
+348,368–386,502	ParticleLoss.FourPattern.across	PROVED	Coordinate sums select every three-group triple
+348,368–386,502	ParticleLoss.FourPattern.repeated	PROVED	The three edge types cover every repeated-group triple
+348,368–386,502	ParticleLoss.FourPattern.build	PROVED	Local pattern hypotheses suffice for a four-point frame
+347,359–366	ParticleLoss.OneOhNine.check18	PROVED	All occurrences in the two starting rows of period 27 satisfy the translation tests
+347,359–366	ParticleLoss.OneOhNine.systems	PROVED	An unconditional Hanani resolution exists on 109 points
+347,359–366	ParticleLoss.OneOhNine.reduction	PROVED	The full positive existence input is equivalent to the four indices 8, 22, 26 and 46
+347,359–366	ParticleLoss.SixGroups.incidence	PROVED	Retaining two partial coordinates and four full slopes preserves unique cross incidence
+347,359–366	ParticleLoss.SixGroups.sizes	PROVED	Four full coordinates force every block to have size four, five or six
+347,359–366	ParticleLoss.SixGroups.counts	PROVED	The fiber sizes yield the exact total of four full and two truncated groups
+347,359–366	ParticleLoss.SixGroups.step	PROVED	The six-coordinate construction gives index 4q plus twice the truncated length from the two smaller resolutions
+347,359–366	ParticleLoss.SixGroups.systems	PROVED	Hanani systems exist at orders 157 and 277
+347,359–366	ParticleLoss.SixGroups.reduction	PROVED	The positive existence input is equivalent to the two remaining Hanani orders 49 and 133
+348,368–386,502	ParticleLoss.FourPositions.beginning	PROVED	Symmetric pairs together with the displaced center cover the first interval
+348,368–386,502	ParticleLoss.FourPositions.opposite	PROVED	The retained odd edges each join two different parities
+348,368–386,502	ParticleLoss.FourPositions.full	PROVED	The five types of slots cover all positions in each group
+348,368–386,502	ParticleLoss.FourPositions.sums	PROVED	Four special sums and three successive intervals cover all residues
+348,368–386,502	ParticleLoss.FourPositions.sufficient	PROVED	Only factor sizes, point coverage and repeated edges remain to establish the frame
+348,368–386,502	ParticleLoss.FourPositions.step_bounds	PROVED	The paired steps have opposite parity and lie strictly between zero and the diameter
+348,368–386,502	ParticleLoss.FourPositions.orient	PROVED	Every distinct pair has a positive distance no greater than the diameter in some orientation
+348,368–386,502	ParticleLoss.FourPositions.used	PROVED	Explicit translates realize each distance outside the residual lists
+348,368–386,502	ParticleLoss.FourPositions.finish	PROVED	Residual matchings covering the listed distances suffice for the frame
+348,368–386,502	ParticleLoss.FourFactors.vertical	PROVED	An odd translation between parity classes yields a perfect matching
+348,368–386,502	ParticleLoss.FourFactors.proper	PROVED	Three colors suffice to distinguish consecutive steps below the diameter
+348,368–386,502	ParticleLoss.FourFactors.matched_color	PROVED	Each color gives a perfect matching by pairing an even step with an odd translation
+348,368–386,502	ParticleLoss.FourFactors.cover	PROVED	The three colors include every forward edge and every vertical edge
+348,368–386,502	ParticleLoss.FourFactors.matching	PROVED	Each label acts as a fixed point free involution
+348,368–386,502	ParticleLoss.FourFactors.covers	PROVED	The labels include every remaining distance in each group
+348,368–386,502	ParticleLoss.FourFactors.enumerate	PROVED	Each matching can be listed with half as many places as vertices
+348,368–386,502	ParticleLoss.FourFactors.frame	PROVED	The four-point construction has a frame at every required width
+348,368–386,502	ParticleLoss.Alternating.four_point	PROVED	An aligned seed at v at least 14 congruent to 2 modulo 12 gives one at 3v minus 8
+348,368–386,502	ParticleLoss.Alternating.step	PROVED	Two consecutive constructions carry such an aligned seed to 9v minus 28
+348,368–386,502	ParticleLoss.Alternating.aligned	PROVED	Starting at fourteen gives aligned designs at both stages of every iteration
+348,368–386,502	ParticleLoss.Alternating.families	PROVED	Each stage and every doubling admits optimal unrestricted codes and decoders with ordinary and square-free conclusions at positive doublings
+348,368–386,502	ParticleLoss.Alternating.examples	PROVED	Optimal unrestricted dimensions are 210 at 34, 1650 at 98 and 13776 at 286
+348,368–386,502	ParticleLoss.Subsystem.of_within	PROVED	Independent relabellings preserve embeddings of both points and labels
+348,368–386,502	ParticleLoss.Subsystem.closed	PROVED	An embedded resolution gives closed rows with the exact row count
+348,368–386,502	ParticleLoss.Subsystem.split_set	PROVED	A prescribed finite subset becomes the left summand in a suitable labelling
+348,368–386,502	ParticleLoss.Subsystem.prepare	PROVED	Independent moves of points and rows put an embedded resolution on the two left sides
+348,368–386,502	ParticleLoss.Subsystem.pair	PROVED	Every augmented resolution of order at least two contains an embedded pair resolution
+347,359–366	ParticleLoss.OneThirtyThree.binary_pair	PROVED	Two binary coordinates in distinct ordinary groups specify the missing group, half and translate
+347,359–366	ParticleLoss.OneThirtyThree.ternary_pair	PROVED	Two ternary coordinates from distinct groups specify the two ternary parameters for each missing group
+347,359–366	ParticleLoss.OneThirtyThree.mixed	PROVED	The special point and one ordinary point specify the missing group and translate
+347,359–366	ParticleLoss.OneThirtyThree.incidence	PROVED	The 288 blocks of size four cover every crossing pair exactly once and avoid pairs within groups
+347,359–366	ParticleLoss.OneThirtyThree.counts	PROVED	The 66 points split into four groups of twelve and one of eighteen
+347,359–366	ParticleLoss.OneThirtyThree.system	PROVED	Filling the five groups gives a Hanani resolution on 133 points
+347,359–366	ParticleLoss.OneThirtyThree.reduction	PROVED	The full positive Hanani existence input is equivalent to the order 49 case alone
+348,368–386,502	ParticleLoss.EvenJoin.partition	PROVED	Shared rows, complementary partial rows and full rows all partition the ground set
+348,368–386,502	ParticleLoss.EvenJoin.covers	PROVED	Coverage follows from the local copies and the external targets of the frame
+348,368–386,502	ParticleLoss.EvenJoin.resolves	PROVED	The exact label count forces unique occurrences and the first copy embeds with its labels
+348,368–386,502	ParticleLoss.EvenJoin.grow	PROVED	The frame and an embedded subsystem on s points extend a resolution at v to one at 3v minus 2s containing the previous resolution
+348,368–386,502	ParticleLoss.EvenPattern.reach	PROVED	A pair of shifts selecting the requested list can hit any singleton through its opposite-parity edge
+348,368–386,502	ParticleLoss.EvenPattern.two_groups	PROVED	Each external target contains points of distinct groups
+348,368–386,502	ParticleLoss.EvenPattern.cross_pairs	PROVED	The local pair test covers all external pairs
+348,368–386,502	ParticleLoss.EvenPattern.triples	PROVED	Three local tests exhaust all external triples
+348,368–386,502	ParticleLoss.EvenPattern.full_rows	PROVED	The total capacity forces full rows to partition the ground set
+348,368–386,502	ParticleLoss.EvenPattern.partial_rows	PROVED	Every partial row partitions the two groups outside its hole
+348,368–386,502	ParticleLoss.EvenPattern.pairs	PROVED	Shifting both spare endpoints supplies any pair from different groups
+348,368–386,502	ParticleLoss.EvenPattern.stems	PROVED	Independent shifts reach each external triple containing a stem point
+348,368–386,502	ParticleLoss.EvenPattern.across	PROVED	The sum test realizes every triple meeting three groups
+348,368–386,502	ParticleLoss.EvenPattern.repeated	PROVED	Explicit lists and the residual factors cover triples repeating a group
+348,368–386,502	ParticleLoss.EvenPattern.build	PROVED	The local conditions imply the required frame for an even stem
+348,368–386,502	ParticleLoss.EvenPositions.beginning	PROVED	The first positions occur among the symmetric and displaced pairs
+348,368–386,502	ParticleLoss.EvenPositions.opposite	PROVED	Each odd edge in the two lists has both parities
+348,368–386,502	ParticleLoss.EvenPositions.full	PROVED	The adjusted omissions leave no position uncovered in any group
+348,368–386,502	ParticleLoss.EvenPositions.sums	PROVED	All stem sums together with three intervals give every residue
+348,368–386,502	ParticleLoss.EvenPositions.sufficient	PROVED	Only residual coverage and factor requirements remain after the position tests
+348,368–386,502	ParticleLoss.EvenPositions.step_bounds	PROVED	Every early step has the intended parity and lies below the diameter
+348,368–386,502	ParticleLoss.EvenPositions.orient	PROVED	At least one orientation gives a positive distance up to the diameter
+348,368–386,502	ParticleLoss.EvenPositions.used	PROVED	The two explicit edge lists account for every non-residual distance
+348,368–386,502	ParticleLoss.EvenPositions.finish	PROVED	Covering the residual distances by matchings suffices for an even-stem frame
+348,368–386,502	ParticleLoss.EvenFactors.vertical	PROVED	Each odd translation pairs vertices of opposite parities
+348,368–386,502	ParticleLoss.EvenFactors.proper	PROVED	The wrap color separates consecutive steps below the diameter
+348,368–386,502	ParticleLoss.EvenFactors.matched_color	PROVED	Combining even steps with an odd translation gives three perfect matchings
+348,368–386,502	ParticleLoss.EvenFactors.cover	PROVED	Forward and vertical edges each appear in some color
+348,368–386,502	ParticleLoss.EvenFactors.matching	PROVED	Each factor acts as a fixed point free involution
+348,368–386,502	ParticleLoss.EvenFactors.high_steps	PROVED	Paired high steps and the possible separate half-turn cover through the diameter
+348,368–386,502	ParticleLoss.EvenFactors.covers	PROVED	The high and low batches supply every residual distance
+348,368–386,502	ParticleLoss.EvenFactors.enumerate	PROVED	The edges of a matching admit a listing by half the group size
+348,368–386,502	ParticleLoss.EvenFactors.frame	PROVED	The frame with positive even stem exists unconditionally at every indicated width
+348,368–386,502	ParticleLoss.StemChain.next_order	PROVED	An embedded resolution with even order s at least two and v equal to twice s plus 12k plus six extends to an embedded resolution of order v at 3v minus twice s
+348,368–386,502	ParticleLoss.StemChain.iterate	PROVED	The same initial embedding yields existence for each pair of consecutive orders in the chain
+348,368–386,502	ParticleLoss.StemChain.families	PROVED	Given the embedding, every stage and its doublings have unrestricted optima with decoders and every positive doubling has the ordinary and square-free conclusions
+348,368–386,502	ParticleLoss.StemChain.from_pair	PROVED	An augmented design of order 12k plus ten suffices for a chain beginning at two
+348,368–386,502	ParticleLoss.StemChain.four_subsystem	PROVED	The embedded four-point resolution is present in the aligned fourteen-point table
+348,368–386,502	ParticleLoss.StemChain.chains	PROVED	Two unconditional chains begin at two and four and have excess six at every step
+348,368–386,502	ParticleLoss.StemChain.examples	PROVED	Unrestricted optima are 590 at 58, 950 at 74, 2542 at 122 and 4030 at 154
+347,359–366	ParticleLoss.AllButOne.incidence	PROVED	Distinct labels give unique crossing pairs and four full groups survive independent truncations
+347,359–366	ParticleLoss.AllButOne.step	PROVED	Two arbitrary truncation sizes can be added to four times the field size when the three smaller resolutions exist
+347,359–366	ParticleLoss.AllButOne.exceptions	PROVED	The exceptional indices 37, 38 and 60 have Hanani resolutions
+347,359–366	ParticleLoss.AllButOne.locate	PROVED	Every other required recursion step can avoid index eight in both arguments
+347,359–366	ParticleLoss.AllButOne.systems	PROVED	Hanani resolutions exist at every index at least three except the omitted index eight
+347,359–366	ParticleLoss.AllButOne.realized	PROVED	Each eligible order one modulo six apart from 49 admits the claimed classes, decoder and optimum
+347,359–366	ParticleLoss.AllButOne.both_branches	PROVED	The unrestricted three-particle optimum and decoder hold on the entire stated range apart from 49
+55–65,320–335	ParticleLoss.ThreeRates.exact_design	PROVED	Any nested design gives the exact ratio, both square-free optima and the flat fermion marginal on the code
+60–65,323–328	ParticleLoss.ThreeRates.bounds	PROVED	Padding gives all-sector lower and upper bounds from one nested design at a smaller order
+55–60,320–322,330–335	ParticleLoss.ThreeRates.progression	PROVED	For three particles the exact statement and marginal hold on the progression from q equal to three
+60–65,323–328	ParticleLoss.ThreeRates.envelope	PROVED	For the optimum J in each sector and q at least three, q minus six is at most twice J and twice J is at most q plus one
+60–65,323–328	ParticleLoss.ThreeRates.all_integers	PROVED	For three particles all three relative errors are at most six divided by q for every q at least three
+347,359–366	ParticleLoss.FortyNine.sizes	PROVED	Every positive class label in the 49-point table denotes a triple
+347,359–366	ParticleLoss.FortyNine.pairs	PROVED	Each distinct pair has the same positive label in a unique row
+347,359–366	ParticleLoss.FortyNine.omitted	PROVED	The first 21 rows each omit one point and the other four each omit seven
+347,359–366	ParticleLoss.FortyNine.partition	PROVED	The 25 disjoint classes partition a Steiner triple system on 49 points
+347,359–366	ParticleLoss.FortyNine.code	PROVED	The partition gives an unrestricted optimal 25-dimensional code with its decoder at 49 modes
+347,359–366	ParticleLoss.FortyNine.partitions	PROVED	The disjoint class partition input for the code holds on its full range
+347,359–366	ParticleLoss.FortyNine.three_particles	PROVED	The entire unrestricted three-particle theorem with a nonnegative encoder and decoder needs no cited hypothesis
+55–60,320–322,330–335,380	ParticleLoss.FourRates.ordinary	PROVED	An ordinary quadruple resolution supplies both square-free optima and the flat fermion marginal
+60–65,323–328	ParticleLoss.FourRates.envelope	PROVED	An ordinary resolution on u points bounds six times the optimum between (u−1)(u−2) and (q+1)(q+2) in every sector
+60–65,323–328	ParticleLoss.FourRates.window	PROVED	Within seven modes above an ordinary quadruple order the relative error in each sector is at most 17 divided by q
+60–65,323–328	ParticleLoss.FourRates.nearby	PROVED	Every q at least four has an order congruent to four or eight modulo twelve at most seven below it
+55–65,320–335,380	ParticleLoss.FourRates.from_family	PROVED	Each positive doubling in a proved family supplies the exact statement and estimates through seven more modes
+55–65,320–335,380	ParticleLoss.FourRates.all_orders	PROVED GIVEN QuadrupleInput	The exact statement at both ordinary residues and the all-integer four-particle estimate follow from the ordinary resolution input alone
+348,368–386,502	ParticleLoss.EightInTwentyTwo.checked	PROVED	All cell sizes and sorted incidences hold in the new table with 91 rows
+348,368–386,502	ParticleLoss.EightInTwentyTwo.inside	PROVED	The first eight points and first fourteen rows give an embedded resolution on eight points
+348,368–386,502	ParticleLoss.EightInTwentyTwo.extension	PROVED	An augmented resolution on 22 points contains an augmented resolution on eight
+348,368–386,502	ParticleLoss.EightInTwentyTwo.family	PROVED	The chain of orders 14 times a power of two minus six supplies unrestricted optima and decoders with ordinary and square-free conclusions at positive doublings
+348,368–386,502	ParticleLoss.EightInTwentyTwo.examples	PROVED	The unrestricted optima are 442 at 50, 1926 at 106 and 8030 at 218
+348,368–386,502	ParticleLoss.FortySix.certified	PROVED	Sixteen starting rows and seven further matchings satisfy the two-copy certificate on 46 points
+348,368–386,502	ParticleLoss.FortySix.codes	PROVED	A 375-row augmented resolution supplies a 376-dimensional optimal unrestricted code and its decoder
+348,368–386,502	ParticleLoss.FortySix.chain	PROVED	Each order 44 times a power of two minus 42 belongs to a family with decoders and doublings
+348,368–386,502	ParticleLoss.FortySix.examples	PROVED	The unrestricted optima are 3060 at 134 modes and 16172 at 310 modes
+348,368–386,502	ParticleLoss.FirstRange.seeds	PROVED	The eleven orders below 70 congruent to 2 or 10 modulo 12 admit augmented resolutions
+348,368–386,502	ParticleLoss.FirstRange.first_range	PROVED	Every even order from 2 through 69 prime to three admits an optimal unrestricted code and a decoder and the full doubling family
+348,368–386,502	ParticleLoss.FirstRange.ordinary	PROVED	All three optima and ordinary resolutions hold below 140 at residues 4 and 8 modulo 12
+348,368–386,502	ParticleLoss.FirstRange.explicit_family	PROVED	Every order in the five stated families yields unrestricted optima and decoders through all doublings
+348,368–386,502	ParticleLoss.FirstRange.descend	PROVED	Every order generated from the pair at stage at least two descends to a strictly smaller order congruent to 10 modulo 12
+348,368–386,502	ParticleLoss.FirstRange.progressions	PROVED	Five progressions are covered by stages two through six of the embedded pair construction
+348,368–386,502	ParticleLoss.FirstRange.reduction	PROVED	The augmented existence input is equivalent to the remaining orders at least 70 excluding the direct and pair-generated families
+359	ParticleLoss.HananiComplete.resolution	PROVED	The new 49-point table resolves into almost parallel classes and the remaining row
+359–366	ParticleLoss.HananiComplete.sizes	PROVED	The 24 almost parallel classes have sixteen triples each and the remaining class has eight
+347,359–366	ParticleLoss.HananiComplete.code	PROVED	The same 49-point resolution gives the optimal 25-dimensional unrestricted code with decoder
+359	ParticleLoss.HananiComplete.existence	PROVED	The full positive existence statement for almost parallel triple systems holds unconditionally
+359,504	ParticleLoss.HananiComplete.spectrum	PROVED	At order at least three the system exists exactly for residue one modulo six excluding seven and thirteen
+347,359–366	ParticleLoss.HananiComplete.realization	PROVED	All admissible orders in residue one have the exact Hanani class sizes and decoder on the same system
+347,359–366	ParticleLoss.HananiComplete.three_particles	PROVED	The full unrestricted three-particle optimum and decoder follow by the printed Kirkman and Hanani routes
+348,368–378	ParticleLoss.FirstBounds.unrestricted	PROVED	For every even q from 2 through 69 prime to three the quartic decoder attains the optimal dimension on an augmented resolution
+55–60,320–322,330–335,348,380	ParticleLoss.FirstBounds.ordinary_orders	PROVED	All three sector optima and the uniform marginal hold at orders below 140 congruent to four or eight modulo twelve
+60–65,323–328	ParticleLoss.FirstBounds.estimates	PROVED	The relative error of all three four-particle optima from q squared over six is at most 17 divided by q throughout 4 to 143
+348,368–386,502	ParticleLoss.Seventy.table	PROVED	The ten-point resolution has four closed rows on the same four points
+348,368–386,502	ParticleLoss.Seventy.seeds	PROVED	The aligned ten-point resolution extends to aligned resolutions on 26 and 70 points
+348,368–386,502	ParticleLoss.Seventy.alternate	PROVED	An aligned order at least fourteen congruent to two modulo twelve generates both alternating stages at every index
+348,368–386,502	ParticleLoss.Seventy.listed	PROVED	The stages from 26 and 70 give optimal unrestricted codes with decoders and the full doubling conclusions
+348,368–386,502	ParticleLoss.Seventy.bounded	PROVED	Every even mode count from 2 through 85 coprime to three has the unrestricted optimum, decoder and doubling family
+348,368–386,502	ParticleLoss.Seventy.ordinary	PROVED	At residues four and eight modulo twelve below 172 the ordinary resolution and all three sector optima hold
+348,368–386,502	ParticleLoss.Seventy.reduction	PROVED	The augmentation input is equivalent to the orders from 86 in its residues outside the explicit and recursively generated families
+348,368–386,502	ParticleLoss.Replacement.compose	PROVED	Both injective maps of an embedded design compose
+348,368–386,502	ParticleLoss.Replacement.replace	PROVED	Replacing the embedded design with another on the same point and label sets preserves all incidences
+348,368–386,502	ParticleLoss.Replacement.arbitrary_copy	PROVED	Every specified augmented resolution of the inner order at least two may be installed inside a resolution of the larger order
+348,368–386,502	ParticleLoss.Replacement.transitive	PROVED	Embeddability of augmented resolutions is transitive on orders even with different middle witnesses
+65,189–193	ParticleLoss.Growth.dimensions	PROVED	The two square-free sectors and the unrestricted boson sector have the stated occupation counts
+182,280	ParticleLoss.Growth.covering	PROVED	A maximal separated family has a survivor in common with every possible block
+182,280	ParticleLoss.Growth.count	PROVED	Counting extensions of the shadow bounds the surviving occupation count by the family size times the square of the block incidence count
+182,280	ParticleLoss.Growth.simultaneous	PROVED	A single positive dimension at least the square-free ratio divided by the square of choose(N,t) is achievable in all three models
+182,280,323–327	ParticleLoss.Growth.bounds	PROVED	The optimum in each sector satisfies explicit lower and upper inequalities without a complete resolution
+61,182	ParticleLoss.Growth.powers	PROVED	At every mode count at least N both power bounds have exponent N minus twice the number lost
+182	ParticleLoss.Growth.unbounded	PROVED	For fixed positive loss below half, every prescribed dimension is eventually met or exceeded by each sector optimum
+348,368–386,502	ParticleLoss.FiniteStart.supplies	PROVED	Separate embeddings of 26 and 34 at one order suffice for all six stem sizes
+348,368–386,502	ParticleLoss.FiniteStart.predecessor	PROVED	A smaller eligible order supplies both extensions above the stated range when both exist at that predecessor
+348,368–386,502	ParticleLoss.FiniteStart.propagate	PROVED	The window from a through 3a minus 5 propagates to every larger eligible order when a is at least 74
+348,368–386,502	ParticleLoss.FiniteStart.sufficient	PROVED	A finite window and the smaller augmented orders suffice for the full augmented input
+348,368–386,502	ParticleLoss.FiniteStart.finite_start	PROVED GIVEN Window 86	The 56 embeddings at the 28 eligible orders from 86 through 253 would imply both four-particle design inputs
+348,368–386,502	ParticleLoss.SevenOrders.start	PROVED	At seven initial orders the seventeen embeddings supply the three requested inner orders separately
+348,368–386,502	ParticleLoss.SevenOrders.supplies	PROVED	The eight-point subsystem at sixteen and the three separate extensions supply all six inner orders
+348,368–386,502	ParticleLoss.SevenOrders.predecessor	PROVED	Each eligible order from 74 has a smaller eligible predecessor and an admissible stem among the six choices
+348,368–386,502	ParticleLoss.SevenOrders.propagate	PROVED	Separate extensions with all six stems propagate by induction from the initial orders
+348,368–386,502	ParticleLoss.SevenOrders.sufficient	PROVED GIVEN Extension 8 16 and Seventeen	The seventeen extensions and the 8-point subsystem at 16 imply both four-particle design inputs
+348,368–386,502	ParticleLoss.EightInSixteen.checked	PROVED	The binary 50-row table passes all cell size and sorted incidence tests
+348,368–386,502	ParticleLoss.EightInSixteen.inside	PROVED	The 14-row restriction on the first eight points is augmented and embeds by the two inclusions
+348,368–386,502	ParticleLoss.EightInSixteen.extension	PROVED	An augmented resolution on sixteen points contains an augmented resolution on eight
+348,368–386,502	ParticleLoss.EightInSixteen.sufficient	PROVED GIVEN Seventeen	Seventeen independent embeddings at seven orders imply both four-particle design inputs
+348,368–386,502	ParticleLoss.TenInTwentyTwo.checked	PROVED	All sizes and sorted incidences hold on the second 91-row resolution
+348,368–386,502	ParticleLoss.TenInTwentyTwo.inside	PROVED	The image of the aligned ten-point system lies on its first 21 rows
+348,368–386,502	ParticleLoss.TenInTwentyTwo.extension	PROVED	A resolved ten-point subsystem exists inside a resolved twenty-two-point system
+348,368–386,502	ParticleLoss.TenInTwentyTwo.larger	PROVED	Independent ten-point embeddings at fifty and sixty-two follow by replacement
+348,368–386,502	ParticleLoss.TenInTwentyTwo.families	PROVED	Orders 40 times a power of two minus 30 and 52 times that power minus 42 admit the unrestricted and doubling families
+348,368–386,502	ParticleLoss.TenInTwentyTwo.examples	PROVED	The second steps give unrestricted optima with decoders at 130 and 166 and the full doubling results
+348,368–386,502	ParticleLoss.TenInTwentyTwo.sufficient	PROVED GIVEN Extension 8 16 and Fifteen	The fifteen remaining embeddings and the independently proved binary embedding imply both four-particle inputs
+508	ParticleLoss.HigherModes.weights	PROVED	At a nonzero entry of a dual intertwiner the combined occupation is independent of the mode
+508	ParticleLoss.HigherModes.pure_column	PROVED	A pure occupation column of such an intertwiner vanishes when the degree is positive and there are at least three modes
+508	ParticleLoss.HigherModes.no_unitary	PROVED	At positive degree with at least three modes there is no unitary intertwining the dual and original symmetric powers for the special unitary action
+348,368–386,502	ParticleLoss.AlternateParents.exceptions	PROVED	The three exceptional indices only require augmented resolutions under the fourteen extension hypotheses
+348,368–386,502	ParticleLoss.AlternateParents.alternatives	PROVED	Seven specified orders admit the three independent embeddings from other predecessors under these hypotheses
+348,368–386,502	ParticleLoss.AlternateParents.propagate	PROVED	Outside the three exceptions all eligible orders from 34 inherit all three embeddings under these hypotheses and the binary embedding
+348,368–386,502	ParticleLoss.AlternateParents.sufficient	PROVED GIVEN Extension 8 16 and AlternateParents.Inputs	Fourteen separate extensions and the independently proved binary embedding suffice for the two four-particle inputs
+440–447	ParticleLoss.SpinExamples.two_particles	PROVED	The normalized two-particle word has one particle in each mode
+440–447	ParticleLoss.SpinExamples.four_particles	PROVED	Both occupation vectors agree with the four-particle example in the cited preprint
+440–447	ParticleLoss.SpinExamples.central	PROVED	The first six-particle vector has occupation three in each mode and hence weight zero
+440–447	ParticleLoss.SpinExamples.okada_pair	PROVED	The last two six-particle vectors agree in reverse order with the defining general formula of Okada at k equal to six
+440–447	ParticleLoss.SpinExamples.okada_span	PROVED	These two vectors span the same space as that pair of weighted basis vectors
+440–447	ParticleLoss.SpinExamples.spin_basis	PROVED	The three six-particle vectors agree with the spin-three example after a permutation and a sign change
+348,368–386,502	ParticleLoss.ThirteenInputs.sound	PROVED	Every accepted embedding certificate transfers the validity of the initial list to all requested targets
+348,368–386,502	ParticleLoss.ThirteenInputs.finite_targets	PROVED	Thirteen requests and the binary embedding provide the listed finite targets by a kernel-checked sequence of steps
+348,368–386,502	ParticleLoss.ThirteenInputs.covered	PROVED	The children of each of the twelve weaker orders lie on one of the two finite lists
+348,368–386,502	ParticleLoss.ThirteenInputs.propagate	PROVED	The finite targets with the binary embedding supply all three extensions at each eligible order from 34 outside the weak list
+348,368–386,502	ParticleLoss.ThirteenInputs.sufficient	PROVED GIVEN Extension 8 16 and ThirteenInputs.Holds requests	Thirteen independent extensions and the separately proved binary embedding imply both four-particle inputs
+194–199	ParticleLoss.AllLosses.outputs	PROVED	Normalized linear splitting gives two positive trace-one outputs on every input density matrix
+194–199	ParticleLoss.AllLosses.boson	PROVED	Both unrestricted bosonic reductions are density matrices for every allowed loss count
+194–199	ParticleLoss.AllLosses.square_free	PROVED	Both fermion and hard-core reductions are density matrices for every allowed loss count
+229	ParticleLoss.AllLosses.invariant	PROVED	Stability of just the input sector suffices to preserve both marginal entropies of an isometric grouping
+229	ParticleLoss.AllLosses.hard_core	PROVED	Every mode unitary preserving the input hard-core sector preserves both entropies and their difference
+437	ParticleLoss.SpinBoundary.count	PROVED	Two orthogonal images per logical dimension give the floor bound for any positive number of particles
+497	ParticleLoss.SpinBoundary.odd	PROVED	No integer dimension equals the unrounded half of an odd particle count
+348,368–386,502	ParticleLoss.RowWitness.necessary	PROVED	An augmented color table supplies cell sizes and row witnesses for increasing pairs and triples
+348,368–386,502	ParticleLoss.RowWitness.coverage	PROVED	Increasing pair and triple witnesses with the two cell sizes supply every target and the row partitions
+348,368–386,502	ParticleLoss.RowWitness.certify	PROVED	At the stated row count coverage forces unique labelled incidence
+348,368–386,502	ParticleLoss.RowWitness.characterization	PROVED	At exactly the required row count ordered witnesses and cell sizes characterize augmented resolutions
+348,368–386,502	ParticleLoss.Octet.sizes	PROVED	The 209 rows on 34 points consist entirely of two-point and four-point cells
+348,368–386,502	ParticleLoss.Octet.pairs	PROVED	Each increasing pair forms a two-point cell in its specified row
+348,368–386,502	ParticleLoss.Octet.triples	PROVED	Each increasing triple lies in a common cell in its specified row
+348,368–386,502	ParticleLoss.Octet.nested	PROVED	The first eight points and fourteen rows give an embedded augmented resolution with every cell preserved
+348,368–386,502	ParticleLoss.Octet.extensions	PROVED	There are augmented embeddings of eight points in 34, of 34 in 86, and of 86 in 190
+348,368–386,502	ParticleLoss.Octet.families	PROVED	Orders 26 times a power of two minus 18 have the unrestricted optimum and decoder, with ordinary and square-free conclusions at every positive doubling
+348,368–386,502	ParticleLoss.Octet.bounded	PROVED	All even orders from two through 93 coprime to three have unrestricted optima, decoders and doubling families
+348,368–386,502	ParticleLoss.Octet.ordinary	PROVED	Orders below 188 in residues four and eight modulo twelve have ordinary resolutions and all three optima
+348,368–386,502	ParticleLoss.Decade.sizes	PROVED	All cells of the 259-row resolution on 38 points have size two or four
+348,368–386,502	ParticleLoss.Decade.pairs	PROVED	Every increasing pair is a two-point cell at its specified row in the 38-point system
+348,368–386,502	ParticleLoss.Decade.triples	PROVED	Every increasing triple lies in one color cell at its specified row in the 38-point system
+348,368–386,502	ParticleLoss.Decade.nested	PROVED	The first 21 rows on the first ten points give an augmented resolution and both injections preserve all its cells
+348,368–386,502	ParticleLoss.Decade.extensions	PROVED	There are augmented embeddings of ten points in 38, of 38 in 94 and of 94 in 206
+348,368–386,502	ParticleLoss.Decade.families	PROVED	Orders 28 times a power of two minus 18 have unrestricted optimal encodings with recovery and the full doubling conclusions
+348,368–386,502	ParticleLoss.Decade.bounded	PROVED	Every even order from two through 109 coprime to three has an unrestricted optimum, decoder and doubling family
+348,368–386,502	ParticleLoss.Decade.ordinary	PROVED	At residues four and eight modulo twelve below 220 there are ordinary resolutions and all three sector optima
+348,368–386,502	ParticleLoss.Decade.sufficient	PROVED GIVEN Extension 8 16 and ThirteenInputs.Holds Decade.twelve	Twelve separate extensions and the independently proved binary embedding imply both four-particle inputs
+348,368–386,502	ParticleLoss.TwoCorners.sizes	PROVED	The 209 rows on 34 points have cells of size two or four
+348,368–386,502	ParticleLoss.TwoCorners.pairs	PROVED	Each increasing pair is a two-point cell in its assigned row of the 34-point table
+348,368–386,502	ParticleLoss.TwoCorners.triples	PROVED	Each increasing triple is monochromatic in its assigned row of the 34-point table
+348,368–386,502	ParticleLoss.TwoCorners.resolution	PROVED	The full 34-point table is an augmented resolution
+348,368–386,502	ParticleLoss.TwoCorners.first_eight	PROVED	The eight-point restriction on the first fourteen rows is an augmented resolution embedded in the sixteen-point restriction
+348,368–386,502	ParticleLoss.TwoCorners.first_sixteen	PROVED	The sixteen-point restriction on the first fifty rows is an augmented resolution embedded in the full 34-point table
+348,368–386,502	ParticleLoss.TwoCorners.second_ten	PROVED	The ten-point restriction on its 21 chosen rows is an augmented resolution embedded in the same 34-point table
+348,368–386,502	ParticleLoss.TwoCorners.extensions	PROVED	There are augmented embeddings of eight points in sixteen and of both ten and sixteen in 34
+348,368–386,502	ParticleLoss.TwoCorners.sufficient	PROVED GIVEN ThirteenInputs.Holds TwoCorners.remaining	The ten listed extensions suffice for all four-particle design inputs
+348,368–386,502	ParticleLoss.CellWord.sizes	PROVED	If every entry passes the four-byte membership test then every color cell has size four or two
+348,368–386,502	ParticleLoss.CellWord.pair	PROVED	Under the membership tests, equal colors with the repeated first member give a two-point cell
+348,368–386,502	ParticleLoss.OrderedRows.allAfter_iff	PROVED	The gap scan tests each strict successor and has no other conditions
+348,368–386,502	ParticleLoss.OrderedRows.pairs	PROVED	For a given first point, the pair scan and cell tests certify the specified row for each increasing pair
+348,368–386,502	ParticleLoss.OrderedRows.triples	PROVED	For a given first point, the nested scan is equivalent to the two color equalities at each increasing triple's specified row
+348,368–386,502	ParticleLoss.OrderedRows.tested	PROVED	The complete cell tests and all first-point scans imply the ordered row witness conditions
+348,368–386,502	ParticleLoss.LargerParents.checked	PROVED	The 246 embedding instructions pass the finite checker from the 24 starting links
+348,368–386,502	ParticleLoss.LargerParents.propagate	PROVED GIVEN ThirteenInputs.Holds LargerParents.requests	Outside ten exceptions, each order at least 34 congruent to two or ten modulo twelve contains separate subsystems of sizes 10, 14 and 16
+348,368–386,502	ParticleLoss.LargerParents.ten	PROVED GIVEN ThirteenInputs.Holds LargerParents.requests	Every order at least 34 congruent to two or ten modulo twelve has a ten-point subsystem
+348,368–386,502	ParticleLoss.LargerParents.sufficient	PROVED GIVEN ThirteenInputs.Holds LargerParents.requests	Eleven specified embeddings including 22 in 82 and 46 in 94 suffice for both four-particle design hypotheses
+348,368–386,502	ParticleLoss.FortySixLinks.group_tests	PROVED	The first 46-point table has valid cell sizes and row witnesses for every increasing pair and triple
+348,368–386,502	ParticleLoss.FortySixLinks.group_embeddings	PROVED	The first augmented resolution on 46 points contains augmented resolutions on ten and sixteen points
+348,368–386,502	ParticleLoss.FortySixLinks.flat_tests	PROVED	The second 46-point table has valid cell sizes and row witnesses for every increasing pair and triple
+348,368–386,502	ParticleLoss.FortySixLinks.flat_embedding	PROVED	The second augmented resolution on 46 points contains a fourteen-point augmented resolution
+348,368–386,502	ParticleLoss.FortySixLinks.extensions	PROVED	Augmented resolutions of orders 10, 14 and 16 each embed into one of order 46
+348,368–386,502	ParticleLoss.FortySixLinks.families	PROVED	The chain of orders 32 times a power of two minus 18 has unrestricted optima with recovery and the doubling conclusions
+348,368–386,502	ParticleLoss.FortySixLinks.bounded	PROVED	Every even order from two through 117 coprime to three has the unrestricted optimum, decoder and doubling family
+348,368–386,502	ParticleLoss.FortySixLinks.ordinary	PROVED	Every order below 236 congruent to four or eight modulo twelve admits an ordinary resolution and all three sector optima
+348,368–386,502	ParticleLoss.FortySixLinks.sufficient	PROVED GIVEN ThirteenInputs.Holds FortySixLinks.seven	Seven specified embeddings including sixteen in 38 suffice for both design hypotheses
+348,368–386,502	ParticleLoss.MatchedFifty.prefix_cells	PROVED	Full word equality on initial rows and points of two locally checked tables preserves each entire cell
+348,368–386,502	ParticleLoss.MatchedFifty.sizes	PROVED	The 441-row table on 50 points has only cells of size two or four
+348,368–386,502	ParticleLoss.MatchedFifty.pairs	PROVED	Every increasing pair is a two-point cell in the indicated row on 50 points
+348,368–386,502	ParticleLoss.MatchedFifty.triples	PROVED	Every increasing triple is in the indicated cell on 50 points
+348,368–386,502	ParticleLoss.MatchedFifty.nested	PROVED	The same augmented resolution on 50 points contains augmented resolutions on 14 and 16 points
+348,368–386,502	ParticleLoss.MatchedFifty.extensions	PROVED	There are augmented embeddings of 14 and 16 points in 50, and of 50 points in 118
+348,368–386,502	ParticleLoss.MatchedFifty.families	PROVED	Orders 34 times a power of two minus 18 have unrestricted optima with recovery and the doubling conclusions
+348,368–386,502	ParticleLoss.MatchedFifty.bounded	PROVED	All even orders from two through 145 coprime to three admit the unrestricted optimum with recovery and the doubling family
+348,368–386,502	ParticleLoss.MatchedFifty.ordinary	PROVED	At residues four and eight modulo twelve below 292 there are ordinary resolutions and all three sector optima
+348,368–386,502	ParticleLoss.MatchedFifty.sufficient	PROVED GIVEN ThirteenInputs.Holds MatchedFifty.five	Five specified embeddings including sixteen in 38 suffice for both design hypotheses
+348,368–386,502	ParticleLoss.FiftyEightLink.checked	PROVED	Every point of every row in the 58-point resolution passes the full four-byte cell test
+348,368–386,502	ParticleLoss.FiftyEightLink.pairs	PROVED	Each increasing pair on 58 points is a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.FiftyEightLink.triples	PROVED	Each increasing triple on 58 points has a single color in its assigned row
+348,368–386,502	ParticleLoss.FiftyEightLink.nested	PROVED	The first fourteen points in the first 39 rows form an augmented resolution embedded by initial segments in the 589-row resolution on 58 points
+348,368–386,502	ParticleLoss.FiftyEightLink.extension	PROVED	An augmented resolution on fourteen points embeds into one on 58 points
+348,368–386,502	ParticleLoss.FirstSixtyTwo.checked	PROVED	The 671 rows of the 62-point table for the 14-point subsystem pass the full four-byte cell test
+348,368–386,502	ParticleLoss.FirstSixtyTwo.pairs	PROVED	Each increasing pair in the 62-point table for the 14-point subsystem forms a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.FirstSixtyTwo.triples	PROVED	Every increasing triple in the 62-point table for the 14-point subsystem is monochromatic in its assigned row
+348,368–386,502	ParticleLoss.FirstSixtyTwo.nested	PROVED	The first 14 points in the first 39 rows give an augmented resolution embedded in the full resolution on 62 points
+348,368–386,502	ParticleLoss.FirstSixtyTwo.extension	PROVED	An augmented resolution on 14 points embeds in one on 62 points
+348,368–386,502	ParticleLoss.NextSixtyTwo.checked	PROVED	The 671 rows of the 62-point table for the 16-point subsystem pass the full four-byte cell test
+348,368–386,502	ParticleLoss.NextSixtyTwo.pairs	PROVED	Each increasing pair in the 62-point table for the 16-point subsystem forms a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.NextSixtyTwo.triples	PROVED	Every increasing triple in the 62-point table for the 16-point subsystem is monochromatic in its assigned row
+348,368–386,502	ParticleLoss.NextSixtyTwo.nested	PROVED	The first 16 points in the first 50 rows give an augmented resolution embedded in the full resolution on 62 points
+348,368–386,502	ParticleLoss.NextSixtyTwo.extension	PROVED	An augmented resolution on 16 points embeds in one on 62 points
+348,368–386,502	ParticleLoss.SeventyLink.checked	PROVED	The 851 rows of the 70-point table for the 34-point subsystem pass the full four-byte cell test
+348,368–386,502	ParticleLoss.SeventyLink.pairs	PROVED	Each increasing pair in the 70-point table for the 34-point subsystem forms a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.SeventyLink.triples	PROVED	Every increasing triple in the 70-point table for the 34-point subsystem is monochromatic in its assigned row
+348,368–386,502	ParticleLoss.SeventyLink.nested	PROVED	The first 34 points in the first 209 rows give an augmented resolution embedded in the full resolution on 70 points
+348,368–386,502	ParticleLoss.SeventyLink.extension	PROVED	An augmented resolution on 34 points embeds in one on 70 points
+348,368–386,502	ParticleLoss.EightyTwoLink.checked	PROVED	The 1161 rows of the 82-point table for the 22-point subsystem pass the full four-byte cell test
+348,368–386,502	ParticleLoss.EightyTwoLink.pairs	PROVED	Each increasing pair in the 82-point table for the 22-point subsystem forms a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.EightyTwoLink.triples	PROVED	Every increasing triple in the 82-point table for the 22-point subsystem is monochromatic in its assigned row
+348,368–386,502	ParticleLoss.EightyTwoLink.nested	PROVED	The first 22 points in the first 91 rows give an augmented resolution embedded in the full resolution on 82 points
+348,368–386,502	ParticleLoss.EightyTwoLink.extension	PROVED	An augmented resolution on 22 points embeds in one on 82 points
+348,368–386,502	ParticleLoss.NinetyFourLink.checked	PROVED	The 1519 rows of the 94-point table for the 46-point subsystem pass the full four-byte cell test
+348,368–386,502	ParticleLoss.NinetyFourLink.pairs	PROVED	Each increasing pair in the 94-point table for the 46-point subsystem forms a two-point cell in its assigned row
+348,368–386,502	ParticleLoss.NinetyFourLink.triples	PROVED	Every increasing triple in the 94-point table for the 46-point subsystem is monochromatic in its assigned row
+348,368–386,502	ParticleLoss.NinetyFourLink.nested	PROVED	The first 46 points in the first 375 rows give an augmented resolution embedded in the full resolution on 94 points
+348,368–386,502	ParticleLoss.NinetyFourLink.extension	PROVED	An augmented resolution on 46 points embeds in one on 94 points
+348,368–380,502	ParticleLoss.CompleteFour.inputs	PROVED	The eleven separate embeddings required for the induction through orders 82 and 94
+348,369	ParticleLoss.CompleteFour.augmented	PROVED	Augmented resolutions at every order greater than two congruent to two or ten modulo twelve
+369,380,502	ParticleLoss.CompleteFour.ordinary	PROVED	Full quadruple resolutions at every order congruent to four or eight modulo twelve
+348,368–380	ParticleLoss.CompleteFour.families	PROVED	At every even order at least two coprime to three, the construction and all its doublings attain the unrestricted one-loss bound with recovery
+169,348,368–378	ParticleLoss.CompleteFour.optimal	PROVED	Theorem 6(ii) gives the unrestricted maximum (q+1)(q+2)/6 with a nonnegative witness at every even q at least two coprime to three
+348,369,380	ParticleLoss.CompleteFour.all_codes	PROVED	The unrestricted optimum and an ordinary design attaining both square-free maxima at orders four and eight modulo twelve
+502	ParticleLoss.CompleteFour.extra_residue	PROVED	Every order congruent to eight modulo twelve lies outside the progression and admits a design attaining both square-free maxima
+41,43,55–65,320–335,380	ParticleLoss.CompleteFour.all_orders	PROVED	Both square-free maxima and the uniform fermion marginal at ordinary residues, and relative error at most 17/q for every q at least four in all three sectors

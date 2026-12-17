@@ -1,0 +1,658 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hmargin=1in,vmargin=.94in]{geometry}
+\usepackage{tikz}
+\usepackage{needspace}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=black]{hyperref}
+\hypersetup{pdftitle={Perfect Quantum Codes Against Particle Loss from Nested Designs},pdfauthor={Dave Goel}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{question}{Question}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\id}{\mathbf{1}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\code}{\mathcal C}
+\newcommand{\blocks}{\mathcal P}
+
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\End}{End}
+\definecolor{pine}{HTML}{007D53}
+\definecolor{brick}{HTML}{74051B}
+\definecolor{rose}{HTML}{EF7770}
+\definecolor{fog}{HTML}{E9EBED}
+\definecolor{ink}{HTML}{192F43}
+\definecolor{sea}{HTML}{8BD7B4}
+\setlength{\emergencystretch}{1.3em}
+\raggedbottom
+\newcommand{\chronitem}{\par\hangindent=1.05em\hangafter=1\noindent\makebox[1.05em][l]{\textbullet}}
+\title[Perfect quantum codes against particle loss]{Perfect Quantum Codes Against Particle Loss\\ from Nested Designs}
+\author{Dave Goel}
+\subjclass[2020]{Primary 81P70, 94B25; Secondary 05B05, 05B07}
+\keywords{Quantum error correction, particle loss, Steiner system, fermionic marginal, bosonic code, anticoherent subspace}
+\dedicatory{\normalfont\footnotesize First version: December 11, 2026.\textsuperscript{\normalfont 1}\quad This version: December 17, 2026.}
+\begin{document}
+\begin{abstract}
+What is the largest quantum code that can survive a prescribed number of particle losses without a record of the affected modes?
+For fixed particle and loss counts with fewer than half the particles lost, we determine the maximum dimension for fermions and hard-core bosons at every sufficiently large mode count in an explicit arithmetic progression.
+Nested Steiner systems give a decoder that uses the entire surviving space.
+As the mode count grows, the maximum dimensions for fermions, hard-core bosons and unrestricted bosons agree to leading order. We also construct optimal one-loss codes for infinite families of three and four bosons.
+For bosons in two modes, a code correcting one loss can have dimension equal to half the particle count exactly at two, four and six particles.
+These results are verified in Lean.\footnotemark[2]
+\end{abstract}
+\maketitle
+\footnotetext[1]{Public chronology (all times UTC):
+\chronitem 2026-12-12, 01:26:29 UTC --- v1 (GitHub, first public release): Full PDF and \LaTeX{} source posted publicly on GitHub (\url{https://github.com/david44hello/paper_quantum-codes-particle-loss}).
+\chronitem 2026-12-12, 01:29:13 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25109690}{doi:10.5281/zenodo.25109690} (latest version at \href{https://doi.org/10.5281/zenodo.25109689}{doi:10.5281/zenodo.25109689}).
+\chronitem 2026-12-12, 01:33:27 UTC --- v1 (Hexagon Math): Submitted as \href{https://hexagonmath.org/2612.01338v1}{hexagon:2612.01338v1} (published live at 02:16:19 UTC the same day).
+\chronitem 2026-12-17 --- v2 (this version; GitHub tag \texttt{v2}): Added verified Lean 4 formalization (\url{https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/v2/lean}).}
+\footnotetext[2]{The results of this paper are formalized in Lean~4, with one cited existence theorem for designs taken as an explicit hypothesis (zero custom \mbox{axioms}; checked with \texttt{lake comparator} using \texttt{nanoda 0.4.19}; Lean source: \url{https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/v2/lean}). Details: Theorems~\ref{twomode}, \ref{converse}, \ref{nest} (taking the nested design as data) and~\ref{families}, Lemma~\ref{balance}, Theorem~\ref{positive} and the upper bound in Corollary~\ref{marginal} are proved outright; the library also proves the named design inputs cited for Theorem~\ref{families}. Theorem~\ref{main}, including the estimate \eqref{asym} over all integers, and the attainment in Corollary~\ref{marginal} are proved from Keevash's complete resolution theorem \cite[Thm.~1.3]{Keevash}, which enters as an explicit hypothesis. The comparator check covers the two-mode classification in Theorem~\ref{twomode}; the full library export was also accepted by Lean's kernel and by \texttt{nanoda}.}
+
+\section{Introduction}
+
+One of four particles in eight modes escapes. The receiver can count the survivors but receives no record of the affected mode. With equal loss rates, how large a quantum system can be recovered exactly? The maximum dimension is \emph{seven} for fermions and \emph{fifteen} for unrestricted bosons. Forbidding repeated occupations brings the bosonic maximum back to seven. A known Majorana code contains a seven-dimensional four-fermion code \cite{Hastings,LH}.
+
+We consider $N$ particles in $q$ modes with equal loss rates, conditioned on losing $t$ particles. A code is a subspace on which this loss channel admits an exact recovery. Write $K_{\rm F}$, $K_{\rm H}$ and $K_{\rm B}$ for the maximum code dimensions for fermions, hard-core bosons (at most one per mode) and unrestricted bosons, respectively. The first two models require $q\ge N$. We suppress $N,t$. See Figure~\ref{regions} and Table~\ref{prior}.
+
+\begin{theorem}\label{main}
+Fix $N,t$ with $1\le t<N/2$ and put $L_N=\lcm(1,\ldots,N)$. For all sufficiently large mode counts $q$ satisfying $q\equiv N\pmod{L_N}$,
+\begin{equation}\label{exact}
+ K_{\rm F}(q)=K_{\rm H}(q)=\frac{\binom q{N-t}}{\binom qt}.
+\end{equation}
+For $q\to\infty$ through all integers, each of the three maxima satisfies
+\begin{equation}\label{asym}
+ K(q)=\frac{t!}{(N-t)!}\,q^{N-2t}\bigl(1+O_{N,t}(q^{-1})\bigr).
+\end{equation}
+\end{theorem}
+
+The ratio in \eqref{exact} compares the dimensions of the surviving and lost sectors. If the loss operators are linearly independent on the code, diagonalizing their Knill--Laflamme matrix gives as many orthogonal copies of the code as there are loss patterns. The bound holds even when these operators are dependent. In our construction each surviving basis vector determines a logical label and a loss pattern. A unitary recovers the logical system without measuring either label. Keevash's complete resolution theorem \cite{Keevash} supplies the designs. It gives no practical threshold for $q$.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=.58cm,y=.51cm,font=\sffamily\small,text=ink,line join=round]
+\node[font=\sffamily\bfseries] at (5.5,6.55) {BEFORE};
+\node[font=\sffamily\bfseries] at (19,6.55) {AFTER};
+\draw[ink!35] (-1,6.06)--(25,6.06);
+\node at (12,5.44) {\textbf{Fermions}\quad Is $K_{\rm F}=\binom q{N-t}/\binom qt$ for all large $q\equiv N\pmod{L_N}$?};
+\foreach \offset/\flag in {0/0,13.5/1}{
+\begin{scope}[shift={(\offset,0)}]
+\foreach \loss in {1,...,4}{
+ \pgfmathtruncatemacro{\first}{2*\loss-2}
+ \node[font=\footnotesize] at (-.52,\loss-.5){$\loss$};
+ \foreach \cell in {\first,...,10}{
+  \ifnum\cell=\first
+   \draw[draw=white,fill=sea] (\cell,\loss-1) rectangle ++(1,1);
+   \node[font=\small\boldmath] at (\cell+.5,\loss-.5){$=$};
+  \else
+   \ifnum\flag=0
+    \draw[draw=white,fill=fog] (\cell,\loss-1) rectangle ++(1,1);
+    \node[ink,font=\sffamily\bfseries\small] at (\cell+.5,\loss-.5){?};
+   \else
+    \draw[draw=white,fill=pine] (\cell,\loss-1) rectangle ++(1,1);
+    \node[white,font=\small\boldmath] at (\cell+.5,\loss-.5){$=$};
+   \fi
+  \fi
+ }
+}
+\node[font=\small] at (-.52,4.37){$t$};
+\draw[->] (-.07,0)--(-.07,4.57);
+\node[font=\sffamily\footnotesize,align=left,anchor=west,inner sep=0pt] at (.37,3.43){Sample shown\\$N\le12,\ t\le4$};
+\foreach \row in {1,...,4} \node[font=\scriptsize,inner sep=0pt] at (11.44,\row-.5){$\cdots$};
+\draw[->] (0,-.07)--(11.5,-.07);
+\foreach \countN in {2,...,12} \node[font=\footnotesize] at (\countN-1.5,-.54){$\countN$};
+\node at (11.55,-.54){$N$};
+\end{scope}
+}
+\node at (12,-1.58) {\textbf{Two bosonic modes, one loss}\quad Can $K_{\rm B}=N/2$ for even $N$?};
+\foreach \offset/\flag in {0/0,13.5/1}{
+\begin{scope}[shift={(\offset,0)}]
+\foreach \idx in {0,...,9}{
+ \pgfmathtruncatemacro{\countN}{2*\idx+2}
+ \ifnum\idx<3
+  \draw[fill=sea,draw=white] (.82*\idx,-3.78) rectangle ++(.82,1);
+  \node[font=\small\boldmath] at (.82*\idx+.41,-3.28){$=$};
+ \else
+  \draw[fill=rose,draw=white] (.82*\idx,-3.78) rectangle ++(.82,1);
+  \node[black,font=\small\boldmath] at (.82*\idx+.41,-3.28){$\times$};
+ \fi
+ \node[font=\footnotesize] at (.82*\idx+.41,-4.26){$\countN$};
+}
+\ifnum\flag=0
+ \def\tailshade{fog}\def\tailsign{?}\def\tailink{ink}
+\else
+ \def\tailshade{brick}\def\tailsign{\times}\def\tailink{white}
+\fi
+\draw[fill=\tailshade,draw=white] (8.2,-3.78)--(10.65,-3.78)--(11.2,-3.28)--(10.65,-2.78)--(8.2,-2.78)--cycle;
+\node[text=\tailink,font=\normalsize\boldmath] at (9.55,-3.28){$\tailsign$};
+\node[font=\footnotesize] at (9.55,-4.26){$\ge22$};
+\node at (11.48,-4.26){$N$};
+\draw (2.50,-2.71)--(2.50,-2.45)--(6.52,-2.45)--(6.52,-2.71);
+\node[font=\sffamily\scriptsize,fill=white,inner sep=1pt] at (4.51,-2.45){numerics};
+\draw (2.50,-4.71)--(2.50,-4.98)--(8.16,-4.98)--(8.16,-4.71);
+\node[font=\sffamily\scriptsize,fill=white,inner sep=1pt] at (5.33,-4.98){Okada (2023)};
+\end{scope}}
+\foreach \pos/\shade/\signal/\symbolcolor/\descr in {-.6/sea/=/ink/prior equality,4.4/rose/\times/black/prior exclusion,9.8/fog/?/ink/undecided,14.4/pine/=/white/new equality,19.6/brick/\times/white/new exclusion}{
+ \fill[\shade] (\pos,-6.55) rectangle ++(.94,.95);
+ \node[text=\symbolcolor,font=\normalsize\boldmath] at (\pos+.47,-6.075) {$\signal$};
+ \node[anchor=west,font=\sffamily\footnotesize] at (\pos+1.02,-6.075){\descr};
+}
+\end{tikzpicture}
+\caption{The grids show a sample of all fixed pairs $1\le t\le N/2$. The boundary $N=2t$ gives dimension one. A question mark means the cited results do not settle general attainment on the progression. Below, Okada \cite[Lemma~3.5.5]{Okada} excluded equality for even $8\le N\le20$. The upper bracket marks the numerical shortfall in \cite[Fig.~2]{SCM} for zero-mean-spin subspaces. Theorem~\ref{twomode} excludes equality for every even $N\ge8$ in one argument.}
+\label{regions}
+\end{figure}
+
+\begin{table}[h]
+\caption{Recovery and dimension bounds for particle loss.}\label{prior}
+\small
+\centering
+\begin{tabular}{@{}p{.472\linewidth}@{\hspace{.05\linewidth}}p{.472\linewidth}@{}}
+\toprule
+\textbf{Before} & \textbf{After (this paper)}\\
+\midrule
+For reported jumps, Beth et al.\ \cite{Beth} used design classes, including the Kirkman words.&
+The Kirkman words are optimal for one unreported loss in the hard-core sector. We give a decoder for every nested design.\\\addlinespace[4pt]
+Uniform fermion marginals \cite{Gior} and subspaces with common marginals \cite{Ocko} were known.&
+Our codes attain \eqref{exact} with the same uniform marginal for every superposition.\\\addlinespace[4pt]
+One-loss bounds for fermions \cite{Okada} and bosons \cite{Okada,KZ} were known. For unrestricted bosons \cite{KZ} also treats multiple losses.&
+The designs attain \eqref{exact} for fermions and hard-core bosons on the stated progression. Unrestricted bosons have the same leading term.\\\addlinespace[4pt]
+In two modes equality holds at $N=2,4,6$ \cite{CLY,Okada,SCM} and fails at even $8\le N\le20$ \cite{Okada}.&
+One proof gives $K_{\rm B}<N/2$ for every even $N\ge8$, completing the classification of equality with $N/2$.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The eight-mode fermion example \cite{LH} lies outside the progression of Theorem~\ref{main} since $8\not\equiv4\pmod{12}$. Label the modes by $\mathbb F_2^3$. Three distinct points determine a four-point plane. The seven nonzero linear functionals each give a complementary pair of planes. Each pair gives one codeword (Section~\ref{construct}). For unrestricted bosons, repeated occupations add eight more (Section~\ref{boson}).
+
+\subsection*{Equality for bosons}
+A code is \emph{perfect} if it attains the dimension ratio for its sector before rounding. For $N\ge2$ unrestricted bosons the one-loss bound \cite{Okada,KZ} is
+\begin{equation}\label{fullbound}
+ K\le \frac{1}{q}\binom{q+N-2}{N-1}.
+\end{equation}
+At three and four particles, designs give perfect bosonic codes with nonnegative coefficients for the mode counts specified below (Theorem~\ref{families}). For $N\ge5$ and $q\ge2$, no code attaining \eqref{fullbound} admits an orthonormal basis with nonnegative coefficients in a common Fock basis (Theorem~\ref{positive}).
+
+\begin{theorem}\label{twomode}
+For $N\ge2$ bosons in two modes and one loss, $K_{\rm B}=N/2$ exactly at $N=2,4,6$. In particular $K_{\rm B}<N/2$ for every even $N\ge8$.
+\end{theorem}
+
+We exclude equality for all even $N\ge8$ in a single argument. This extends Okada's Gr\"obner basis calculation for even $8\le N\le20$ \cite[Lemma~3.5.5]{Okada}. At $N=2$ the code has dimension one. At $N=4$ and $6$ the attaining codes are known \cite{CLY,Okada,SCM}. For $N\ge3$ equality in \eqref{fullbound} forces a uniform state of the lost particle. We give a direct proof of this implication of Okada's bound (Section~\ref{equality}). In two modes we turn the centered code projector into a pure state of $2N$ bosons with a maximally mixed $(N-1)$-body marginal on the symmetric sector. Counting the independent vectors obtained by acting on this state with creation and annihilation operators gives the obstruction.
+
+\subsection*{Related work}
+An erasure identifies a lost tensor factor \cite{GBP}. Within the symmetric tensor power, the density operator of the survivors is independent of which factors were erased, as in Ouyang's treatment of deletion codes \cite{Ouyang}. The same holds in the alternating tensor power since the permutation signs cancel. A record of the \emph{modes} that lost particles gives different information. The detected-jump codes of Alber et al.\ \cite{Alber} and Beth et al.\ \cite{Beth} may use such a record. In particular, the design states and the Kirkman classes already occur in \cite[Cor.~18 and Lemma~20]{Beth}. Their condition need only compare errors with the same reported positions \cite[pp.~55--56]{Beth}. In a Kirkman system each pair lies in one triple, and each class covers every point once. We show that these same words correct a loss without the record and attain the hard-core bound. For arbitrary particle and loss counts in Theorem~\ref{main}, the key is that a surviving set has just one parent block across all classes.
+
+A hard-core occupation vector is a binary string of weight $N$, hence a basis label for $q$ qubits. Independent qubit amplitude damping, conditioned on $t$ decays, gives precisely our hard-core channel. All surviving strings have weight $N-t$ and the same no-decay factor. With the eight modes ordered by binary labels from $000$ to $111$, Ouyang's eight-qubit code \cite{OuyangCE} already uses two of the seven hard-core words, pairing $1234$ with $5678$ and $3456$ with $1278$. Pirandola \cite[App.~C]{Pir} studies this same conditional channel in a two-way capacity bound. Lang and Shor \cite{LS} and Shor et al.\ \cite{SSSZ} use self-complementary words for single-error damping codes. Duan et al.\ \cite{Duan} use one excitation per pair of qubits to turn decay into a located erasure of a pair. Grassl et al.\ \cite{Grassl} treat multilevel damping, including truncated oscillators. Our optimization allows the entire fixed-weight sector and fixes the number of decays.
+
+Chuang, Leung and Yamamoto \cite{CLY} developed the fixed-excitation conditions for photon loss, including the use of separated supports and equal moments. Ouyang and Chao \cite{OC} constructed constant-excitation codes with an additional symmetry under permutations of the modes. Aydin, Albert and Barg \cite{AAB} relate Fock-state and permutation-invariant codes through their common occupation simplex. The positive-rate results of Elimelech, Aydin and Barg \cite{EAB} and Kreindel and Zabokritskiy \cite{KZ} allow the excitation and loss counts to grow together. Zhang and Chen \cite{ZC} study minimum length at fixed logical dimension. In \eqref{asym} the particle and loss counts are fixed and the logical dimension grows with the number of modes.
+
+Two small fermionic examples have earlier algebraic realizations. Up to phases and labelling, the seven complementary pairs of planes for eight modes occur in Antonyan's Cartan subspace \cite[Sec.~3.1]{Antonyan}, also displayed in \cite[Eq.~(4)]{CDGZ}. Their sums span the intersection of the Majorana code in \cite{Hastings,LH} with the four-particle sector. That code corrects single Majorana errors. Since each annihilation operator is a linear combination of two Majorana operators, the four-particle subspace already corrects one loss. Its optimality also follows from Okada's one-loss bound \cite[Lemma~3.5.7]{Okada}. The nine-mode construction illustrated in Figure~\ref{affine} uses the four sums of parallel triples of Vinberg and \`{E}lashvili \cite{EV}, as displayed in \cite[Sec.~3.1]{GS} and \cite{SL}. Both examples illustrate the recovery map.
+
+The complementary channel formulation connects correction to subspaces with prescribed marginals. Huber and Grassl \cite{HG} relate pure quantum codes to subspaces with uniform marginals on tensor products. For fermions, uniformity below refers to the alternating sector. Ocko et al.\ \cite{Ocko} give fermionic subspaces sharing a two-body marginal. Giorgadze et al.\ \cite{Gior} use designs to obtain flat marginals of individual fermion states. The nested designs in Theorem~\ref{nest} give a subspace of maximum dimension in which every superposition has the same flat marginal.
+
+\section{Particle loss and the dimension bound}\label{channel}
+Let $V_m=\bigwedge^m\C^q$ for fermions and $V_m=\Sym^m\C^q$ for bosons. The occupation basis consists of unit vectors $\ket n$ indexed by nonnegative integers $n=(n_1,\ldots,n_q)$ with $\sum n_i=m$, where $n_i\le1$ for fermions. For hard-core bosons restrict to the span of these same square-free occupations in the symmetric power. Write $d_m$ for the dimension in the chosen model:
+\[
+ d_m=\binom qm\quad\text{(fermions or hard-core bosons)},\qquad
+ d_m=\binom{q+m-1}m\quad\text{(unrestricted bosons)}.
+\]
+All reduced states have trace one. Grouping the first $N-t$ and last $t$ tensor factors defines an isometry $V$ from the input to the survivor and environment spaces $A$ and $E$. In the hard-core case both factors lie in the corresponding hard-core sectors. Define
+\[
+ \Phi_t(\rho)=\Tr_E V\rho V^\dagger,\qquad
+ \Phi_{N-t}(\rho)=\Tr_A V\rho V^\dagger .
+\]
+These are complementary channels. For the symmetric and antisymmetric partial traces see also Lemm and Wilde \cite{LW}.
+
+For an occupation $e$ of the lost particles, set $e!=\prod_i e_i!$ and let $a^e$ be the corresponding product of annihilation operators in a fixed order. Grouping the terms with the same $e$ gives
+\[
+ \Phi_t(\rho)=\binom Nt^{-1}\sum_{|e|=t}\frac{a^e \rho (a^e)^\dagger}{e!}.
+\]
+Indeed the squared coefficient of $\ket{n-e}\ket e$ in $V\ket n$ is $\prod_i\binom{n_i}{e_i}/\binom Nt$, by choosing the $t$ particles in the second group. For fermions there is also a reordering sign. If each of the $N$ particles is lost independently with probability $\gamma$, the same in every mode, the output is the direct sum of $\binom Ns\gamma^s(1-\gamma)^{N-s}\Phi_s(\rho)$ over $0\le s\le N$. We treat exact correction conditional on the count. The decoder has no access to $e$.
+
+A code $\code$ corrects $t$ losses if a channel $\mathcal R$ satisfies $\mathcal R\Phi_t(\rho)=\rho$ for every state supported on $\code$. It also corrects $s\le t$ losses, since taking a further partial trace over $t-s$ of the $N-s$ survivors gives $\Phi_t$. The Knill--Laflamme conditions \cite{KL} are equivalent to
+\begin{equation}\label{flat}
+ \Phi_{N-t}(\ket{\psi_k}\bra{\psi_l})=\delta_{kl}\sigma
+\end{equation}
+for one density matrix $\sigma$ and any orthonormal code basis $(\psi_k)$. Indeed the matrix entries on the left are the matrix elements of pairwise products of the error operators, with one adjointed. Equivalently, every unit code vector has the same $t$-body marginal. Polarization gives the off-diagonal equations from this last assertion.
+
+\begin{theorem}\label{converse}
+For $1\le t\le N/2$, every code correcting $t$ losses has dimension $K\le d_{N-t}/d_t$.
+\end{theorem}
+
+Kreindel and Zabokritskiy \cite[Prop.~26]{KZ} give the unrestricted boson and one-loss hard-core bounds. For fermions at $2\le N\le q/2$, the one-loss bound is Okada's \cite[Lemma~3.5.7]{Okada}. For $q/2\le N\le q-2$ he gives the dual bound $K\le\binom q{N+1}/q$, stronger above half filling. In his exterior-power metric, distance at least two means that each one-body generator compresses to a scalar. These generators together with the identity span the products $a_i^\dagger a_j$, so this is precisely \eqref{flat} for $t=1$. The same equivalence holds in the symmetric-power metric.
+
+Theorem~\ref{converse} also follows from the entropy inequality of Lemm and Wilde \cite{LW}. The further trace from $N-t$ particles to $t$ sends the uniform sector state to the uniform sector state. Hence relative entropy with respect to that state cannot increase, giving $S(A)-S(E)\le\log(d_{N-t}/d_t)$. For multiple losses we apply the coherent-information argument of \cite{KZ} to fermions and hard-core bosons. Theorem~\ref{main} gives matching codes along the stated progression for $2t<N$.
+
+\begin{proof}
+Let $S$ be von Neumann entropy. The environment can be simulated by tracing out $N-2t$ particles from the survivor state. Hence the coherent information
+\[
+ I(\rho)=S(\Phi_t(\rho))-S(\Phi_{N-t}(\rho))
+\]
+is concave \cite{DS,YHD}. Indeed, dilate this further trace to an isometry from $A$ to $E'F$, with $E'$ a copy of $E$. Then $I(\rho)=S(F\mid E')$, a concave function by strong subadditivity.
+
+Purify the uniform code state $\pi=P_{\code}/K$ by a reference $R$. By \eqref{flat} the joint state on $RE$ is $\id_R/K\otimes\sigma$. Purity on $RAE$ gives
+$I(\pi)=S(RE)-S(E)=\log K$ \cite{SN}. Covariance of the partial traces preserves this value under any mode change that preserves the chosen sector.
+
+For fermions and unrestricted bosons average over $U(q)$. Each exterior or symmetric power is irreducible, so the two averaged marginals are respectively $\id_A/d_{N-t}$ and $\id_E/d_t$. For hard-core bosons average only over diagonal phases and mode permutations. The phases remove off-diagonal entries between different subsets. Permutations act transitively on subsets of a fixed size, so again each averaged marginal is uniform in its sector. In all cases concavity gives $\log K\le\log d_{N-t}-\log d_t$.
+\end{proof}
+
+\section{Recovering the logical label and the lost set}\label{construct}
+
+An $S(r,N,q)$ is a collection of $N$-subsets of $[q]=\{1,\ldots,q\}$, called blocks, in which every $r$-subset lies in exactly one block. Suppose that an $S(N-t,N,q)$, denoted by $\blocks$, is a disjoint union of classes $\blocks_1,\ldots,\blocks_K$, each an $S(t,N,q)$. We call this a nested design. The two incidence conditions work in opposite directions. A loss set and a class specify a block within that class. A survivor set specifies a block among \emph{all} classes.
+
+\Needspace{8\baselineskip}
+\begin{theorem}\label{nest}
+Given such a design with $1\le t\le N/2$, choose any unit complex numbers $\omega_B$. For fermions and hard-core bosons a perfect code correcting $t$ losses is spanned by the orthonormal vectors
+\begin{equation}\label{words}
+ \ket{\psi_k}=\frac{1}{\sqrt{|\blocks_k|}}\sum_{B\in\blocks_k}\omega_B\ket B,\qquad 1\le k\le K.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Here $\ket B$ occupies each mode of $B$ once. The supports in \eqref{words} are disjoint. Counting incidences in the whole design and in one class yields
+\[
+ |\blocks|\binom Nt=\binom q{N-t},\qquad
+ |\blocks_k|\binom Nt=\binom qt,\qquad
+ K=\binom q{N-t}\Big/\binom qt .
+\]
+With each set written in increasing order, the particle splitting is
+\[
+ V\ket B=\frac{1}{\sqrt{\binom Nt}}\sum_{\substack{T\subset B\\|T|=t}}
+    \sigma(B,T)\ket{B\setminus T}_A\ket T_E .
+\]
+The factor $\sigma$ is one for bosons. For fermions it is the sign of the permutation taking $B$ to the concatenated lists $(B\setminus T,T)$, by expansion of the alternating tensor.
+
+Let $B_k(T)$ be the block of class $k$ containing $T$, put $Y_k(T)=B_k(T)\setminus T$, and write $\eta_{kT}=\omega_{B_k(T)}\sigma(B_k(T),T)$. The class condition gives
+\begin{equation}\label{split}
+ V\ket{\psi_k}=\frac{1}{\sqrt{\binom qt}}\sum_{|T|=t}
+ \eta_{kT}\ket{Y_k(T)}_A\ket T_E .
+\end{equation}
+To invert $(k,T)\mapsto Y_k(T)$, find the unique block $B$ containing the given survivor $Y$, read off its class $k$ and take $T=B\setminus Y$. This proves bijectivity. It also determines the phase that must be undone.
+
+Let $L$ be the logical register and $S$ a syndrome register with the $t$-subsets as basis labels. Define a unitary $U:A\to L\otimes S$ on basis vectors by
+\[
+ U\ket{Y_k(T)}=\overline{\eta_{kT}}\ket k_L\ket T_S .
+\]
+The conjugate phase cancels $\eta_{kT}$ in \eqref{split}. This lookup is coherent. Measuring $Y$ would, in particular, reveal $k$. Instead \eqref{split} gives
+\begin{equation}\label{factor}
+ (U\otimes\id_E)V\sum_k\alpha_k\ket{\psi_k}
+ =\left(\sum_k\alpha_k\ket k_L\right)\otimes
+   \frac{1}{\sqrt{\binom qt}}\sum_{|T|=t}\ket T_S\ket T_E .
+\end{equation}
+Discarding $S$ and re-encoding the logical register recovers the input. For hard-core bosons one may extend the recovery to the whole symmetric output by projecting onto the hard-core sector and returning a fixed state on its orthogonal complement.
+\end{proof}
+
+For hard-core bosons one can compare the dimension with the general guarantee of Aydin, Albert and Barg \cite{AAB} in the capped form of \cite{KZ}. Distinct blocks of $\blocks$ intersect in fewer than $N-t$ points, so their occupation vectors have half-$\ell^1$ distance at least $t+1$. For cap one, the denominator in \cite[Thm.~4]{KZ} is $\binom qt$, so the cardinality criterion guarantees dimension $\lceil |\blocks|/\binom qt\rceil$. The nested partition of the outer system $S(N-t,N,q)$ gives $|\blocks|\binom Nt/\binom qt$. For fixed $N,t$ with $2t<N$, nesting thus multiplies the leading coefficient of this guarantee by $\binom Nt$. The ceiling matters at finite $q$. For the nine-point affine plane, the twelve lines give a guarantee of $\lceil12/9\rceil=2$, whereas their four parallel classes give dimension four.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,text=ink]
+\foreach \move/\word in {0/Rows,7.35/Columns}{
+\begin{scope}[shift={(\move,0)}]
+\node[font=\bfseries\small] at (0,1.4){\word};
+\foreach \idx in {-1,0,1}{
+ \ifdim\move pt=0pt\relax
+   \draw[ink!35,thick] (-1.1,.82*\idx)--(1.1,.82*\idx);
+ \else
+   \draw[ink!35,thick] (.9*\idx,-1)--(.9*\idx,1);
+ \fi}
+\ifdim\move pt=0pt\relax
+ \draw[pine,line width=2pt] (-1.1,.82)--(1.1,.82);
+ \def\leftpoint{1}\def\rightpoint{3}
+ \node[anchor=west,align=left] at (1.4,.1){$\{1,2,3\}\to\{1,3\}$\\[4pt]$(1,3,2)$\quad odd\\[6pt]$U\ket{1,3}=-\ket H\ket2$};
+\else
+ \draw[pine,line width=2pt] (0,-1)--(0,1);
+ \def\leftpoint{5}\def\rightpoint{8}
+ \node[anchor=west,align=left] at (1.4,.1){$\{2,5,8\}\to\{5,8\}$\\[4pt]$(5,8,2)$\quad even\\[6pt]$U\ket{5,8}=+\ket V\ket2$};
+\fi
+\foreach \xidx in {0,1,2}\foreach \yidx in {0,1,2}{
+ \pgfmathtruncatemacro{\ptid}{1+\xidx+3*\yidx}
+ \tikzset{site/.style={circle,inner sep=0pt,minimum size=16pt,font=\footnotesize,fill=white,draw=ink!40}}
+ \ifnum\ptid=\leftpoint\tikzset{site/.append style={fill=pine,text=white,draw=pine}}\fi
+ \ifnum\ptid=\rightpoint\tikzset{site/.append style={fill=pine,text=white,draw=pine}}\fi
+ \ifnum\ptid=2\tikzset{site/.append style={draw=ink,very thick,dashed}}\fi
+ \node[site] at (.9*\xidx-.9,.82-.82*\yidx){$\ptid$};
+}
+\end{scope}}
+\end{tikzpicture}
+\caption{The same lost mode, opposite fermion signs. The nine modes are the points of $\mathbb F_3^2$. Two of the four parallel classes are shown, the rows $H$ and columns $V$. The dashed circle marks mode 2. The signs in the decoder cancel those of the two splittings, preserving the relative phase of the logical amplitudes. All block phases here are one.}
+\label{affine}
+\end{figure}
+
+\subsection*{Example}
+Figure~\ref{affine} shows six of the twelve lines. The two omitted classes consist of the lines of slopes $+1$ and $-1$ modulo three. Every pair determines one line. This gives $4\cdot9=\binom92$ basis vectors in the survivor space. In each term shown, the amplitude $1/\sqrt3$ of a line and the splitting factor $1/\sqrt3$ give modulus $1/3$. The affine classes already give the detected-jump construction of \cite[Remark~16]{Beth}. Here the inverse on pairs supplies the phase without a detection record.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Keevash's complete resolution theorem \cite[Thm.~1.3]{Keevash} partitions the $N$-subsets into $S(N-1,N,q)$ systems, each of which partitions into $S(N-2,N,q)$ systems, and so on down to $S(1,N,q)$. It applies for fixed $N$ and sufficiently large $q$ with $q\equiv N\pmod{L_N}$, in our notation. Choose one system at level $N-t$ and all its descendants at level $t$. Theorems~\ref{converse} and~\ref{nest} prove \eqref{exact}.
+
+For any sufficiently large $q$, take the largest $q_0\le q$ in that progression. Leave $q-q_0<L_N$ modes vacant. The hard-core construction is also an unrestricted boson code, so for each model
+\[
+ \frac{\binom{q_0}{N-t}}{\binom{q_0}{t}}\le K(q)\le\frac{d_{N-t}}{d_t}.
+\]
+Both ends have the expansion in \eqref{asym}, since $q_0=q+O_N(1)$ and each fixed-degree binomial has leading coefficient the reciprocal factorial.
+\end{proof}
+
+\begin{corollary}\label{marginal}
+If every unit vector of a subspace $W\subseteq\bigwedge^N\C^q$ has the same $t$-body marginal, $1\le t\le N/2$, then $\dim W\le\binom q{N-t}/\binom qt$. Under the hypotheses of \eqref{exact}, equality is attained with marginal $\id/\binom qt$ on $\bigwedge^t\C^q$.
+\end{corollary}
+\begin{proof}
+Apply \eqref{flat} and Theorem~\ref{converse}. Tracing \eqref{factor} over $L$ and $S$ gives the asserted marginal.
+\end{proof}
+
+\section{Filling the bosonic survivor space}\label{boson}
+
+A hard-core code leaves every repeated occupation of the surviving bosons unused. For one loss the additional occupations have a simple structure when $N=3$ or $4$. We now include them, working throughout in the unrestricted symmetric power. Write $r_j$ for $r$ particles in mode $j$ and $e_j$ for the $j$th unit vector. The one-particle splitting is
+\begin{equation}\label{one}
+ V\ket n=\sum_{j:n_j>0}\sqrt{n_j/N}\ket{n-e_j}\ket j.
+\end{equation}
+
+\begin{theorem}\label{families}
+For one lost boson the following dimensions are optimal.
+\begin{enumerate}
+\item[(i)] If $N=3$, $q\ge3$, $q\equiv1,3\pmod6$ and $q\notin\{7,13\}$, then $K_{\rm B}(q)=(q+1)/2$.
+\item[(ii)] If $N=4$ and $q$ is even with $3\nmid q$, then $K_{\rm B}(q)=(q+1)(q+2)/6$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Both numbers equal the upper bound \eqref{fullbound}. It suffices to arrange
+\[
+ V\ket{\psi_k}=q^{-1/2}\sum_{j=1}^q\ket{Y_k(j)}\ket j
+\]
+with $(k,j)\mapsto Y_k(j)$ a bijection onto the $(N-1)$-particle occupations. Indeed the same unitary relabelling as in \eqref{factor} then works without phases.
+
+\emph{Three particles.}
+Partition a Steiner triple system $S(2,3,q)$ into $(q+1)/2$ classes $\blocks_k$ of pairwise disjoint triples. For $q\equiv3\pmod6$, use the $(q-1)/2$ parallel classes of a Kirkman triple system~\cite{RCW} and one empty class. For $q\equiv1\pmod6$ in the stated range, a Hanani triple system \cite{Hanani} supplies $(q-1)/2$ classes each missing one point and one further class of disjoint triples. Each point lies in $(q-1)/2$ triples and hence is missed by exactly one class.
+
+Let $M_k$ be the points missed by class $k$. Set
+\[
+ \ket{\psi_k}=\sqrt{3/q}\sum_{B\in\blocks_k}\ket B
+             +\frac{1}{\sqrt q}\sum_{j\in M_k}\ket{3_j}.
+\]
+The norm is one since $3|\blocks_k|+|M_k|=q$. Two distinct surviving modes determine a unique triple, its class and the lost mode. A doubled occupation $\ket{2_j}$ identifies the class missing $j$ and the loss of $j$. Both cases in \eqref{one} give coefficient $1/\sqrt q$.
+
+\emph{Four particles.}
+Partition the blocks of a Steiner quadruple system $S(3,4,q)$ together with all pairs into classes $C_k$, each partitioning $[q]$. For $q\equiv4,8\pmod{12}$ use a resolvable quadruple system \cite{Hartman,Ji} and a decomposition of the pairs into perfect matchings. For $q\equiv2,10\pmod{12}$ with $q>2$, use the augmented resolution of Meng, Ji and Du \cite{Meng}. At $q=2$ take just the single pair.
+
+Each point lies in $(q-1)(q-2)/6$ quadruples and $q-1$ pairs, giving $(q-1)(q+4)/6$ classes. Take one word for each class and one more word $\chi$:
+\begin{align*}
+ \ket{\psi_k}&=\frac{2}{\sqrt q}\sum_{\substack{B\in C_k\\ |B|=4}}\ket B
+     +\sqrt{2/q}\sum_{\{a,b\}\in C_k}\ket{2_a2_b},&
+ \ket\chi&=\frac1{\sqrt q}\sum_{j=1}^q\ket{4_j}.
+\end{align*}
+The squared norm of the class word is the fraction of points covered, hence one. Three different surviving modes determine their unique quadruple. A single occupation at $j$ and a double at $b$ determine the pair $\{j,b\}$ and the lost mode $j$. A triple at $j$ comes only from $\chi$, with $j$ lost. The coefficients after splitting are respectively $2/\sqrt{4q}$, $\sqrt{2/q}\sqrt{2/4}$ and $1/\sqrt q$. Thus all three types occur exactly once with the same coefficient. Adding $\chi$ gives the claimed dimension.
+\end{proof}
+
+For $N=3$ and $q\equiv3\pmod6$, the Kirkman classes alone in part (i) give $K_{\rm F}=K_{\rm H}=(q-1)/2$ for one loss. For $q\equiv4,8\pmod{12}$, the quadruple classes alone give $K_{\rm F}=K_{\rm H}=\binom q3/q$ for $N=4$ and $t=1$, by Theorems~\ref{converse} and~\ref{nest}. In particular the claim in the Introduction follows for $q=8$. With round-robin matchings, the matching words together with $\chi$ form the $q$-dimensional even-$q$ construction of Kubischta and Teixeira \cite[Sec.~VIII]{KT}. In part (i) the case $q=3$ is the code of Wasilewski and Banaszek \cite{WB}.
+
+There is another construction of perfect bosonic codes at the affine mode counts. For cubics in $q=3^g$ variables and quartics in $q=2^g$ variables, Beauville \cite[Prop.~2.1 and its proof]{Beauville} identifies the invariant forms for a finite Heisenberg group with the multiplicity space of the dual representation in degree $N-1$. In the polynomial realization of Fock space, the vectors $z^n/\sqrt{\prod_j n_j!}$ are orthonormal and differentiation is annihilation. In the standard unitary realization an invariant form $f$ gives an equivariant map
+\[
+ D_f:(\C^q)^*\longrightarrow\Sym^{N-1}\C^q,\qquad
+ D_f(u)=\sum_j u_j\,\partial f/\partial z_j .
+\] For two such forms $f,g$, Schur's lemma makes $D_f^\dagger D_g$ scalar on the irreducible dual representation. Its trace is $\sum_j\langle a_j f,a_j g\rangle=N\langle f,g\rangle$. Thus an orthonormal basis of invariant forms satisfies the scalar error conditions. Beauville's decomposition gives $d_{N-1}/q$ copies of the dual representation, so the resulting code attains \eqref{fullbound}. The designs above apply beyond these prime powers.
+
+\section{What equality forces}\label{equality}
+
+Could some modes be more likely than others to lose a particle when \eqref{fullbound} is attained? For $N\ge3$ the answer is no. This equality condition is implicit in Okada's linear programming bound and symmetric-power transform \cite[Lemma~3.5.1 and Prop.~3.6.6]{Okada}. For $q\ge2$, put $D=d_N$. In Okada's notation the degree-one coefficient is
+\[
+ W_1(j)=\frac{(q+1)\bigl[q(N-j)(N+j+q-1)-N^2\bigr]}{D N(N+q)} .
+\]
+It decreases strictly for $0\le j\le N$. With the minimum at $j=N$, the two terms in his bound are
+\[
+ \frac{D N}{q(N+q-1)}\quad\text{and}\quad\frac{D N}{q(q+1)(N-1)}.
+\]
+The bound is their maximum. The first is $d_{N-1}/q$ and is strictly larger for $N\ge3$. When the first term is attained, Okada's equality clause makes the projector Hilbert--Schmidt orthogonal to every traceless one-body generator ($A_1=0$ in his notation). By \eqref{flat} each compression is scalar. Its zero trace makes it zero. We give a direct spectral proof below.
+
+\begin{lemma}[Balance at equality]\label{balance}
+Suppose $N\ge3$ and $K=d_{N-1}/q$ for an unrestricted bosonic code correcting one loss. Its common one-body state is $\id_q/q$ and $\Phi_1(P_{\code}/K)=\id_{d_{N-1}}/d_{N-1}$. For any orthonormal basis of the code,
+\begin{equation}\label{gram}
+ \bra{\psi_k}a_i^\dagger a_j\ket{\psi_l}=\frac Nq\,\delta_{ij}\delta_{kl}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Set $n=N-1$, $\pi=P_{\code}/K$, $\rho=\Phi_1(\pi)$ and $\sigma=\Phi_{N-1}(\pi)$. By the purification argument of Theorem~\ref{converse}, $\rho$ has the nonzero spectrum of $(\id_K/K)\otimes\sigma$. Let $\lambda$ be the largest eigenvalue of $\sigma$, of multiplicity $m$. Then $\rho\le(\lambda/K)\id$ and its top eigenspace has dimension $mK$.
+
+\Needspace{6\baselineskip}
+For a unit top eigenmode $v$ let $\hat n_v$ count the survivors in that mode. By permutation symmetry, a particle among the survivors has the same marginal $\sigma$ as the lost particle. The uniform state on the $n$-particle sector has uniform one-particle marginal. Hence
+\[
+ \Tr(\rho\,\hat n_v)=n\lambda,\qquad \Tr\hat n_v=n d_n/q=nK.
+\]
+Thus the two positive operators $(\lambda/K)\id-\rho$ and $\hat n_v$ have zero trace product. Their ranges are orthogonal, as follows by taking square roots. Consequently the range of $\hat n_v$ lies in the top eigenspace of $\rho$.
+
+Choose a mode basis diagonalizing $\sigma$. The ranges for the $m$ top modes together span all basis vectors with at least one particle in those modes. Write $d_n(r)=\binom{r+n-1}{n}$. If $m<q$, then
+\[
+ \frac{d_n(q-m)}{d_n(q)}=\prod_{i=0}^{n-1}\frac{q-m+i}{q+i}<\frac{q-m}{q}
+\]
+because $n\ge2$. The span therefore has dimension $d_n(q)-d_n(q-m)>mK$, a contradiction. It follows that $m=q$. This proves both uniformity statements, and \eqref{one} and \eqref{flat} give \eqref{gram}.
+\end{proof}
+
+\begin{theorem}\label{positive}
+For $N\ge5$ and $q\ge2$ no unrestricted bosonic code attaining \eqref{fullbound} has an orthonormal basis whose coefficients in a common Fock basis are all nonnegative.
+\end{theorem}
+\begin{proof}
+By \eqref{gram} the $qK=d_{N-1}$ vectors $a_j\psi_k$ are nonzero and mutually orthogonal. If their entries are nonnegative, their supports are disjoint. There are just as many coordinates as vectors, so every support is a singleton and every coordinate occurs.
+
+For fixed $j$ different occupations containing $j$ give different outputs upon annihilation. Thus in a given $\psi_k$ the mode $j$ occurs in a single term $c_n\ket n$. Its coefficient satisfies $|c_n|^2 n_j=N/q$. Applying this to each occupied mode of the same term shows that all its positive occupations are equal.
+
+Now consider the required survivor $(N-2,1,0,\ldots,0)$. Adding one particle can increase the first entry, increase the second, or populate a third mode. None of these choices makes the positive entries equal for $N\ge5$.
+\end{proof}
+
+\section{The obstruction in two modes}\label{spin}
+
+Identify the two-mode sector $\mathcal H_m=\Sym^m\C^2$ with spin $m/2$. A subspace on which all unit vectors have zero mean spin is called 1-anticoherent. This is precisely the condition that the one-body marginal is always $\id_2/2$, since the three spin expectations determine its traceless part. Serrano-Ens\'astiga, Chryssomalakos and Martin \cite[Eq.~(52)]{SCM} bounded its dimension by $\lfloor N/2\rfloor$, correcting the larger value in \cite[Cor.~2]{PP}. Indeed, polarization of the common marginal $\id_2/2$ gives \eqref{gram} with $q=2$ on any such subspace. The $2K$ orthogonal images must fit in the $N$-dimensional space $\mathcal H_{N-1}$. The numerical search for 1-anticoherent subspaces in \cite[Fig.~2]{SCM} fell short of the bound at integer spins 4 through 8. These cases lie within Okada's earlier exact exclusion \cite[Lemma~3.5.5]{Okada}. By Lemma~\ref{balance}, every perfect two-mode one-loss code with $N\ge3$ is 1-anticoherent.
+
+\begin{proof}[Proof of Theorem~\ref{twomode}]
+Write $\ket{ab}$ for occupancies $a,b$. Examples at $N=2,4,6$ are, respectively,
+\begin{align*}
+ &\ket{11},\\
+ &(\ket{40}+\ket{04})/\sqrt2,\quad \ket{22},\\
+ &\ket{33},\quad \sqrt{3/5}\ket{51}+\sqrt{2/5}\ket{06},\quad
+             \sqrt{3/5}\ket{15}-\sqrt{2/5}\ket{60}.
+\end{align*}
+The four-particle code is in \cite{CLY}. In the six-particle row the first vector has weight $n_1-n_2=0$. The other two span $C_6$ in Okada's general construction \cite[Sec.~2.4.2]{Okada} with $k=6$. The full three-dimensional code also appears up to conventions in \cite[Eq.~(D7)]{SCM}. In the last line the two loss images supported on $\ket{50},\ket{05}$ have coefficients $(\sqrt{3/5},\sqrt{12/5})$ and $(-\sqrt{12/5},\sqrt{3/5})$ before normalization. They are orthogonal. All other images have separate supports and all squared norms are three. This verifies \eqref{gram}, and the first two lines follow directly from \eqref{one}.
+
+\Needspace{7\baselineskip}
+Conversely $K=N/2$ requires $N=2j$ with integer $j$. Assume $j\ge2$. Write $P=P_{\code}$, $c=K/(N+1)$ and $Q=P-c\id$. Lemma~\ref{balance} yields
+\[
+ \Phi_1(P)=\tfrac12\id_{\mathcal H_{N-1}},\qquad \Phi_1(Q)=0,
+\]
+since $\Phi_1(\id_{\mathcal H_N})=((N+1)/N)\id_{\mathcal H_{N-1}}$.
+
+\emph{From the projector to a symmetric vector.}
+We first recover Okada's restriction on the projector \cite[Lemma~3.5.4]{Okada} for $N\ge4$. Under conjugation by $SU(2)$ the Clebsch--Gordan decomposition of $\End(\mathcal H_N)$ contains spins $0,\ldots,N$ once each. The partial trace is equivariant and onto $\End(\mathcal H_{N-1})$. To see surjectivity, suppose its adjoint kills $X$. Then for every unit $z\in\C^2$,
+\[
+ 0=\bra{z^{\otimes N}}\Phi_1^*(X)\ket{z^{\otimes N}}
+   =\bra{z^{\otimes(N-1)}}X\ket{z^{\otimes(N-1)}} .
+\]
+By homogeneity this polynomial vanishes for all $z$. Its coefficients in $z,\bar z$ determine every matrix entry of $X$. Thus the adjoint is injective. The target contains spins $0,\ldots,N-1$ once each, so the kernel is precisely spin $N$.
+
+Instead of solving the projector equations at each $N$, we now use the symmetry of a single vector. In an orthonormal basis write $Q$ as the vector $\sum_{a,b}Q_{ab}\ket a\otimes\bra b$ in $\mathcal H_N\otimes\mathcal H_N^*$. Its unnormalized first marginal is $QQ^\dagger$. The spin-$N/2$ representation is self-dual. A unitary intertwiner from $\mathcal H_N^*$ to $\mathcal H_N$ on the second factor leaves the first reduced state unchanged. Since $Q$ lies in the kernel found above, it has spin $N$. The intertwiner preserves this spin, so the vector belongs to the fully symmetric summand $\mathcal H_{2N}$ of $\mathcal H_N\otimes\mathcal H_N$. Normalize it to $v$. Taking the marginal on the first $N$ factors gives
+\[
+ \frac{QQ^\dagger}{\Tr(QQ^\dagger)},\qquad
+ QQ^\dagger=(1-2c)P+c^2\id .
+\]
+Tracing out one particle maps both terms to scalar multiples of the identity. Hence the $(N-1)$-body marginal of $v$ is uniform on $\mathcal H_{N-1}$, as are the lower marginals on their respective symmetric sectors.
+
+\Needspace{8\baselineskip}
+\emph{Counting independent images.}
+We seek maps $E$ lowering particle number by one such that the expectation of each $E^\dagger F$ is determined by the $(N-1)$-body marginal. Since $N=2j$, we take $j$ annihilations and $j-1$ creations. This gives the operators
+\[
+ E_{pu}=(a_1^\dagger)^p(a_2^\dagger)^{j-1-p}a_1^u a_2^{j-u},
+ \qquad 0\le p\le j-1,\quad 0\le u\le j.
+\]
+They map $\mathcal H_{2N}$ to $\mathcal H_{2N-1}$. Their matrix elements between $z^{\otimes 2N}$ and $w^{\otimes(2N-1)}$ are, up to a common nonzero constant,
+\[
+ (\bar w\cdot z)^{2N-j}\,
+ \bar w_1^p\bar w_2^{j-1-p} z_1^u z_2^{j-u}.
+\]
+After removing the common polynomial factor, distinct monomials remain. The maps are therefore linearly independent.
+
+\Needspace{8\baselineskip}
+For two such maps $E,F$, normal ordering $E^\dagger F$ gives terms with equal numbers of creations and annihilations, at most $2j-1=N-1$ of each. By the splitting formula of Section~\ref{channel}, the expectation of a normally ordered term with $r$ creations and $r$ annihilations is proportional to an entry of the $r$-body marginal. Explicitly, if $|\alpha|=|\beta|=r$ and $\rho_r$ denotes the trace-one marginal of $v$, then
+\[
+ \bra v(a^\alpha)^\dagger a^\beta\ket v
+   =\binom{2N}{r}\sqrt{\alpha!\,\beta!}\,\bra{\beta}\rho_r\ket{\alpha}.
+\] Thus $v$ and the uniform state on $\mathcal H_{2N}$ give identical expectations:
+\[
+ \langle Ev,Fv\rangle=\frac{\Tr_{\mathcal H_{2N}}(E^\dagger F)}{2N+1}.
+\]
+As $E,F$ range over the $E_{pu}$, the right sides form the normalized Hilbert--Schmidt Gram matrix. It is positive definite by independence of the maps. Hence the $j(j+1)$ vectors $E_{pu}v$ are independent in dimension $2N=4j$. Already at $N=8$ this would require 20 vectors in dimension 16. In general $j(j+1)\le4j$ gives $j\le3$.
+\end{proof}
+
+For odd $N$ the unrounded bound cannot be an integer. Its floor can be attained, for example at $N=9$ \cite[Eq.~(D10)]{SCM}. Theorem~\ref{twomode} concerns equality with $N/2$.
+
+\Needspace{18\baselineskip}
+\section{Discussion}
+
+The two incidence requirements in Theorem~\ref{nest} separate the problem of balancing loss probabilities from the problem of identifying the surviving basis vectors. A complete resolution supplies both at once, although only two levels are needed. This distinction matters already for four particles, where the resolvable quadruple systems give an additional residue class. For general fixed $N,t$, which other mode counts attain \eqref{exact}? Even on the stated progression the existence proof gives no practical threshold. The decoder is explicit given the design. For general $N,t$ with $2\le t<N/2$, can one construct optimal families in which the block containing a given survivor set can be found without storing the full design?
+
+With repeated occupations there are two distinct obstacles. For three bosons with $q\equiv1\pmod6$, the two exceptions $7$ and $13$ in Theorem~\ref{families} admit no Hanani triple system. This leaves open what other encodings can achieve.
+\begin{question}
+For three bosons and one loss, can the code dimension reach four in seven modes? Can it reach seven in thirteen modes?
+\end{question}
+Beyond four particles, Theorem~\ref{positive} rules out every nonnegative basis construction at equality. The six-particle example shows how cancellation can overcome that obstruction. In more than two modes the balance lemma still applies, but the identification of the dual spin representation used in Section~\ref{spin} no longer gives the same argument.
+\begin{question}
+For which $q\ge3$ and $N\ge5$ can an unrestricted bosonic code correcting one loss attain \eqref{fullbound}?
+\end{question}
+
+\section*{Acknowledgments}
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.6pt}
+\bibitem{Alber}
+G.~Alber, T.~Beth, C.~Charnes, A.~Delgado, M.~Grassl and M.~Mussinger,
+Stabilizing distinguishable qubits against spontaneous decay by detected-jump correcting quantum codes,
+\emph{Phys. Rev. Lett.} \textbf{86} (2001), 4402--4405.
+\bibitem{Antonyan}
+L.~V.~Antonyan, Classification of four-vectors of an eight-dimensional space,
+\emph{Trudy Sem. Vektor. Tenzor. Anal.} \textbf{20} (1981), 144--161. English translation by L.~Oeding, \href{https://arxiv.org/abs/2205.09741}{arXiv:2205.09741} (2022).
+\bibitem{AAB}
+A.~Aydin, V.~V.~Albert and A.~Barg,
+Quantum error correction beyond $SU(2)$: spin, bosonic, and permutation-invariant codes from convex geometry,
+\emph{PRX Quantum} \textbf{7} (2026), 010341.
+\bibitem{Beauville}
+A.~Beauville, The Coble hypersurfaces,
+\emph{C. R. Math. Acad. Sci. Paris} \textbf{337} (2003), 189--194.
+\bibitem{Beth}
+T.~Beth, C.~Charnes, M.~Grassl, G.~Alber, A.~Delgado and M.~Mussinger,
+A new class of designs which protect against quantum jumps,
+\emph{Des. Codes Cryptogr.} \textbf{29} (2003), 51--70.
+\bibitem{CDGZ}
+L.~Chen, D.~\v{Z}.~{\DJ}okovi\'c, M.~Grassl and B.~Zeng,
+Four-qubit pure states as fermionic states, \emph{Phys. Rev. A} \textbf{88} (2013), 052309.
+\bibitem{CLY}
+I.~L.~Chuang, D.~W.~Leung and Y.~Yamamoto,
+Bosonic quantum codes for amplitude damping,
+\emph{Phys. Rev. A} \textbf{56} (1997), 1114--1125.
+\bibitem{DS}
+I.~Devetak and P.~W.~Shor, The capacity of a quantum channel for simultaneous transmission of classical and quantum information,
+\emph{Commun. Math. Phys.} \textbf{256} (2005), 287--303.
+\bibitem{Duan}
+R.~Duan, M.~Grassl, Z.~Ji and B.~Zeng, Multi-error-correcting amplitude damping codes,
+\emph{Proc. IEEE Int. Symp. Inform. Theory} (2010), 2672--2676.
+\bibitem{EAB}
+D.~Elimelech, A.~Aydin and A.~Barg, Asymptotically good bosonic Fock state codes,
+\emph{Quantum} \textbf{10} (2026), 2240.
+\bibitem{Gior}
+I.~Giorgadze, H.~Huang, J.~Gaines, E.~J.~K\"onig and J.~I.~V\"ayrynen,
+Characterizing maximally many-body entangled fermionic states by using $M$-body density matrix,
+\emph{Quantum} \textbf{9} (2025), 1778.
+\bibitem{GBP}
+M.~Grassl, T.~Beth and T.~Pellizzari,
+Codes for the quantum erasure channel, \emph{Phys. Rev. A} \textbf{56} (1997), 33--38.
+\bibitem{Grassl}
+M.~Grassl, L.~Kong, Z.~Wei, Z.-Q.~Yin and B.~Zeng, Quantum error-correcting codes for qudit amplitude damping,
+\emph{IEEE Trans. Inform. Theory} \textbf{64} (2018), 4674--4685.
+\bibitem{GS}
+L.~Gruson and S.~V.~Sam, Alternating trilinear forms on a nine-dimensional space and degenerations of $(3,3)$-polarized Abelian surfaces, \emph{Proc. Lond. Math. Soc.} (3) \textbf{110} (2015), 755--785.
+\bibitem{Hartman}
+A.~Hartman, The existence of resolvable Steiner quadruple systems,
+\emph{J. Combin. Theory Ser. A} \textbf{44} (1987), 182--206.
+\bibitem{Hastings}
+M.~B.~Hastings, Small Majorana fermion codes, \href{https://arxiv.org/abs/1703.00612}{arXiv:1703.00612} (2017).
+\bibitem{HG}
+F.~Huber and M.~Grassl, Quantum codes of maximal distance and highly entangled subspaces,
+\emph{Quantum} \textbf{4} (2020), 284.
+\bibitem{Ji}
+L.~Ji and L.~Zhu, Resolvable Steiner quadruple systems for the last 23 orders,
+\emph{SIAM J. Discrete Math.} \textbf{19} (2005), 420--430.
+\bibitem{Keevash}
+P.~Keevash, The existence of designs II, \href{https://arxiv.org/abs/1802.05900}{arXiv:1802.05900} (2018).
+\bibitem{KL}
+E.~Knill and R.~Laflamme, Theory of quantum error-correcting codes,
+\emph{Phys. Rev. A} \textbf{55} (1997), 900--911.
+\bibitem{KZ}
+A.~Kreindel and A.~L.~Zabokritskiy (Yohananov),
+Bosonic loss codes with bounded occupation, \href{https://arxiv.org/abs/2610.34411}{arXiv:2610.34411} (2026).
+\bibitem{KT}
+E.~Kubischta and I.~Teixeira, Minimum-length permutation-invariant qudit codes from edge-colorings of complete graphs,
+\href{https://arxiv.org/abs/2605.22439v2}{arXiv:2605.22439v2} (2026).
+\bibitem{LS}
+R.~Lang and P.~W.~Shor, Nonadditive quantum error correcting codes adapted to the amplitude damping channel,
+\href{https://arxiv.org/abs/0712.2586}{arXiv:0712.2586} (2007).
+\bibitem{LW}
+M.~Lemm and M.~M.~Wilde, Information-theoretic limitations on approximate quantum cloning and broadcasting,
+\emph{Phys. Rev. A} \textbf{96} (2017), 012304.
+\bibitem{LH}
+P.~L\'evay and F.~Holweck, A fermionic code related to the exceptional group $E_8$,
+\emph{J. Phys. A} \textbf{51} (2018), 325301.
+\bibitem{Meng}
+Z.~Meng, L.~Ji and B.~Du, The existence of augmented resolvable Steiner quadruple systems,
+\emph{Discrete Math.} \textbf{310} (2010), 2007--2020.
+\bibitem{Ocko}
+S.~A.~Ocko, X.~Chen, B.~Zeng, B.~Yoshida, Z.~Ji, M.~B.~Ruskai and I.~L.~Chuang,
+Quantum codes give counterexamples to the unique preimage conjecture of the $N$-representability problem,
+\emph{Phys. Rev. Lett.} \textbf{106} (2011), 110501.
+\bibitem{Okada}
+R.~S.~Okada, \emph{A Quantum Analog of Delsarte's Linear Programming Bounds},
+Ph.D. thesis, University of California, Davis (2023), \href{https://arxiv.org/abs/2502.14165}{arXiv:2502.14165} (2025).
+\bibitem{Ouyang}
+Y.~Ouyang, Permutation-invariant quantum coding for quantum deletion channels,
+\emph{Proc. IEEE Int. Symp. Inform. Theory} (2021), 1499--1503.
+\bibitem{OuyangCE}
+Y.~Ouyang, Avoiding coherent errors with rotated concatenated stabilizer codes,
+\emph{npj Quantum Inf.} \textbf{7} (2021), 87.
+\bibitem{OC}
+Y.~Ouyang and R.~Chao, Permutation-invariant constant-excitation quantum codes for amplitude damping,
+\emph{IEEE Trans. Inform. Theory} \textbf{66} (2020), 2921--2933.
+\bibitem{PP}
+R.~Pereira and C.~Paul-Paddock, Anticoherent subspaces,
+\emph{J. Math. Phys.} \textbf{58} (2017), 062107.
+\bibitem{Pir}
+S.~Pirandola, Improved two-way capacity upper bounds for amplitude-damping channels,
+\href{https://arxiv.org/abs/2611.29650}{arXiv:2611.29650} (2026).
+\bibitem{RCW}
+D.~K.~Ray-Chaudhuri and R.~M.~Wilson, Solution of Kirkman's schoolgirl problem,
+\emph{Proc. Sympos. Pure Math.} \textbf{19} (1971), 187--203.
+\bibitem{SL}
+G.~S\'arosi and P.~L\'evay, Entanglement classification of three fermions with up to nine single-particle states,
+\emph{Phys. Rev. A} \textbf{89} (2014), 042310.
+\bibitem{SN}
+B.~Schumacher and M.~A.~Nielsen, Quantum data processing and error correction,
+\emph{Phys. Rev. A} \textbf{54} (1996), 2629--2635.
+\bibitem{SCM}
+E.~Serrano-Ens\'astiga, C.~Chryssomalakos and J.~Martin, Quantum metrology of rotations with mixed spin states,
+\emph{Phys. Rev. A} \textbf{111} (2025), 022435.
+\bibitem{SSSZ}
+P.~W.~Shor, G.~Smith, J.~A.~Smolin and B.~Zeng, High performance single-error-correcting quantum codes for amplitude damping,
+\emph{IEEE Trans. Inform. Theory} \textbf{57} (2011), 7180--7188.
+\bibitem{Hanani}
+S.~A.~Vanstone, D.~R.~Stinson, P.~J.~Schellenberg, A.~Rosa, R.~Rees, C.~J.~Colbourn, M.~W.~Carter and J.~E.~Carter,
+Hanani triple systems, \emph{Israel J. Math.} \textbf{83} (1993), 305--319.
+\bibitem{EV}
+\`E.~B.~Vinberg and A.~G.~\`Elashvili, Classification of trivectors of a 9-dimensional space,
+\emph{Trudy Sem. Vektor. Tenzor. Anal.} \textbf{18} (1978), 197--233.
+\bibitem{WB}
+W.~Wasilewski and K.~Banaszek, Protecting an optical qubit against photon loss,
+\emph{Phys. Rev. A} \textbf{75} (2007), 042316.
+\bibitem{YHD}
+J.~Yard, P.~Hayden and I.~Devetak, Capacity theorems for quantum multiple-access channels: classical-quantum and quantum-quantum capacity regions,
+\emph{IEEE Trans. Inform. Theory} \textbf{54} (2008), 3091--3113.
+\bibitem{ZC}
+Y.-X.~Zhang and J.-L.~Chen, Optimal lengths of permutation-invariant quantum codes,
+\href{https://arxiv.org/abs/2612.00683}{arXiv:2612.00683} (2026).
+\end{thebibliography}
+\end{document}
