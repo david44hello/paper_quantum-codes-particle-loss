@@ -1,10 +1,21 @@
+<!-- LIVE-LINKS-START -->
+**Checked by three separate proof checkers: Lean 4, nanoda and con-ron. Statements compared with Comparator. Registered on Palomar: [PALOMAR-2026-12-25-000185](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000185&version=1).**
+
+All main theorems of the paper are proved, given cited theorems from the literature (listed below; zero custom Lean axioms).
+
+| Check | What it tells the reader | Result |
+|---|---|---|
+| Lean 4 | every step of the proofs is correct | passed |
+| nanoda and con-ron | two other proof checkers, written independently, agree with Lean | passed |
+| Comparator | the theorems that are proved are exactly the ones we state | passed |
+| Palomar | a public registry of Lean proofs, which ran these checks again | registered December 25, 2026 |
+
+Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_quantum-codes-particle-loss/
+<!-- LIVE-LINKS-END -->
+
 # Perfect Quantum Codes Against Particle Loss from Nested Designs
 
 Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_quantum-codes-particle-loss/
-<!-- LIVE-LINKS-START -->
-Preprint: https://doi.org/10.5281/zenodo.25531797 (all versions: https://doi.org/10.5281/zenodo.25109689)
-Permanent record: https://mathpreprints.org/JWXPO.FMVYJ
-<!-- LIVE-LINKS-END -->
 
 Theorem numbers as in version 4 of the paper.
 
