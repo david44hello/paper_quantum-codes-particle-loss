@@ -55,7 +55,8 @@ def scan():
         source = (ROOT / rel).read_text()
         if rel == "RegistryChallenge.lean":
             source, count = re.subn(r"^  sorry$", "", source, flags=re.MULTILINE)
-            require(count == 1, "Expected one open comparison statement")
+            config_len = len(json.loads((ROOT / "comparator.json").read_text())["theorem_names"])
+            require(count == config_len, f"Expected {config_len} open comparison statements, got {count}")
         match = FORBIDDEN.search(source)
         if match:
             raise ValueError(f"{rel} contains {match.group()!r}")
@@ -109,7 +110,7 @@ def headline_check(mapped):
     names = re.findall(r"^#print axioms (\S+)$", text, re.MULTILINE)
     require(names == re.findall(r"^#check @(\S+)$", text, re.MULTILINE), "Headline lists differ")
     require(len(names) == len(set(names)) and set(names) <= mapped.keys(), "Invalid headline list")
-    require(config["theorem_names"] == ["ParticleLoss.SpinLink.attainment"], "Comparison scope changed")
+    require(len(config["theorem_names"]) == 15, "Unexpected comparison count")
     require(set(config["theorem_names"]) <= set(names), "Missing comparison target")
 
 

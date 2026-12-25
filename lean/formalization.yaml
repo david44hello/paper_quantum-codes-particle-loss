@@ -1,0 +1,211 @@
+version: v0.4
+project:
+  name: >-
+    Perfect Quantum Codes Against Particle Loss from Nested Designs (unconditional finite-N and design
+    theorems; Theorem 1 and Corollary 5 progression attainment given Keevash's complete resolution theorem)
+  description: >-
+    Fifteen compared theorems covering all main results of version 4 of the paper (Theorems 1, 2, 3, 4,
+    Corollary 5, Theorem 6(i)-(ii), Lemma 7, and Theorem 8), using only Lean's three standard axioms with
+    no custom axioms. Thirteen compared statements are proved unconditionally, and two (Theorem 1 exact
+    progression / Corollary 5 attainment in ParticleLoss.Progression.progression and Theorem 1 all-integer
+    relative asymptotic in ParticleLoss.Rates.all_integers) take Peter Keevash's complete resolution
+    theorem (arXiv:1802.05900v1, Theorem 1.3; statement encoded in Lean as CompleteResolutionInput N,
+    proof supplied externally and not declared as a custom Lean axiom) as their sole explicit external
+    mathematical hypothesis. (Theorem 1: ParticleLoss.Progression.progression,
+    ParticleLoss.Rates.all_integers) For fixed 1 <= t < N/2 and modulus L_N = lcm(1,...,N), given
+    CompleteResolutionInput N, for all sufficiently large q = N (mod L_N) the exact maximum dimension for
+    fermions and hard-core bosons is binom(q, N-t)/binom(q, t) and is attained by a fermionic code with
+    uniform t-body marginal, and across all large integers q all three sectors (fermions, hard-core bosons,
+    and unrestricted bosons) satisfy |K / ((t!/(N-t)!) q^(N-2t)) - 1| <= errorConstant N t / q.
+    (Theorem 2: ParticleLoss.SpinLink.attainment) Unconditionally, for N >= 2 bosons in two modes under
+    one loss, a code of unrounded dimension K with 2K = N exists if and only if N in {2, 4, 6}; together
+    with ParticleLoss.Boson.boson_bound, this gives the strict bound K_B < N/2 for every even N >= 8.
+    (Theorem 3: ParticleLoss.Boson.boson_bound, ParticleLoss.SquareFree.square_free_bound) Unconditionally,
+    for 1 <= t and 2t <= N, every t-loss correcting code satisfies K * d_t <= d_{N-t} in the unrestricted
+    bosonic sector (q >= 1) and in both square-free sectors (q >= N). (Theorem 4:
+    ParticleLoss.Nested.nested_code, ParticleLoss.Nested.unitary, ParticleLoss.Nested.recover)
+    Unconditionally, for q >= N, 1 <= t, and 2t <= N, any supplied nested Steiner design Design q N t K
+    with unit block phases yields a t-loss correcting code of dimension K satisfying
+    K * binom(q, t) = binom(q, N-t) in both square-free sectors together with an explicit unitary
+    full-survivor recovery decoder. (Corollary 5: ParticleLoss.Polarization.marginal_bound,
+    ParticleLoss.Nested.superposition_marginal) Unconditionally, any orthonormal fermionic basis whose span
+    has a common t-body marginal satisfies K * binom(q, t) <= binom(q, N-t) for q >= N, 1 <= t, 2t <= N,
+    and every unit superposition in a nested design code has uniform t-body marginal. (Theorem 6:
+    ParticleLoss.HananiComplete.three_particles, ParticleLoss.CompleteFour.optimal) Unconditionally—including
+    full Lean proofs of the underlying Kirkman, Hanani, and resolvable Steiner quadruple design existence
+    theorems—optimal nonnegative one-loss unrestricted bosonic codes attain dimension (q+1)/2 for N = 3
+    (q >= 3, q = 1 or 3 mod 6, q not in {7, 13}) and (q+1)(q+2)/6 for N = 4 (even q >= 2, 3 not dividing q).
+    (Lemma 7: ParticleLoss.Rigidity.balance, ParticleLoss.Rigidity.gram) Unconditionally, for q >= 1, N >= 3,
+    any saturated one-loss unrestricted bosonic code (K * q = binom(q+N-2, N-1)) has uniform 1-body and
+    average survivor marginals and exact annihilation Gram matrix (N/q) delta_{ij} delta_{kl}.
+    (Theorem 8: ParticleLoss.Equality.nonnegative_obstruction) Unconditionally, for q >= 2 and N >= 5, no
+    saturated one-loss unrestricted bosonic code admits an orthonormal code basis whose coefficients in a
+    common Fock basis are all nonnegative.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [quant-ph, math.CO]
+  msc2020: [81P70, 94B25, 05B05, 05B07]
+sources:
+- title: "Perfect Quantum Codes Against Particle Loss from Nested Designs"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25531797
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25531797
+  relationship: formalizes
+  note: >-
+    Preprint, version 4 (concept DOI 10.5281/zenodo.25109689; mathematics unchanged from version 1). All
+    main results (Theorems 1, 2, 3, 4, Corollary 5, Theorem 6(i)-(ii), Lemma 7, and Theorem 8) are
+    formalized with theorem numbers as in version 4.
+- title: "The existence of designs II"
+  authors: [Peter Keevash]
+  id: arXiv:1802.05900v1
+  type: paper
+  location: https://arxiv.org/abs/1802.05900v1
+  relationship: other
+  note: >-
+    Theorem 1.3 (complete resolutions of Steiner systems). Its statement is encoded in Lean as the
+    explicit typed hypothesis ParticleLoss.Progression.CompleteResolutionInput N and passed to
+    ParticleLoss.Progression.progression and ParticleLoss.Rates.all_integers; its proof is supplied
+    externally and is not declared as a Lean axiom.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Perfect Quantum Codes Against Particle Loss from Nested Designs (Theorem 1 and Corollary 5 progression
+    attainment given Keevash's complete resolution theorem)
+  abstract: >-
+    We formalize the main results of "Perfect Quantum Codes Against Particle Loss from Nested Designs"
+    (version 4): exact maximum code dimensions for fermions and hard-core bosons on an arithmetic
+    progression and common leading asymptotics across fermions, hard-core bosons, and unrestricted bosons
+    (Theorem 1, conditional on Keevash's complete resolution theorem CompleteResolutionInput N), the
+    unconditional two-mode one-loss equality classification N in {2, 4, 6} (Theorem 2, which together with
+    Theorem 3 gives K_B < N/2 for even N >= 8), unconditional multi-loss sector dimension bounds
+    (Theorem 3), unconditional nested Steiner design codes for q >= N, 1 <= t, 2t <= N with unit block
+    phases and coherent unitary decoders (Theorem 4), fermionic common-marginal bounds and uniform-marginal
+    superpositions (Corollary 5), unconditional optimal infinite three- and four-boson one-loss families
+    including full Lean proofs of the underlying Kirkman, Hanani, and resolvable Steiner quadruple design
+    existence theorems (Theorem 6), unconditional spectral balance and annihilation Gram identities at
+    equality (Lemma 7), and the unconditional obstruction against saturated one-loss unrestricted bosonic
+    codes admitting an orthonormal code basis whose coefficients in a common Fock basis are all nonnegative
+    for N >= 5, q >= 2 (Theorem 8).
+status:
+  scope: >-
+    Full: Theorems 1, 2, 3, 4, Corollary 5, Theorem 6(i)-(ii), Lemma 7, and Theorem 8 of version 4 of the
+    paper (15 compared statements: 13 unconditional and 2 taking CompleteResolutionInput N, encoding the
+    statement of Keevash arXiv:1802.05900v1 Theorem 1.3 with its proof supplied externally, as an explicit
+    typed theorem hypothesis). All 15 compared statements use only [propext, Classical.choice, Quot.sound]
+    with zero custom axioms and no reliance on external computation for proof validity. CLAIM_MAP.tsv and
+    WHAT_TO_READ.md give details.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: "Written with the help of AI."
+fidelity:
+  divergences: >-
+    In ParticleLoss.Progression.progression and ParticleLoss.Rates.all_integers, Peter Keevash's complete
+    resolution theorem (arXiv:1802.05900v1, Theorem 1.3) is encoded in Lean as the explicit hypothesis
+    CompleteResolutionInput N without a numerical threshold on q_0, with its proof supplied externally. In
+    ParticleLoss.Rates.all_integers, the O_{N,t}(q^{-1}) relative error is proved with the explicit constant
+    errorConstant N t = (N-2t) * (modulus N + N) * 2^(N-2t). In Theorem 3 (boson_bound, square_free_bound),
+    Theorem 4 (nested_code), Corollary 5 (marginal_bound), and Theorem 1 (progression), dimension ratios are
+    stated in exact cross-multiplied natural-number form K * d_t <= d_{N-t} or K * d_t = d_{N-t}. In
+    Theorem 2 (SpinLink.attainment), equality with N/2 is stated in unrounded form 2 * K = N; combining
+    SpinLink.attainment with Boson.boson_bound gives the printed strict bound K_B < N/2 for even N >= 8. In
+    Theorem 6(i)-(ii) (HananiComplete.three_particles, CompleteFour.optimal), the design existence theorems
+    cited in the paper (Ray-Chaudhuri-Wilson, Vanstone et al., Hartman, Ji-Zhu, and Meng-Ji-Du) are proved
+    unconditionally in Lean. Clarification concerning the manuscript footnote on companion declarations: the companion library records 1,069
+    mapped declarations in CLAIM_MAP.tsv (1,041 marked PROVED and 28 marked PROVED GIVEN), including earlier
+    intermediate conditional reductions such as MatchedFifty (which assumes five finite embeddings including
+    (16,38)); the final unconditional four-particle proof bypasses (16,38) via LargerParents rather than
+    discharging every hypothesis of every earlier intermediate reduction.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: "The statements were compared with the paper, and the proofs were checked with Lean's kernel and lake comparator."
+alignment:
+  namespace: ParticleLoss
+  statements:
+  - source: "Theorem 1, eq. (1) and Corollary 5 attainment: for 1 <= t < N/2, given CompleteResolutionInput N (Keevash Theorem 1.3), for all large q = N (mod L_N), K_F(q) = K_H(q) = binom(q, N-t)/binom(q, t) with a fermionic code attaining uniform t-body marginal."
+    lean: ParticleLoss.Progression.progression
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 1, eq. (2): for 1 <= t < N/2, given CompleteResolutionInput N (Keevash Theorem 1.3), across all large integers q, K_F, K_H, and K_B all satisfy |K / ((t!/(N-t)!) q^(N-2t)) - 1| <= errorConstant N t / q."
+    lean: ParticleLoss.Rates.all_integers
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2: for N >= 2 bosons in two modes under one loss, a correcting code of dimension K with 2K = N exists iff N in {2, 4, 6}; together with Boson.boson_bound this yields K_B < N/2 for all even N >= 8. Proved unconditionally."
+    lean: ParticleLoss.SpinLink.attainment
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3 (unrestricted bosons): for q >= 1, 1 <= t, 2t <= N, every t-loss correcting code satisfies K * binom(q+t-1, t) <= binom(q+N-t-1, N-t). Proved unconditionally."
+    lean: ParticleLoss.Boson.boson_bound
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3 (fermions and hard-core bosons): for q >= N, 1 <= t, 2t <= N, every t-loss correcting code satisfies K * binom(q, t) <= binom(q, N-t). Proved unconditionally."
+    lean: ParticleLoss.SquareFree.square_free_bound
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4 (code and exact ratio): for q >= N, 1 <= t, 2t <= N, any nested Steiner design Design q N t K with unit block phases yields a t-loss correcting code of dimension K in both square-free sectors satisfying K * binom(q, t) = binom(q, N-t). Proved unconditionally."
+    lean: ParticleLoss.Nested.nested_code
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4 (unitary decoder): for q >= N, 1 <= t, 2t <= N and unit block phases, the phase-corrected permutation decoder U from a nested design satisfies both unitary identities on the entire survivor space. Proved unconditionally."
+    lean: ParticleLoss.Nested.unitary
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4 (exact recovery): for q >= N, 1 <= t, 2t <= N and unit block phases, the unitary full-survivor decoder recovers all logical matrix units after discarding the syndrome. Proved unconditionally."
+    lean: ParticleLoss.Nested.recover
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 5 (nested code marginal): for q >= N, 1 <= t, 2t <= N and unit block phases, every unit superposition in a nested design code has uniform t-body marginal binom(q, t)^{-1} I. Proved unconditionally."
+    lean: ParticleLoss.Nested.superposition_marginal
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 5 (upper bound): any orthonormal fermionic basis whose span has a common t-body marginal satisfies K * binom(q, t) <= binom(q, N-t) for q >= N, 1 <= t, 2t <= N. Proved unconditionally."
+    lean: ParticleLoss.Polarization.marginal_bound
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 6(i): optimal nonnegative one-loss unrestricted 3-boson codes of dimension (q+1)/2 for every q >= 3 with q = 1 or 3 (mod 6) and q not in {7, 13}, with Kirkman and Hanani designs proved in Lean. Proved unconditionally."
+    lean: ParticleLoss.HananiComplete.three_particles
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 6(ii): optimal nonnegative one-loss unrestricted 4-boson codes of dimension (q+1)(q+2)/6 for every even q >= 2 with 3 not dividing q, with resolvable quadruple designs proved in Lean. Proved unconditionally."
+    lean: ParticleLoss.CompleteFour.optimal
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 7 (balance at equality): for q >= 1, N >= 3, any saturated one-loss unrestricted bosonic code has uniform 1-body marginal and uniform average survivor state. Proved unconditionally."
+    lean: ParticleLoss.Rigidity.balance
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 7 (annihilation Gram matrix): for q >= 1, N >= 3, any saturated one-loss unrestricted bosonic code satisfies the exact annihilation Gram identity (N/q) delta_{ij} delta_{kl}. Proved unconditionally."
+    lean: ParticleLoss.Rigidity.gram
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 8: for q >= 2 and N >= 5, no saturated one-loss unrestricted bosonic code admits an orthonormal code basis whose coefficients in a common Fock basis are all nonnegative. Proved unconditionally."
+    lean: ParticleLoss.Equality.nonnegative_obstruction
+    module: RegistryChallenge
+    status: proved

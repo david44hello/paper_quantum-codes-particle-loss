@@ -17,11 +17,21 @@ import ParticleLoss.Paper
 #print axioms ParticleLoss.SquareFree.square_free_bound
 #check @ParticleLoss.Nested.nested_code
 #print axioms ParticleLoss.Nested.nested_code
+#check @ParticleLoss.Nested.unitary
+#print axioms ParticleLoss.Nested.unitary
+#check @ParticleLoss.Nested.recover
+#print axioms ParticleLoss.Nested.recover
+#check @ParticleLoss.Nested.superposition_marginal
+#print axioms ParticleLoss.Nested.superposition_marginal
+#check @ParticleLoss.Polarization.marginal_bound
+#print axioms ParticleLoss.Polarization.marginal_bound
 #check @ParticleLoss.HananiComplete.three_particles
 #print axioms ParticleLoss.HananiComplete.three_particles
 #check @ParticleLoss.CompleteFour.optimal
 #print axioms ParticleLoss.CompleteFour.optimal
 #check @ParticleLoss.Rigidity.balance
 #print axioms ParticleLoss.Rigidity.balance
+#check @ParticleLoss.Rigidity.gram
+#print axioms ParticleLoss.Rigidity.gram
 #check @ParticleLoss.Equality.nonnegative_obstruction
 #print axioms ParticleLoss.Equality.nonnegative_obstruction

@@ -6,7 +6,7 @@ Both maps use line numbers from the [TeX source of v0.90](https://github.com/dav
 
 ## Logical recovery and the physical channel
 
-[Physical](ParticleLoss/Physical/Statements.lean) relates the recovery of logical matrix units to the recovery of supported input states. For a positive-dimensional code a logical recovery can be followed by re-encoding. Conversely the physical decoder can be followed by a trace-preserving extension of the inverse on the code. Bounds formulated for all encoders allow logical dimension zero.
+[Physical](ParticleLoss/Physical/Statements.lean) relates the recovery of logical matrix units to the recovery of supported input states. For a positive-dimensional code a logical recovery can be followed by re-encoding. Conversely the physical decoder can be followed by a trace-preserving extension of the inverse on the code. Bounds formulated for all encoders quantify over all natural-number logical dimensions (including zero); for nonempty survivor sectors, trace-preserving logical recovery requires positive logical dimension.
 
 The weighted binary model assigns the same amplitude to all ordered strings with the same occupation. Multiplication by the square root of the binomial coefficient gives the coefficient in the normalized occupation basis. [DecoderChange](ParticleLoss/DecoderChange/Statements.lean) transports the recovery matrices in both directions. In the weighted pairing the first variable is linear, so the arguments are exchanged when expressing a bra-first matrix element.
 

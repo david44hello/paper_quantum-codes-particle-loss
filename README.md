@@ -6,7 +6,9 @@
 **Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25531797  
 **Hexagon Math:** https://hexagonmath.org/2612.01338  
 **Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.25109689  
-**Cryptographic Timestamps:** https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/main/timestamps
+**Cryptographic Timestamps:** https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/main/timestamps  
+**Palomar entry:** https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000185&version=1  
+**Blog and proof news:** https://mathpreprints.org/u/davegoel/lean/repo/paper_quantum-codes-particle-loss/
 
 [Read the paper (v4)](paper/Goel_particle_loss_v4.pdf) · [LaTeX source (v4)](paper/Goel_particle_loss_v4.tex) · [Lean 4 formalization](lean/)
 
