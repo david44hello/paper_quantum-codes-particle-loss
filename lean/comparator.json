@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "ParticleLoss.Progression.progression",
+    "ParticleLoss.Rates.all_integers",
+    "ParticleLoss.SpinLink.attainment",
+    "ParticleLoss.Boson.boson_bound",
+    "ParticleLoss.SquareFree.square_free_bound",
+    "ParticleLoss.Nested.nested_code",
+    "ParticleLoss.Nested.unitary",
+    "ParticleLoss.Nested.recover",
+    "ParticleLoss.Nested.superposition_marginal",
+    "ParticleLoss.Polarization.marginal_bound",
+    "ParticleLoss.HananiComplete.three_particles",
+    "ParticleLoss.CompleteFour.optimal",
+    "ParticleLoss.Rigidity.balance",
+    "ParticleLoss.Rigidity.gram",
+    "ParticleLoss.Equality.nonnegative_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
